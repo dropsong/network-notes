@@ -1,0 +1,6 @@
+# 来源记录按稳定的 Source ID 登记，例如知乎文章使用 ZH001。
+# 字段包括 id、title、author、type、url、file、page_count、topics、
+# extraction_status 和 review_status。file 路径相对于项目根目录。
+# type 可用 zhihu_article、wechat_article、paper 或 rfc。
+# 处理状态用 pending、in_progress 或 completed。主张的审核状态记录在知识笔记中。
+[]

@@ -1,0 +1,18 @@
+\usepackage{amsmath,amssymb,amsthm}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{定理}[chapter]
+\newtheorem{lemma}[theorem]{引理}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{定义}
+\newtheorem{example}[theorem]{例题}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{注}
+
+\renewcommand{\proofname}{证明}
+
+\newenvironment{mathgap}[1]
+  {\begin{quote}\noindent\textbf{待补充的数学知识（#1）}\par\nobreak}
+  {\end{quote}}
