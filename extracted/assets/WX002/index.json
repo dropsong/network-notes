@@ -1,0 +1,420 @@
+[
+  {
+    "page": 1,
+    "text_characters": 719,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p001-01",
+        "kind": "图像",
+        "page": 1,
+        "bbox_pt": [
+          77.86660766601562,
+          370.5282287597656,
+          517.7344360351562,
+          579.3816528320312
+        ],
+        "scale": 2.5,
+        "file": "p001-01.png"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "text_characters": 762,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p002-01",
+        "kind": "图像",
+        "page": 2,
+        "bbox_pt": [
+          77.86660766601562,
+          464.6211242675781,
+          517.7344360351562,
+          613.774169921875
+        ],
+        "scale": 2.5,
+        "file": "p002-01.png"
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "text_characters": 152,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p003-01",
+        "kind": "图像",
+        "page": 3,
+        "bbox_pt": [
+          77.86660766601562,
+          27.899999618530273,
+          517.7344360351562,
+          441.1623229980469
+        ],
+        "scale": 2.5,
+        "file": "p003-01.png"
+      },
+      {
+        "id": "p003-02",
+        "kind": "图像",
+        "page": 3,
+        "bbox_pt": [
+          77.86660766601562,
+          621.0101318359375,
+          517.7344970703125,
+          800.6622314453125
+        ],
+        "scale": 2.5,
+        "file": "p003-02.png"
+      }
+    ]
+  },
+  {
+    "page": 4,
+    "text_characters": 329,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p004-01",
+        "kind": "图像",
+        "page": 4,
+        "bbox_pt": [
+          77.86660766601562,
+          214.1392822265625,
+          517.7344360351562,
+          556.0206909179688
+        ],
+        "scale": 2.5,
+        "file": "p004-01.png"
+      }
+    ]
+  },
+  {
+    "page": 5,
+    "text_characters": 262,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p005-01",
+        "kind": "图像",
+        "page": 5,
+        "bbox_pt": [
+          77.86660766601562,
+          27.899999618530273,
+          517.7344970703125,
+          206.25433349609375
+        ],
+        "scale": 2.5,
+        "file": "p005-01.png"
+      },
+      {
+        "id": "p005-02",
+        "kind": "图像",
+        "page": 5,
+        "bbox_pt": [
+          77.86660766601562,
+          406.86749267578125,
+          517.7344360351562,
+          722.143310546875
+        ],
+        "scale": 2.5,
+        "file": "p005-02.png"
+      }
+    ]
+  },
+  {
+    "page": 6,
+    "text_characters": 497,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p006-01",
+        "kind": "图像",
+        "page": 6,
+        "bbox_pt": [
+          77.86660766601562,
+          85.00476837158203,
+          517.7344360351562,
+          410.0143737792969
+        ],
+        "scale": 2.5,
+        "file": "p006-01.png"
+      }
+    ]
+  },
+  {
+    "page": 7,
+    "text_characters": 180,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p007-01",
+        "kind": "图像",
+        "page": 7,
+        "bbox_pt": [
+          77.86660766601562,
+          27.899999618530273,
+          517.7344970703125,
+          227.6686248779297
+        ],
+        "scale": 2.5,
+        "file": "p007-01.png"
+      },
+      {
+        "id": "p007-02",
+        "kind": "图像",
+        "page": 7,
+        "bbox_pt": [
+          77.86660766601562,
+          319.9124755859375,
+          517.7344970703125,
+          640.379638671875
+        ],
+        "scale": 2.5,
+        "file": "p007-02.png"
+      }
+    ]
+  },
+  {
+    "page": 8,
+    "text_characters": 235,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p008-01",
+        "kind": "图像",
+        "page": 8,
+        "bbox_pt": [
+          147.94964599609375,
+          27.90047264099121,
+          448.3003845214844,
+          168.6176300048828
+        ],
+        "scale": 2.5,
+        "file": "p008-01.png"
+      },
+      {
+        "id": "p008-02",
+        "kind": "图像",
+        "page": 8,
+        "bbox_pt": [
+          77.86660766601562,
+          239.44729614257812,
+          517.7344970703125,
+          538.5001831054688
+        ],
+        "scale": 2.5,
+        "file": "p008-02.png"
+      }
+    ]
+  },
+  {
+    "page": 9,
+    "text_characters": 423,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p009-01",
+        "kind": "图像",
+        "page": 9,
+        "bbox_pt": [
+          77.86660766601562,
+          27.899999618530273,
+          517.7344360351562,
+          311.37890625
+        ],
+        "scale": 2.5,
+        "file": "p009-01.png"
+      }
+    ]
+  },
+  {
+    "page": 10,
+    "text_characters": 121,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p010-01",
+        "kind": "图像",
+        "page": 10,
+        "bbox_pt": [
+          77.86660766601562,
+          27.899999618530273,
+          517.7344360351562,
+          286.7200622558594
+        ],
+        "scale": 2.5,
+        "file": "p010-01.png"
+      },
+      {
+        "id": "p010-02",
+        "kind": "图像",
+        "page": 10,
+        "bbox_pt": [
+          77.86660766601562,
+          301.09405517578125,
+          517.7344360351562,
+          648.1668090820312
+        ],
+        "scale": 2.5,
+        "file": "p010-02.png"
+      }
+    ]
+  },
+  {
+    "page": 11,
+    "text_characters": 253,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p011-01",
+        "kind": "图像",
+        "page": 11,
+        "bbox_pt": [
+          77.86660766601562,
+          27.89998435974121,
+          517.7344360351562,
+          281.5287170410156
+        ],
+        "scale": 2.5,
+        "file": "p011-01.png"
+      },
+      {
+        "id": "p011-02",
+        "kind": "图像",
+        "page": 11,
+        "bbox_pt": [
+          77.86660766601562,
+          331.5932922363281,
+          518.3834228515625,
+          622.2102661132812
+        ],
+        "scale": 2.5,
+        "file": "p011-02.png"
+      }
+    ]
+  },
+  {
+    "page": 12,
+    "text_characters": 527,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p012-01",
+        "kind": "图像",
+        "page": 12,
+        "bbox_pt": [
+          77.86660766601562,
+          105.12091827392578,
+          517.7344360351562,
+          428.18377685546875
+        ],
+        "scale": 2.5,
+        "file": "p012-01.png"
+      }
+    ]
+  },
+  {
+    "page": 13,
+    "text_characters": 503,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": []
+  },
+  {
+    "page": 14,
+    "text_characters": 159,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p014-01",
+        "kind": "图像",
+        "page": 14,
+        "bbox_pt": [
+          77.86660766601562,
+          27.899999618530273,
+          518.3834228515625,
+          303.5919189453125
+        ],
+        "scale": 2.5,
+        "file": "p014-01.png"
+      },
+      {
+        "id": "p014-02",
+        "kind": "图像",
+        "page": 14,
+        "bbox_pt": [
+          77.86660766601562,
+          503.5556335449219,
+          517.7344360351562,
+          772.7583618164062
+        ],
+        "scale": 2.5,
+        "file": "p014-02.png"
+      }
+    ]
+  },
+  {
+    "page": 15,
+    "text_characters": 401,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p015-01",
+        "kind": "图像",
+        "page": 15,
+        "bbox_pt": [
+          88.24928283691406,
+          286.8187561035156,
+          118.00162506103516,
+          316.57110595703125
+        ],
+        "scale": 2.5,
+        "file": "p015-01.png"
+      },
+      {
+        "id": "p015-02",
+        "kind": "矢量图形",
+        "page": 15,
+        "bbox_pt": [
+          499.55999755859375,
+          301.55999755859375,
+          508.20001220703125,
+          316.6800231933594
+        ],
+        "scale": 2.5,
+        "file": "p015-02.png"
+      },
+      {
+        "id": "p015-03",
+        "kind": "矢量图形",
+        "page": 15,
+        "bbox_pt": [
+          124.44000244140625,
+          386.5199890136719,
+          136.92001342773438,
+          399.0
+        ],
+        "scale": 2.5,
+        "file": "p015-03.png"
+      }
+    ]
+  }
+]

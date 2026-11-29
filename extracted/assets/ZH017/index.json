@@ -1,0 +1,77 @@
+[
+  {
+    "page": 1,
+    "text_characters": 869,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p001-01",
+        "kind": "图像",
+        "page": 1,
+        "bbox_pt": [
+          29.399999618530273,
+          79.6500015258789,
+          59.099998474121094,
+          109.3499984741211
+        ],
+        "scale": 2.5,
+        "file": "p001-01.png"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "text_characters": 220,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p002-01",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          29.399999618530273,
+          109.6500015258789,
+          269.1000061035156,
+          130.35000610351562
+        ],
+        "scale": 6.0,
+        "file": "p002-01.png",
+        "native_text": "首选",
+        "latex_origin": "visual",
+        "latex": "f_1(x)=\\lfloor\\log_\\alpha x\\rfloor,\\quad\\alpha=2(\\text{首选}),3,\\ldots"
+      },
+      {
+        "id": "p002-02",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          29.399999618530273,
+          146.39999389648438,
+          235.35000610351562,
+          180.60000610351562
+        ],
+        "scale": 6.0,
+        "file": "p002-02.png",
+        "latex_origin": "visual",
+        "latex": "f_2(x)=\\left\\lfloor\\frac{\\ln x}{k}\\right\\rfloor,\\quad k=0.8,1,1.2"
+      },
+      {
+        "id": "p002-03",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          29.399999618530273,
+          198.89999389648438,
+          175.35000610351562,
+          217.35000610351562
+        ],
+        "scale": 6.0,
+        "file": "p002-03.png",
+        "latex_origin": "vector",
+        "latex": "f _{3} ( x ) = \\beta \\mathrm{arctan} ( \\mathrm{ln} x )"
+      }
+    ]
+  }
+]

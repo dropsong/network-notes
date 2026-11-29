@@ -2,5 +2,570 @@
 # 字段包括 id、title、author、type、url、file、page_count、topics、
 # extraction_status 和 review_status。file 路径相对于项目根目录。
 # type 可用 zhihu_article、wechat_article、paper 或 rfc。
-# 处理状态用 pending、in_progress 或 completed。主张的审核状态记录在知识笔记中。
-[]
+# 解析可处于 pending、in_progress、completed 或 failed。completed 表示已有逐页稿并通过提取检查。
+# 来源未在 PDF 或本地互引中得到确认时保留 null。主张的审核状态记录在知识笔记中。
+- id: WX001
+  title: 思科发布芯片，硬刚博通英伟达
+  author: 编辑部
+  publisher: 半导体行业观察
+  type: wechat_article
+  url: null
+  file: sources/wechat/思科发布芯片，硬刚博通英伟达.pdf
+  page_count: 9
+  sha256: 2e9411f1ac43105df6df7baefe3f3b7c14a3fdf419f7eb0ff069a31285b255c6
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/WX001.md
+- id: WX002
+  title: 聊聊字节跳动自研的RDMA传输协议veRoCE
+  author: SDNLAB 酱
+  publisher: SDNLAB
+  type: wechat_article
+  url: null
+  file: sources/wechat/聊聊字节跳动自研的RDMA传输协议veRoCE.pdf
+  page_count: 15
+  sha256: ac50721f646ffb1034e5320dee037736f4b2def34206d4bef3f6b2fb15e12056
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/WX002.md
+- id: ZH001
+  title: AIMD CUBIC 在实际网络有效的原因
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/AIMD CUBIC 在实际网络有效的原因 - 知乎.pdf
+  page_count: 4
+  sha256: 32c78daeca1bf37bd253c9c0291a0b63d2f65f66e22cba51de52b2c620f9fb6b
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH001.md
+- id: ZH002
+  title: DCN 与 WAN 的不同优化目标
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: https://zhuanlan.zhihu.com/p/2047697836058338432
+  file: sources/zhihu/DCN 与 WAN 的不同优化目标 - 知乎.pdf
+  page_count: 4
+  sha256: 295ae614b383163cb9a880421aa402278b2fb21c77effc03325cbe568c3c68a4
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  url_evidence: ZH031 PDF 第 1 页的同名链接
+  extraction_file: extracted/ZH002.md
+- id: ZH003
+  title: RDMA 网络的 QoS：队列、无损传输与拥塞控制
+  author: 德布劳钦
+  author_url: https://www.zhihu.com/people/de-bu-lao-qin
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/RDMA 网络的 QoS：队列、无损传输与拥塞控制 - 知乎.pdf
+  page_count: 6
+  sha256: a84868631d6864a0983bfc20275be750bafa6914d1ef890d800f2dc84a15eb9a
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH003.md
+- id: ZH004
+  title: RDMA有损网络（Lossy）和选择性重传
+  author: Ethan
+  author_url: https://www.zhihu.com/people/jiangshaungquan
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/RDMA有损网络（Lossy）和选择性重传 - 知乎.pdf
+  page_count: 12
+  sha256: 72b33d08e68714de6711e101d723db1e1654d98254b1deb82edacfcaa6f0b393
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH004.md
+- id: ZH005
+  title: TCP/IP 到 Torus 街坊的重构
+  author: null
+  type: zhihu_article
+  url: https://zhuanlan.zhihu.com/p/1985282167287332914
+  file: sources/zhihu/TCP_IP 到 Torus 街坊的重构 - 知乎.pdf
+  page_count: 6
+  sha256: d403af2fae83300def2abc8753ac7440efc9d6f4d6d7f01492fc916b092479a2
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  url_evidence: ZH010 PDF 第 3 页的同名链接
+  extraction_file: extracted/ZH005.md
+- id: ZH006
+  title: 为什么 Google 最后放弃了 TCP？
+  author: 宇众不同的露萱
+  author_url: https://www.zhihu.com/people/zuzu-2
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/为什么 Google 最后放弃了 TCP？ - 知乎.pdf
+  page_count: 6
+  sha256: 66c973a3594ff0ccf24a28c70de6f074c9bf507fe5ed56f708fd22319caf735d
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH006.md
+- id: ZH007
+  title: 为什么 TCP/IP 端到端极致优化毫无意义
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/为什么 TCP_IP 端到端极致优化毫无意义 - 知乎.pdf
+  page_count: 6
+  sha256: 6346c6709a93371fff4d3d822e63bfddff5b7d40d6a2ec37cd4e8c0e517a03f7
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH007.md
+- id: ZH008
+  title: 为什么新增网络路径反而引入额外时延
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/为什么新增网络路径反而引入额外时延 - 知乎.pdf
+  page_count: 3
+  sha256: 456c7fb83df826983b795cd8c1d9acbe34ea68d183a93de1ca4d26f779825ce9
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH008.md
+- id: ZH009
+  title: 为什么高速网络更怕抖动
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/为什么高速网络更怕抖动 - 知乎.pdf
+  page_count: 3
+  sha256: 509cd4edd6fea4bbeb835845e9453185f33cc126dc1582dd4ae12ddce31696e7
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH009.md
+- id: ZH010
+  title: 也谈谈字节的 veRoCE
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/也谈谈字节的 veRoCE - 知乎.pdf
+  page_count: 5
+  sha256: 1446b473ea93ca8145ce76f47c8cc97720c6724f380a7f83382f5f5127020afe
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  extraction_file: extracted/ZH010.md
+- id: ZH011
+  title: 互联网“拥堵税”：拥塞暴露机制和审计
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/互联网“拥堵税”：拥塞暴露机制和审计 - 知乎.pdf
+  page_count: 4
+  sha256: 9f26fa0574fc8a63c764c09841dff037ead6e2d362164158a05d68984f429172
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH011.md
+- id: ZH012
+  title: 互联网理论模型与现实之间的错配
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/互联网理论模型与现实之间的错配 - 知乎.pdf
+  page_count: 2
+  sha256: 6e55decbc3dcaf67f303699c748e77c61bc7540100a21df02f1bef30e85f5571
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH012.md
+- id: ZH013
+  title: 从 "BBR 已死" 看维持互联网可用性和稳定性的负反馈
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/从 _BBR 已死_ 看维持互联网可用性和稳定性的负反馈 - 知乎.pdf
+  page_count: 5
+  sha256: 920173ec75bf1d8c4b41570663183c256b861900a92eca51889f63339357088e
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH013.md
+- id: ZH014
+  title: 从扩张性看 AWS RNG 为何优于传统胖树
+  author: anonymous
+  type: zhihu_article
+  url: https://zhuanlan.zhihu.com/p/2045428218686075539
+  file: sources/zhihu/从扩张性看 AWS RNG 为何优于传统胖树 - 知乎.pdf
+  page_count: 4
+  sha256: 57e4a2a820231a465f4e26a7ae0feff2d8743151d6f9708f66c302fb8a287bbe
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  url_evidence: ZH028 PDF 第 1 页的同名链接
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  extraction_file: extracted/ZH014.md
+- id: ZH015
+  title: 从重尾到截断流量模型的演进
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/从重尾到截断流量模型的演进 - 知乎.pdf
+  page_count: 2
+  sha256: 5b111b183415d379f8f20d352d94a37083fe04f084ef5559f7de7106bc7437bd
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH015.md
+- id: ZH016
+  title: 低时延 AIMD 拥塞控制
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/低时延 AIMD 拥塞控制 - 知乎.pdf
+  page_count: 2
+  sha256: 9293335a4f1fd069eac164afd1479fbc43bb3ee52929ca2c444cbfd80ab3c077
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH016.md
+- id: ZH017
+  title: 信号权重和流分类的对数规律
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/信号权重和流分类的对数规律 - 知乎.pdf
+  page_count: 2
+  sha256: 52b48f1684f3418eb5c2d22d2dae55a8c4f1730e1cfe9d3d0a956c14ddf10bfc
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH017.md
+- id: ZH018
+  title: 堵车时，最前面的车在干什么
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/堵车时，最前面的车在干什么 - 知乎.pdf
+  page_count: 3
+  sha256: 77ce4a7d392b350964de4f6d03ce52605cfc6086a86732d0e362d4f749cebdfa
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH018.md
+- id: ZH019
+  title: 多数人并不懂带宽
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/多数人并不懂带宽 - 知乎.pdf
+  page_count: 3
+  sha256: 1c5e130ca840a40cc5e4239e2cc3294acc6d007d89f04cebdab59bb6a7d59770
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH019.md
+- id: ZH020
+  title: 多路径聚合效率的统计理论
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/多路径聚合效率的统计理论 - 知乎.pdf
+  page_count: 5
+  sha256: 84b4ae0d0bd3cd12f7dcee073b27b11af1410ea5eecd8be3667fc348e626a30b
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH020.md
+- id: ZH021
+  title: 实现一个松弛的传输层对抗不确定
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/实现一个松弛的传输层对抗不确定 - 知乎.pdf
+  page_count: 5
+  sha256: 984afedae209a48c6106df268e20d124451d98af1031c94eae48db5e0a06737d
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH021.md
+- id: ZH022
+  title: 带宽和延迟间的转换
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/带宽和延迟间的转换 - 知乎.pdf
+  page_count: 1
+  sha256: 8551accab6b2fe61b29e20d285bb767d67f38ca115c0316e3c42693a0d277b80
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH022.md
+- id: ZH023
+  title: 带宽，时延，抖动的不可能三角
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/带宽，时延，抖动的不可能三角 - 知乎.pdf
+  page_count: 3
+  sha256: 2386970a20de4b2d1bbb67b0d45b1c0f8f5545b5dcaecc472f3846d1253bf5b1
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH023.md
+- id: ZH024
+  title: 把确定性交给统计-浅析 AWS RNG
+  author: anonymous
+  type: zhihu_article
+  url: https://zhuanlan.zhihu.com/p/2045141778811048527
+  file: sources/zhihu/把确定性交给统计-浅析 AWS RNG - 知乎.pdf
+  page_count: 5
+  sha256: 3fe8bee05d52142079650da037ded4c1d6a826d79ba97149c824436f159daed0
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  url_evidence: ZH028 PDF 第 1 页的同名链接
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  extraction_file: extracted/ZH024.md
+- id: ZH025
+  title: 最大流最小割视角下的平坦随机网络
+  author: anonymous
+  type: zhihu_article
+  url: https://zhuanlan.zhihu.com/p/2045523083285594177
+  file: sources/zhihu/最大流最小割视角下的平坦随机网络 - 知乎.pdf
+  page_count: 4
+  sha256: e9ae8c91f964420c066c18325687e9593349cc5bb06fa15f7819376ab3115987
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  url_evidence: ZH028 PDF 第 1 页的同名链接
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  extraction_file: extracted/ZH025.md
+- id: ZH026
+  title: 正确适配互联网理论模型
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: https://zhuanlan.zhihu.com/p/2055966129366085743
+  file: sources/zhihu/正确适配互联网理论模型 - 知乎.pdf
+  page_count: 2
+  sha256: 62f12a99f122d78f647e6e887a8a77f9d46ef144593623b1a6eb77c37fac78db
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  url_evidence: ZH015 PDF 第 2 页的同名链接
+  extraction_file: extracted/ZH026.md
+- id: ZH027
+  title: 真实网络流量的自相似本质
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/真实网络流量的自相似本质 - 知乎.pdf
+  page_count: 3
+  sha256: 7e53705c0f2986e61c35e9488af7aee8d2445fcb08edf460ea44a9f25df98f5e
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH027.md
+- id: ZH028
+  title: 科斯定理与平坦随机网络的自然秩序
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/科斯定理与平坦随机网络的自然秩序 - 知乎.pdf
+  page_count: 3
+  sha256: b4b3aca0bc7bf57824758aabfe5e3e824772a8f7e337c6efe3ad9e30d200cf9f
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  extraction_file: extracted/ZH028.md
+- id: ZH029
+  title: 统一 loss-based 和 delay-based 的拥塞控制
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/统一 loss-based 和 delay-based 的拥塞控制 - 知乎.pdf
+  page_count: 2
+  sha256: 645d2f0624532d41eff4feddfd31aafec1541891dbd16647230f61c826b21b9f
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH029.md
+- id: ZH030
+  title: 网络优化的对偶理论和公平性
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/网络优化的对偶理论和公平性 - 知乎.pdf
+  page_count: 5
+  sha256: 3aeee50e1b2dfe002ebb56d6a5c3385991aac618619ed7e19b21fabf36936bca
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH030.md
+- id: ZH031
+  title: 网络优化的第一性原理：降低各阶矩
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/网络优化的第一性原理：降低各阶矩 - 知乎.pdf
+  page_count: 4
+  sha256: da9dc4b61e255343ba3e532a2b8ada2d0c39198593d4965547374e3b4dfe5070
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH031.md
+- id: ZH032
+  title: 网络优化，还是降低各阶矩
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/网络优化，还是降低各阶矩 - 知乎.pdf
+  page_count: 2
+  sha256: 3e3fc3b98718c2c5c8051d3ace0d637a7f5d7a7be1bbc8ab4f3573018a6b6ca9
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH032.md
+- id: ZH033
+  title: 网络传输的自限稳定性
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/网络传输的自限稳定性 - 知乎.pdf
+  page_count: 2
+  sha256: 5c762e1c5aa8771ae80bcceff62d39c39b5eea5d50b81635aa4e22786be1fcc5
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH033.md
+- id: ZH034
+  title: 网络可用性，扩展性，性能的统计本质
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/网络可用性，扩展性，性能的统计本质 - 知乎.pdf
+  page_count: 5
+  sha256: ed3b1573a0447851d0f9afec29b0eb2272f53d3fea674b9b0120c399623aa6d6
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH034.md
+- id: ZH035
+  title: 网络带宽霸权的终结
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/网络带宽霸权的终结 - 知乎.pdf
+  page_count: 3
+  sha256: 522c5d8b4e5bc0bcba02ef71a29b0e04ae045d1234988754ac7ade33235ef5a3
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH035.md
+- id: ZH036
+  title: 网络的时延抖动
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/网络的时延抖动 - 知乎.pdf
+  page_count: 1
+  sha256: 8faf95e091a60abf9ee52d0f48a62556c724005473dfe6f868df557c758536ea
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH036.md
+- id: ZH037
+  title: 网络的稳定收敛先于性能
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/网络的稳定收敛先于性能 - 知乎.pdf
+  page_count: 10
+  sha256: 153f3b8e75b77c9ac40c06409917a8f6769d9896cb6a02d2fbbd3d4f94e4345a
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH037.md
+- id: ZH038
+  title: 网络终成屎山
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/网络终成屎山 - 知乎.pdf
+  page_count: 4
+  sha256: 8f7d291df44f5d2868fcca376fe8e1ff77a33bffef9f35b44ae8173c434e76a7
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH038.md
+- id: ZH039
+  title: 网络长尾延时的重尾本质
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: https://zhuanlan.zhihu.com/p/2048777284321011211
+  file: sources/zhihu/网络长尾延时的重尾本质 - 知乎.pdf
+  page_count: 3
+  sha256: 7457be27a03b9a3a914a97fb21a0d78aff2606d92c16ddc3dad89d422f17c41b
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  url_evidence: ZH027 PDF 第 1 页的同名链接
+  extraction_file: extracted/ZH039.md
+- id: ZH040
+  title: 重新发现 TCP CUBIC 和谐之美
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/重新发现 TCP CUBIC 和谐之美 - 知乎.pdf
+  page_count: 4
+  sha256: e8c3548caee903c04acf5a613ab042bd880d353055c4eee0c1ec76833f8ae199
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH040.md
+- id: ZH041
+  title: 降低时延与抖动：软件硬化与不确定性管理
+  author: anonymous
+  author_url: https://www.zhihu.com/people/Cornelius-Scipio
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/降低时延与抖动：软件硬化与不确定性管理 - 知乎.pdf
+  page_count: 5
+  sha256: 71fce97738ec34cf41b9ca8e731cdf7c4dc1bc6de3c82e5decc1fed166fb381a
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH041.md

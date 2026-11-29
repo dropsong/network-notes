@@ -1,0 +1,1138 @@
+{
+  "ZH001": {
+    "p001-02": {
+      "latex": "\\mathrm{AIMD},\\ \\mathrm{CUBIC}",
+      "sha256": "029c90c6ac6162a1c332311099f18b5bf882ada375a1fea8a41584efd4c0cd04"
+    },
+    "p001-05": {
+      "latex": "\\mathrm{CUBIC},\\ \\mathrm{RENO}",
+      "sha256": "b74bb8c31d548fabecdc88cea7375f2dd70d2a1c5179768841cac6df5df44184"
+    },
+    "p001-14": {
+      "latex": "E[W]\\propto\\sqrt{p^{-1}}",
+      "sha256": "529769235701c340db4c83385ec011c54f85c9fce9ddf3513572a14964c11c4f"
+    },
+    "p001-34": {
+      "latex": "\\sim\\sqrt{p^{-1}}",
+      "sha256": "ab6f56dafbc10b612c5f1dbf808ee41c0cc45355c230f03edee6e46ec1dfbf7e"
+    },
+    "p002-07": {
+      "latex": "W_i(t+1)=\\beta W_i(t)\\quad\\text{当}\\sum_{j=1}^NW_j(t)>C\\cdot RTT",
+      "sha256": "253487fb5095ea66b19202f897fbba05e9e65b2af46279220ff719e9e14234de"
+    },
+    "p002-17": {
+      "latex": "\\text{buf\\_size}\\gg\\mathrm{BDP}",
+      "sha256": "ae9a48c0ee810726b5d2a4501cff95ba11ed44271d4d92482eaff81a25fe49f6"
+    },
+    "p002-19": {
+      "latex": "\\mathrm{E}[Q]\\approx\\frac{\\mathrm{E}[W]}{2}\\propto\\sqrt{p^{-1}}",
+      "sha256": "2d0c2f48a5da01371bbf142c318d3becb0706ec424efc933fbf1e63c1e14e7ab"
+    },
+    "p002-22": {
+      "latex": "O(\\sqrt{p^{-1}})",
+      "sha256": "be2e5d396a4a21345641d1eb87e495d40f423efae548a48c395c4f01a17aaf1b"
+    },
+    "p002-27": {
+      "latex": "P[W>x]\\sim e^{-cx}",
+      "sha256": "a584b6197a20539beff9ccadd81a555e24597924b34f6dfb37749962dc598555"
+    },
+    "p003-36": {
+      "latex": "\\overline F(w)",
+      "sha256": "389184c2431b5268b5d911b20bde8ded08ffe28fcfa16ec321f2f485a49dfb8a"
+    },
+    "p003-37": {
+      "latex": "\\overline F(w)=P_r(W>w)",
+      "sha256": "6dba9c6b7571e5756105651c2512d7db43349631a8f1fdc57a1baf16f6aa8f09"
+    },
+    "p003-40": {
+      "latex": "\\overline F(w)",
+      "sha256": "098e220115f29db62743899d54ed8fdbe8f60de28a44400bdfe87c9f75a198bb"
+    },
+    "p004-01": {
+      "latex": "\\alpha\\frac{\\mathrm{d}\\overline F(w)}{\\mathrm{d}w}=-p\\overline F(w)",
+      "sha256": "9614e10b8bb7d0e244d8621e13ca9ae2ff28ea77ce330bd45da9626cc2fb8127"
+    },
+    "p004-02": {
+      "latex": "\\overline F(w)=C\\cdot e^{-\\frac{p}{\\alpha}w}",
+      "sha256": "d5d4243593f62fa061bfc9a746fc2bfd16579e4371b002d7fef1f19b33440883"
+    },
+    "p004-03": {
+      "latex": "f(w)=-\\frac{\\mathrm{d}\\overline F(w)}{\\mathrm{d}w}",
+      "sha256": "272ae77b0f307c5d19b131fef3e44a3e7a8e17659a176279bc7a132db0aa2a30"
+    },
+    "p004-16": {
+      "latex": "\\mathrm{BBR},\\ \\mathrm{CUBIC},\\ \\mathrm{AIMD}",
+      "sha256": "ac56ae11490be780341760e06a9aeca95f67e6ff8b652f859ffbf9a33252097d"
+    }
+  },
+  "ZH002": {
+    "p002-02": {
+      "latex": "\\mathrm{D}_{\\mathrm{prop}}\\ll\\mathrm{D}_{\\mathrm{queue}}",
+      "sha256": "575d310e06288d5855f0bd9007524e10cb7e7ea01ff99dc140a5b4283a7d01fe"
+    },
+    "p002-03": {
+      "latex": "F(t)=1-\\left(\\frac t\\theta\\right)^{-\\alpha},\\quad(t\\ge\\theta)",
+      "sha256": "8798d95e69f0f31a6bf2c503718909dd9396ec43c1c3c686b892296b1df48278"
+    },
+    "p002-05": {
+      "latex": "S(t)=1-F(t)=\\left(\\frac t\\theta\\right)^{-\\alpha},\\quad(t\\ge\\theta)",
+      "sha256": "2b3a926f23165d5590ee5260b239cbcf640cd6c6956f178799b1c2c4cd5f9be8"
+    },
+    "p003-26": {
+      "latex": "\\sigma'=\\sqrt{\\left(\\frac{\\sigma_q}{D}\\right)^2+\\sigma_\\xi^2}",
+      "sha256": "1fd10f8898aff847c59238ed3d3bedb7e3b4fdcf8603696b9756fb623ae2a794"
+    },
+    "p004-02": {
+      "latex": "\\sigma_q\\gg\\sigma_\\xi",
+      "sha256": "fb8dac5513d8e93cab0450d3d5e4f963b034cf2521fb8878c7c5dad98836b2f5"
+    }
+  },
+  "ZH005": {
+    "p001-04": {
+      "latex": "\\text{环面距离}_{st}=\\sum\\min(\\Delta x_i,L_i-|\\Delta x_i|)",
+      "sha256": "2f514eec755738555d36d3e608ed6ab5015fad41c73c42aefa59273599830454"
+    },
+    "p003-05": {
+      "latex": "x_i\\in\\mathbf{Z}_{L_i}",
+      "sha256": "122fbdb5ea0a83c09e2112880fd8f1dfc35c54725494c53a6cac07b163bc9064"
+    },
+    "p003-13": {
+      "latex": "\\delta_i\\in-\\lfloor L_i/2\\rfloor,\\lfloor L_i/2\\rfloor]",
+      "sha256": "6ded00c16ca82e4944ee06666ca5855a0f012f580daa7c5fd62f40194bdd4bec"
+    },
+    "p003-18": {
+      "latex": "C^{(j)}=0\\Longleftrightarrow j=k",
+      "sha256": "f8479246d709ee4c469fdeed36023d1f7184b258c32c15054f311251bbc98ef5"
+    }
+  },
+  "ZH007": {
+    "p002-01": {
+      "latex": "\\hat X(t)\\in\\mathbb{R}^{+}",
+      "sha256": "0267e80fb4d2371fe1a619dd982a07873c0f62fd272c1b3c3a5aef7491023c24"
+    },
+    "p002-02": {
+      "latex": "\\epsilon(t)=\\hat X(t)-X(t)",
+      "sha256": "6bbc47c5024c6ed69a1812efce4f2e139b3a4542518780205c23d4e91f0188a8"
+    },
+    "p002-03": {
+      "latex": "U(t)=f(\\hat X(t))",
+      "sha256": "b710304834da1fe2db595c2528b132bf71bf5da4a50f47aaecabfbd140f4bf1d"
+    },
+    "p002-04": {
+      "latex": "\\hat X(t)",
+      "sha256": "98a8e62e1248a5c655e00fd47aff1533f430130d0cce7a9900bf51bef12de449"
+    },
+    "p002-07": {
+      "latex": "\\forall X_1(t)<X_2(t),\\ Y_*(X_1(t))>Y_*(X_2(t))",
+      "sha256": "93fc4b6ee7045fc7920e43deb1d8879603fa2fb98c39aa8889173bc465af85e1"
+    },
+    "p002-08": {
+      "latex": "U(t)=f(\\hat X(t))",
+      "sha256": "485c1976b1273710db6f9936e040fcd98ac77a23cdb7b593754566d7011286dc"
+    },
+    "p002-09": {
+      "latex": "\\hat X(t)",
+      "sha256": "fdef778dc3726a48982bc1f14c0b237802995a8484b541271d0ca121eaa710b6"
+    },
+    "p002-10": {
+      "latex": "\\forall\\hat X_1(t)<\\hat X_2(t),\\ f(\\hat X_1(t))<f(\\hat X_2(t))",
+      "sha256": "6b3b9108c466de6b44e3ab4bbdc25b903aeeababe920cb761a4be36a2ddb765f"
+    },
+    "p002-19": {
+      "latex": "\\hat X(t_2)",
+      "sha256": "6e3e434c1db17c0fb14cfdb9c41b0421d0d4a7c98647ab24964b8a19bb43ff40"
+    },
+    "p002-29": {
+      "latex": "\\hat X(t)",
+      "sha256": "995f6ffebd4e38416c39fd0104611f12e3e4264e73c7cb118eaa390487c8da0d"
+    },
+    "p002-32": {
+      "latex": "\\epsilon_2=|\\hat X(t)-X_0(t)|=\\delta(t)>0",
+      "sha256": "f568675c0b08a444a7a1b9f1c88360ee1e64d435a48241741d67a1a28e4f5e88"
+    },
+    "p002-37": {
+      "latex": "\\hat X(t)",
+      "sha256": "84ac31becac9dd88ca67ad04e5ffd50ca3a0753733fbb26729894f4c579df9b4"
+    },
+    "p002-38": {
+      "latex": "D(\\hat X-X)\\ge\\frac{1}{I(\\theta)}",
+      "sha256": "2f204236eb6598451e7ffb0acf69a9960060b79253955c1976254a44b611978e"
+    },
+    "p003-03": {
+      "latex": "Y(\\hat X)=g(f(\\hat X))=Y_*(\\hat X)",
+      "sha256": "ec2c89407b4ac185e63d9fb01013bf1c8d788b69256318d0e182e6951c3166ff"
+    },
+    "p003-04": {
+      "latex": "\\hat X",
+      "sha256": "685e84b4658e1e47a8a5eb840a4d57d3da93cefb15cef620f4d4220edcf2ef62"
+    },
+    "p003-05": {
+      "latex": "\\hat X(t)=X(t)+\\epsilon(t)",
+      "sha256": "dcf8646487fc7f6ffd41b94b44b3e3598e8f1cb8da7c0debf499c46575c4a4d0"
+    },
+    "p003-07": {
+      "latex": "E[\\hat X(t)]=X(t)",
+      "sha256": "206f1d7a715e6b990945cb8806fe90c247045ff7a3ce73b33008971bcd77a69a"
+    },
+    "p003-10": {
+      "latex": "Y(\\hat X)",
+      "sha256": "c212106de31aa316c3bbedc5b64e19b520e41792ab434aecefda77d06b51001d"
+    },
+    "p003-11": {
+      "latex": "Y(\\hat X)",
+      "sha256": "f6baa6ebb67c367477cc106fb328ee250de6d06a103e948a7fa4e5a42760bfba"
+    },
+    "p003-12": {
+      "latex": "E[\\hat X]=X",
+      "sha256": "c2f76bc33ec2126abfbed18341125d5c0212f139d9cc605f54c5ec0ded846c46"
+    },
+    "p003-13": {
+      "latex": "E[Y(\\hat X(t))]<Y(X(t))=Y_*(X(t))",
+      "sha256": "d6d1c3029361c20c878a9f7de41ca81fd74be1b78c17650b4df14259e70c7458"
+    },
+    "p003-15": {
+      "latex": "Y(\\hat X)",
+      "sha256": "4c67df3a4e9073dc3100eecdbc9841ee6185a36617757d93ecf5fa1b413c67cc"
+    },
+    "p003-16": {
+      "latex": "E[Y(\\hat X(t))]\\le Y(X(t))-k\\cdot D(\\epsilon(t))",
+      "sha256": "cda5c9f9ed25cc5a2b7f781b2632de3d0a7ffff53639715f7facc81b9002cf98"
+    },
+    "p003-17": {
+      "latex": "Y(\\hat X)",
+      "sha256": "e4759bdf5b85b487b1aa58201c8ded877c4b5e25d4a9a0295e6bb3ae07a8bf43"
+    },
+    "p004-01": {
+      "latex": "E[Y(\\hat X(t))]\\le Y(X(t))-k\\cdot\\sigma_{\\min}^2",
+      "sha256": "4f2feca941be5be488f3df60258bee1e3dca947f2da3bd9d15ad248b1a9daf49"
+    },
+    "p004-02": {
+      "latex": "Y_{\\max}^*=\\sup_{X\\in\\mathbb{R}^+}Y_*(X)",
+      "sha256": "51c9348a86491e51cd103d95135255e7e4c6765f4027f0eae2953cd433b688a0"
+    }
+  },
+  "ZH008": {
+    "p001-05": {
+      "latex": "F\\ll T_0",
+      "sha256": "7b33d94cb2101627d91e3ccb199bce199e2d5a72b9aa2dd7fd5e4217b1aeb043"
+    },
+    "p001-09": {
+      "latex": "F\\gg T_0",
+      "sha256": "d76113784f99c1eda00e81c29b76ac9a4ce2527603e6fd45729c894974aeb756"
+    },
+    "p002-07": {
+      "latex": "F<T_0,\\quad P\\approx0",
+      "sha256": "be99abdf6ce04f0eb40bdb1e6c88f90474f7c23a637fd029f66864edae6063ea"
+    },
+    "p002-15": {
+      "latex": "\\begin{cases}\\frac{\\mathrm{d}F}{\\mathrm{d}t}=\\alpha\\cdot(F_{\\max}-F)-\\beta\\cdot C\\cdot F\\\\\\frac{\\mathrm{d}C}{\\mathrm{d}t}=\\gamma\\cdot F\\cdot(1+\\delta\\cdot P)-\\mu\\cdot C\\\\\\frac{\\mathrm{d}P}{\\mathrm{d}t}=\\rho\\cdot F\\cdot(1-P)-\\lambda\\cdot C\\cdot P-\\eta\\cdot(P-P_{base})\\end{cases}",
+      "sha256": "73016147b89b0dba1314147bbcf2cbb0f81809aea2ef812ad03365e8ef4e5726"
+    }
+  },
+  "ZH009": {
+    "p001-10": {
+      "latex": "\\mathrm{E}[S]=\\frac1\\mu,\\quad\\mathrm{E}[S^2]=\\mathrm{Var}(S)+(\\mathrm{E}[S])^2",
+      "sha256": "01bdb1bd10e2ef7ed4f501a7e12c60ca155b11dfd9ba3dd48f20fb71fb5b91f0"
+    },
+    "p001-14": {
+      "latex": "y=\\frac{ab\\cdot x^2+a}{2x^2+2ax}=\\frac{a(bx^2+1)}{2x(x+a)},\\quad\\text{其中 }x<a",
+      "sha256": "0f43545de9f68c5c21f7f38d689d071a27ae9dd74d4830987195ba6218032ba5"
+    },
+    "p001-28": {
+      "latex": "\\mathrm{Var}(S)\\mu^2\\gg 1",
+      "sha256": "b59c04be6bfe21f07e4ce3ab1f7adf67993b61c4d484dda0bca39491c47d4193"
+    },
+    "p002-11": {
+      "latex": "C_a=\\frac{\\text{到达间隔时间的标准差}}{\\text{到达间隔时间的均值}}=\\frac{\\sqrt{\\mathrm{Var}(X)}}{\\mathrm{E}[X]}",
+      "sha256": "37dc86f7367c33b6053b3968fb918dadaa0243041f40ded72de94c933767a8e7"
+    },
+    "p002-13": {
+      "latex": "C_a\\gg 1",
+      "sha256": "6d3cbc98630a55d1116e678063f086f1a7fa88afdedd17837913ec3d9dcfa546"
+    },
+    "p002-16": {
+      "latex": "C_s=\\frac{\\sqrt{\\mathrm{Var}(S)}}{\\mathrm{E}[S]}",
+      "sha256": "86240da9f71cdea5523c5deaa0bbf9f1bc445604c4e5c7433561633b797afe8e"
+    },
+    "p003-01": {
+      "latex": "C_a=\\frac{\\sqrt{\\mathrm{Var}(X)}}{\\mathrm{E}[X]}\\to1",
+      "sha256": "858d253c9a20139722a51ab887e58ee1c91d1fc0c9c2d0a7eddf8cc5065a4dbf"
+    }
+  },
+  "ZH013": {
+    "p002-01": {
+      "latex": "W\\propto\\sqrt{\\frac{1}{p}}",
+      "sha256": "f7e3d0868f0d2874d925068dac5f16ef4b65e40dd9a353cecce2322ee4b0748f"
+    },
+    "p002-05": {
+      "latex": "p(q_{avg})=\\begin{cases}0,&q_{avg}<\\mathrm{Min}\\\\P\\cdot\\frac{q_{avg}-\\mathrm{Min}}{\\mathrm{Max}-\\mathrm{Min}},&\\mathrm{Min}\\le q_{avg}\\le\\mathrm{Max}\\\\1,&q_{avg}>\\mathrm{Max}\\end{cases}",
+      "sha256": "ef86900c20f2a8e4c95dd1fd5b4fcbd49534ada0fa07f9c8f6a471727c7f178c"
+    },
+    "p003-01": {
+      "latex": "I=\\frac{5\\mathrm{ms}}{\\sqrt{\\mathrm{count}}}",
+      "sha256": "6fdddba724d24611acccbf4db033d0a9b98a8e5553d02413fb8d02c218b42b75"
+    },
+    "p003-02": {
+      "latex": "\\frac{1}{\\sqrt{\\mathrm{count}}}",
+      "sha256": "60550c5c1b4d14888ffb5f9222ba42ad0d985ba316359b99d1d6429ac8f3d9f9"
+    },
+    "p003-03": {
+      "latex": "\\sqrt{p}",
+      "sha256": "3a3ce340b2d1bc1cc733e2214d9b8b4e3963aac11c7c7a0217f5ced3114be356"
+    },
+    "p003-04": {
+      "latex": "W\\propto\\sqrt{\\frac{1}{p}}",
+      "sha256": "7053d365369033b4ff2b58090c78e045ef1412aa26a29dc548160d6c70c7bdad"
+    },
+    "p003-05": {
+      "latex": "\\sqrt{p}",
+      "sha256": "e5bd8dc814254cabbc2d5b09c9713bcdda58fd3162533ffed92e05648a796444"
+    },
+    "p003-08": {
+      "latex": "T=\\frac{W}{R}\\propto\\sqrt{\\frac{1}{p}}=k\\cdot I",
+      "sha256": "ea00db37e4a81db1c13633c2c9f890aac511f278de037d5df7655226f68c1265"
+    },
+    "p003-09": {
+      "latex": "I\\propto\\frac{1}{\\sqrt p}\\propto\\frac{1}{\\sqrt{\\mathrm{count}}}",
+      "sha256": "79eb835c7f07ee6e1bcf18c300f7578b726235fe1023e2c68c1b9562349d92d8"
+    }
+  },
+  "ZH014": {
+    "p001-04": {
+      "latex": "d\\text{-正则平坦随机网络}",
+      "sha256": "0c8132e1333208e8da9d911b8e3fcdaa3a3a499f7ad313ffac8682ce321d32f8"
+    },
+    "p001-06": {
+      "latex": "h(G)=\\min_{\\substack{S\\subset V\\\\1\\le|S|\\le |V|/2}}\\frac{|\\partial S|}{|S|}",
+      "sha256": "ad953ba0d4fefdf57d2a32b6b539c219aa184e2c35dec538f15756116f1dec47"
+    },
+    "p002-01": {
+      "latex": "d\\text{-正则图}",
+      "sha256": "22c47cc41a26225be3ccaa8944a2a3abd0ed2c87acfb50cf030d2730b66448d5"
+    },
+    "p002-03": {
+      "latex": "h(G)\\ge\\frac{d-\\lambda_2}{2}=\\frac{d-2\\sqrt{d-1}}{2}-o(1)=\\Theta(d)",
+      "sha256": "ea43abe5eadebf1975b8ec46720b5815086eb7f343a0b50a69564c02b7181f6f"
+    },
+    "p002-08": {
+      "latex": "s\\text{-}t",
+      "sha256": "ae1eed4c322c0c1a1ec985c669d2ae58fa59e4fe3fcc8f1bb98fcec96f1df778"
+    },
+    "p002-12": {
+      "latex": "S\\subset V,\\ |S|\\le\\frac{N}{2}",
+      "sha256": "6c8f316e25cab0ddda97bdf63a4d5a5002a9b2839d3e2d9618bf9a4b864201aa"
+    },
+    "p002-15": {
+      "latex": "s\\text{-}t",
+      "sha256": "983de1f3c6ec09dd0846c0cc18acc128d1f88bfe516829d2febf25f82637f721"
+    },
+    "p002-16": {
+      "latex": "\\le\\mathit{min}(\\text{核心链路数},\\text{上行链路数})\\ll\\Theta(d)",
+      "sha256": "a1b5f21c6100951d2ba0fadfe968c7faf9b39ac56f4e13576d844a99dab182dd"
+    },
+    "p003-01": {
+      "latex": "=\\frac{k^2}{2}=\\text{pod内节点数}",
+      "sha256": "97db7390296a5b4988af37ea36b1a5a6d819340683f49ddcbbaad76319d04fb1"
+    },
+    "p003-05": {
+      "latex": "dN\\gg N^{2/3}",
+      "sha256": "d43b84489af39f4c91f19cc3ebf818c4f847adfc0299639789661cb03758cde7"
+    },
+    "p003-07": {
+      "latex": "s\\text{-}t",
+      "sha256": "d883f5a036a87ec2a76232dfcdafbf68673e7f17f87ffb701684b3913ef8bd9e"
+    },
+    "p003-08": {
+      "latex": "s\\text{-}t",
+      "sha256": "f1134c1edd5f4b1b1506df9abae9f29d428ae4429dd44afea1309e7303daf0db"
+    },
+    "p003-13": {
+      "latex": "d\\text{-正则随机图}",
+      "sha256": "49bac844ebc1392701393a552cd6f9edca241c9a9e89cd1b97df91213409f259"
+    },
+    "p003-20": {
+      "latex": "|B_r(v)|=1+d+d(d-1)+\\cdots+d(d-1)^{r-1}",
+      "sha256": "b745e7dd21afeb82e44c7e0f195ceb61249eceb7ab26da02741970aae5cf7a8c"
+    },
+    "p003-21": {
+      "latex": "2\\sim4",
+      "sha256": "30d814dcc66187ca9774d4754f369f08706ed89b3d704e3c34be0abe4dc4c996"
+    },
+    "p003-26": {
+      "latex": "d-\\text{正则随机图}",
+      "sha256": "90811196ab54e89fd0ebbb88005519a384ea53c492a546559c83abfa555f2028"
+    }
+  },
+  "ZH015": {
+    "p001-07": {
+      "latex": "1990\\sim2010",
+      "sha256": "57811a193a3d0099fa69853d3637ce0992fb5631344b710a177cdb3421278d70"
+    },
+    "p001-13": {
+      "latex": "\\text{capacity-seeking}",
+      "sha256": "d5f34a2b4d6f2718c9ba2bb0a2a500d8ab19a41151c64af42cfbb5f42ca863cf"
+    },
+    "p001-14": {
+      "latex": "2\\sim10",
+      "sha256": "c0d96cbb8c3760fe5e5703943cb2a6cb9a924092ad6438c6ee320bcf8cc31325"
+    }
+  },
+  "ZH016": {
+    "p001-03": {
+      "latex": "\\text{Loss-based}",
+      "sha256": "bf45faaf66f28da1cf8355403c2b14838958df54756d7063ae6f67d9f644bd68"
+    },
+    "p001-04": {
+      "latex": "I=\\frac{\\text{吞吐}}{\\text{时延}}",
+      "sha256": "300a42dcbb07b6b6c2717fa2a7d7129ce1991d159c589af3f7fe94e2c501e610"
+    },
+    "p001-14": {
+      "latex": "\\text{I\\_peak}",
+      "sha256": "a82077680bff761d66c3d63e59603e7051a0d42172f08075dfd103a069e5e1f5"
+    },
+    "p002-02": {
+      "latex": "\\text{Reno-AIMD}",
+      "sha256": "f6fe2158b1b14874a6d51240f7785665d4f84dcad141bd882695518dd15ffa55"
+    },
+    "p002-06": {
+      "latex": "\\text{Delay-based}",
+      "sha256": "42d47cc28de9cca8601b3d26b5ce0e97fcbdf1b031cea8cc9e13a6b6cf5609b9"
+    },
+    "p002-07": {
+      "latex": "\\text{Loss-based}",
+      "sha256": "8a38a8fc233c989468df413ea23944091667d4c029dd97f4d0e4f9d16bc754c8"
+    }
+  },
+  "ZH017": {
+    "p002-01": {
+      "latex": "f_1(x)=\\lfloor\\log_\\alpha x\\rfloor,\\quad\\alpha=2(\\text{首选}),3,\\ldots",
+      "sha256": "18b9d30e0990de0b4fae9c3054b02880afb5669da89a4f333bb7a3521f2e12c6"
+    },
+    "p002-02": {
+      "latex": "f_2(x)=\\left\\lfloor\\frac{\\ln x}{k}\\right\\rfloor,\\quad k=0.8,1,1.2",
+      "sha256": "18544077caed9d2a037ec169c98e35e57ab4d0c6278933cd3fc99aafe6a0980b"
+    }
+  },
+  "ZH018": {
+    "p001-14": {
+      "latex": "\\int_a^b[\\rho(x,t_2)-\\rho(x,t_1)]\\,\\mathrm{d}x=\\int_{t_1}^{t_2}[q(a,t)-q(b,t)]\\,\\mathrm{d}t",
+      "sha256": "56674ca566a914997f2c8fd460039bb2358859382f2794d6e5fbc1b00eb01378"
+    },
+    "p001-16": {
+      "latex": "N(t)=\\int_x^{x+\\Delta x}\\rho(\\xi,t)\\,\\mathrm{d}\\xi",
+      "sha256": "b5c099267d3dab52c03d5a7bdd9afbee6c6bf46660e4b8f5ca36fd7e9b0d5b60"
+    },
+    "p001-18": {
+      "latex": "\\int_x^{x+\\Delta x}\\frac{\\partial\\rho}{\\partial t}\\,\\mathrm{d}\\xi=q(x,t)-q(x+\\Delta x,t)",
+      "sha256": "2832542f92b8f01cd956247ae03bf7233ce90f613a4da92ddf6d678b4d8b6af8"
+    },
+    "p002-22": {
+      "latex": "\\text{Rankine-Hugoniot}",
+      "sha256": "44c30b98775f2bb30972e32b4ceb125a57b7b66944b585ba8e177eb7f484bfc1"
+    },
+    "p003-03": {
+      "latex": "\\rho\\ll\\rho_j",
+      "sha256": "b078baf7efdaf2ebf631ea9300b6b3ad24a06354532bd39c4fa88b7b4802eb80"
+    }
+  },
+  "ZH019": {
+    "p001-02": {
+      "latex": "\\min\\{\\text{生成带宽},\\ \\text{消费带宽}\\}",
+      "sha256": "be5d40156bf119f17cc236e2e0f6d729168f8fa3dc5a858f66322015bb734dfa"
+    },
+    "p001-05": {
+      "latex": "\\text{app-limited}",
+      "sha256": "5e771df8fc3d540aaf3c3eff2d4e8ae6b2650a76611ae18e39794f0cb4941c62"
+    },
+    "p001-07": {
+      "latex": "\\text{capacity-seeking}",
+      "sha256": "78bc5cbbdadf4b172b0be8ce422418546115582b452071aed4dac31805b2ea4d"
+    },
+    "p001-08": {
+      "latex": "\\text{capacity-seeking}",
+      "sha256": "0fe39ab8514a757aa13afddd4c689fa8375f4211116655ac5afb881ec60b12de"
+    },
+    "p001-11": {
+      "latex": "\\text{app-limited}",
+      "sha256": "7a21572091788c1d2d73c726a259ff25b2bc623a03aba50629114cdcbdd04c48"
+    },
+    "p002-01": {
+      "latex": "5\\mathrm{ms}\\sim100\\mathrm{ms}",
+      "sha256": "701d042c4eb1070f5fb82c8776868aedcba723e4cbe7dfc63ecaa6505ca643df"
+    },
+    "p002-02": {
+      "latex": "\\mathrm{P99},\\ \\mathrm{P999}",
+      "sha256": "95ce5f9dda04c99183ce2cf93e82d16dd646bd6bbba5a18a9f39fbe7b180d7fc"
+    },
+    "p002-03": {
+      "latex": "\\text{capacity-seeking}",
+      "sha256": "e7c595f1b5ac6fc096d00782cc75037e23ef3ce390dab3dd557ebc9d455c9a8e"
+    },
+    "p002-07": {
+      "latex": "\\text{RFC-Must}",
+      "sha256": "3be46a79d423d7378ba3b13be2af1c4a0aa3abca7c459fc3e3cd01d92923b5d7"
+    }
+  },
+  "ZH020": {
+    "p002-13": {
+      "latex": "\\hat\\mu_i",
+      "sha256": "555cc269b503d0298288a084bc021a38a49b3d760ff62c647998532c7de7c6ea"
+    },
+    "p002-14": {
+      "latex": "t_n^*=\\frac{n}{\\lambda}-\\hat\\mu_{i(n)}",
+      "sha256": "20a4558cc7fcb0968650f3156ce421c5cd2bf277df736d1b7cc2a2bac316fb03"
+    },
+    "p002-17": {
+      "latex": "\\hat\\mu_i(t-\\tau_i)",
+      "sha256": "e335405d5384d6eec4e342dfe800f125185befc84138b013f7104d8fc8b6f925"
+    },
+    "p002-19": {
+      "latex": "\\epsilon_i(t)=D_i(t)-\\hat\\mu_i(t-\\tau_i)",
+      "sha256": "d42d74287e4cbb2b3e00aae8a213cfeb4f6dff64f64a2733c343ecea6c10b646"
+    },
+    "p002-22": {
+      "latex": "\\tau_i=\\hat\\mu_i-\\min_j\\hat\\mu_j\\in[0,\\Delta\\mu]",
+      "sha256": "4553faf9e4171dc92543d69d70d7510e83e78a38c7074ef9f8f298a670688c6c"
+    },
+    "p003-05": {
+      "latex": "\\Delta\\mu\\uparrow\\Rightarrow\\tau_i\\uparrow\\Rightarrow\\rho_i(\\tau_i)\\downarrow\\Rightarrow\\mathrm{Var}(\\epsilon_i)\\uparrow",
+      "sha256": "45ee8b489eccaa6d1142bd03391522112ea09ea7e0c272108b66b1752e5cc5c4"
+    },
+    "p003-16": {
+      "latex": "p_{\\mathrm{reorder}}=Q\\left(\\frac{\\frac1\\lambda}{\\sqrt{\\sigma_{\\epsilon,i}^2+\\sigma_{\\epsilon,j}^2}}\\right)",
+      "sha256": "e8f979d4b3308e6a774d5d41e11d314c23664d3498f0b3e2add2b138c284728f"
+    },
+    "p003-22": {
+      "latex": "\\sim10^{-13}",
+      "sha256": "a3f16b5a76cfd7da67696377c16f2b1150f30bc0f2e5afeb41558ff6c502f937"
+    },
+    "p003-23": {
+      "latex": "\\sim8\\%",
+      "sha256": "e05aa8c87825501b4d7112ba375841ddc369f9de3c6ad50085a3edad0ee5d305"
+    },
+    "p003-25": {
+      "latex": "\\mathbb{E}[Q]=\\frac{\\sqrt{\\sigma_{\\epsilon,1}^2+\\sigma_{\\epsilon,2}^2}}{\\sqrt{2\\pi}}",
+      "sha256": "48182e3a9caafedab6cabbed72b8babc18ca3ef69e4ef5adb0fdc0bcf5d3ebbd"
+    },
+    "p004-01": {
+      "latex": "\\mathbb{E}[R_i]\\approx2\\sigma_i\\sqrt{2\\ln(\\lambda_i\\mu_i)}",
+      "sha256": "2a4c1a805accdee62ef28f0f1f1fcec522bda0480d00d05ab4354d3f994b0520"
+    },
+    "p004-05": {
+      "latex": "\\mathbb{E}[R_i]\\approx2\\alpha\\mu_i\\sqrt{2\\ln(\\lambda_i\\mu_i)}",
+      "sha256": "a57ea8e1a9827f2091909f542c760b8ee85a87c9237a82054d44540052c55df6"
+    },
+    "p004-15": {
+      "latex": "P(Q>q)\\sim q^{-(\\alpha-1)}",
+      "sha256": "c66405559a33b58b9b73875148d5ede6a5472b07a5fa6d1324aaa757368890a7"
+    },
+    "p004-18": {
+      "latex": "e_B(\\theta)=\\bar R+\\frac\\theta2\\mathrm{Var}(R)+\\frac{\\theta^2}6\\mathbb{E}[(R-\\bar R)^3]+\\frac{\\theta^3}{24}\\mathbb{E}[(R-\\bar R)^4]+\\cdots",
+      "sha256": "3cf171cc5e07abf6d99d04ed7c126b076e959588762fda8f0d0f03443d2da702"
+    },
+    "p004-20": {
+      "latex": "e_B=\\bar R",
+      "sha256": "61bfdb4ed60061669e18debcccff5340ea0891f4ab7cacae617bbf19a0f4bbdc"
+    },
+    "p004-26": {
+      "latex": "g\\ge Q^{-1}(p_0)\\sqrt{\\sigma_{\\epsilon,i}^2+\\sigma_{\\epsilon,j}^2}-\\frac1\\lambda",
+      "sha256": "b7ce75626f379cddae0baa62fa1df6f767955ae883d20f6fb163e1f2d4e1f41c"
+    },
+    "p005-01": {
+      "latex": "\\eta=\\underbrace{\\frac1{1+\\lambda g^*}}_{\\text{保护间隔损失}}\\cdot\\underbrace{(1-p_{\\mathrm{overflow}})}_{\\text{缓冲区溢出损失}}\\cdot\\underbrace{\\frac1{1+K_{\\mathrm{extra}}/W_{\\max}}}_{\\text{窗口限制损失}}",
+      "sha256": "c0d67db70511a593104b738322f9d3f028576906a3498adf03a42dec3e0e1ae9"
+    },
+    "p005-05": {
+      "latex": "\\sim\\sigma^3",
+      "sha256": "a6f35354795af43769a31d3ea5512765e8c96c4985ca7d53ddd5a0cda14d69ed"
+    },
+    "p005-06": {
+      "latex": "\\sim\\sigma^4",
+      "sha256": "9bc4c4006c4973504cdbd6e1b99924458ca68a65aed85aa9a60bf295c397c2c5"
+    }
+  },
+  "ZH022": {
+    "p001-04": {
+      "latex": "\\text{net.ipv4.tcp\\_rmem}",
+      "sha256": "fab9fe388a2dc5767cd6924d3f63a80d1e50a28e0f21c8b88aad110ec7cb9ac6"
+    },
+    "p001-05": {
+      "latex": "\\text{net.ipv4.tcp\\_wmem}",
+      "sha256": "e62cc9732c01abd746cdba1c120820dcaca11e8e3ebec741eae59636edfc496d"
+    },
+    "p001-12": {
+      "latex": "\\frac{\\text{buff\\_size}}{\\text{有效吞吐}}",
+      "sha256": "980bba927e55c5b31ead4c2c1e36c262d9d9e8d85bb9768c692a48ef17605181"
+    },
+    "p001-14": {
+      "latex": "T=\\frac{\\beta}{RTT}\\sqrt{\\frac1p}",
+      "sha256": "179d67626fb082ca91c8300de8f7c9f58f880b9b951b1e0c8f3cab224f3acc3e"
+    }
+  },
+  "ZH023": {
+    "p001-12": {
+      "latex": "\\sigma_T=\\sqrt{\\mathrm{Var}[T]}=\\frac{1}{\\mu(1-\\rho)}",
+      "sha256": "cb4db854bdb3177f1caebe311084815576bb3c3976a5be57aac77cfae9aa0038"
+    },
+    "p002-01": {
+      "latex": "J=\\max(0,;\\sigma_T-B)",
+      "sha256": "0f47c8aed12900a9df5daa825f1bfda4643e592238a7b4de1c5c7a7155b231c8"
+    },
+    "p002-07": {
+      "latex": "D=\\frac1{\\mu(1-\\rho)}+\\max\\left(0,;\\frac1{\\mu(1-\\rho)}-J\\right)",
+      "sha256": "ad6acec12961d288b59d1e1aa6c7e31507207c9394e5e5e3b726b71260f83b7f"
+    },
+    "p002-18": {
+      "latex": "D=\\frac2{\\mu(1-\\rho)}-J\\xrightarrow{\\rho\\to1,;J\\to0}+\\infty",
+      "sha256": "f8e45deac2961cf680a269f38489ca6d3a0fea3f20c44a2e05bd7657c181d079"
+    },
+    "p002-28": {
+      "latex": "J=\\underbrace{\\frac2{\\mu(1-\\rho)}}_{\\to+\\infty}-D_{\\max}\\xrightarrow{\\rho\\to1}+\\infty",
+      "sha256": "b7eaab5b7cd13e42234c0adefea3b12524e01586064389aeb92d2fc3dbe0b4c5"
+    }
+  },
+  "ZH024": {
+    "p003-06": {
+      "latex": "d=16,24,\\quad\\mathrm{h}=2,4",
+      "sha256": "eb6f02779cec931b87d06da266a40b248e971540fc08e5670a56b886b2d74cf3"
+    },
+    "p003-07": {
+      "latex": "85\\%\\sim98\\%",
+      "sha256": "43e52ca3e817e56ec9a8437c8886bd3e6e8bfebcc573d23d791a07e162c90cf6"
+    },
+    "p003-23": {
+      "latex": "\\left[\\left(1-\\frac1d\\right)^h\\right]^d",
+      "sha256": "4503c9ae1331a346bbec73e4f22227ffc62991a5c6063a14b37033a2b1a6e93c"
+    },
+    "p003-29": {
+      "latex": "\\left[\\left(1-\\frac1d\\right)^h\\right]^d=e^{-h}",
+      "sha256": "432073dff047b8e7c8e277b81da07306ab6a4f6508e220c59891e8aeee427e9a"
+    },
+    "p003-37": {
+      "latex": "85\\%\\sim98\\%",
+      "sha256": "5a0f5469d5d80cdbf537824d3b6223895f450aa5307dd7761edea76a24bbc9b6"
+    },
+    "p003-73": {
+      "latex": "\\frac{p\\cdot d}{n}=P(\\text{路径长度}=3)",
+      "sha256": "aaebd6ae70c88116f4f8daa3134ac3bd271ae233b77e83b43487ebedbdb61edd"
+    },
+    "p004-09": {
+      "latex": "\\left(1-\\frac1n\\right)^{pd^2}",
+      "sha256": "61c3b35fcc9d9a3034bbda402a21f83149fbb8d8eb2b6e4f314d56ebcc15254a"
+    },
+    "p004-10": {
+      "latex": "\\left(1-\\frac1n\\right)^{pd^2}\\approx e^{-\\frac{pd^2}{n}}",
+      "sha256": "787dc141cae1819e26625751af6d64149d8bfa59276263974cbe63ed0878275c"
+    },
+    "p004-13": {
+      "latex": "P(\\mathrm{PathL}=5)\\approx e^{-\\frac{pd^2}{n}}",
+      "sha256": "4672f30db99e7f86ff33c3113e900ea8ef54f8b20159c2e808ea8994d68b4ed4"
+    },
+    "p004-16": {
+      "latex": "\\begin{aligned}&P(\\mathrm{PathL}=2)=6.4\\%,\\ P(\\mathrm{PathL}=3)=12.8\\%,\\ P(\\mathrm{PathL}=4)=80.8\\%,\\\\&P(\\mathrm{PathL}=5)=0.03\\%\\end{aligned}",
+      "sha256": "2a9d1486246eb3185b6f9771184c46dce1f0f6337fc6b5fc2d31462c5ef80363"
+    },
+    "p004-26": {
+      "latex": "\\mathrm{WP}_0(t),\\ \\mathrm{WP}_0(t),\\ \\mathrm{IR}(t),\\ \\mathrm{OR}(t)",
+      "sha256": "f3c2275f5bb041e82902585e30be113a5e09a8c7893bfdcf0963a44d8b58f6cb"
+    }
+  },
+  "ZH025": {
+    "p002-05": {
+      "latex": "\\forall e=(u,v)\\in E",
+      "sha256": "68417e59e8de2d5df5fdd34e69505fc707626d303ffc4acb37a757335fcc1868"
+    },
+    "p002-12": {
+      "latex": "\\sum_v f(u,v)=\\sum_v f(v,u)",
+      "sha256": "be4c792ff53ddfdb41888589f4dcd88f7f9daa614fd481efb16ddd45248ba0de"
+    },
+    "p003-08": {
+      "latex": "S,\\ T",
+      "sha256": "38ea4a57946e5935e0246cd2cd005fab8c8e67252f8cb34f7a01e2988094ad7d"
+    },
+    "p003-09": {
+      "latex": "s\\in S,\\ t\\in T,\\ S\\cap T=\\emptyset,\\ S\\cup T=V",
+      "sha256": "d86e07c2a6f4ceb695d34180115b06c2abeb1cac3445e17a5c6a91ab2530db81"
+    },
+    "p003-11": {
+      "latex": "C(S,T)=\\sum_{u\\in S,v\\in T}c(u,v)",
+      "sha256": "fcc0cfe40f317098a0a82f8d71fa56a52854f03cf1b79fccd5b1cfbadb950427"
+    },
+    "p003-38": {
+      "latex": "L,\\ S",
+      "sha256": "234541740293b33a688527310723ecaef64ed8088509d2b54ec3f3ed22301398"
+    },
+    "p004-01": {
+      "latex": "|\\partial S|\\ge h(G)\\cdot|S|,\\quad h(G)=\\Theta(d)",
+      "sha256": "c8c2dd4b49eb4cc66144e66e7d393d3a810250bf18ecca3d526c29b1f26c805e"
+    }
+  },
+  "ZH026": {
+    "p001-08": {
+      "latex": "\\tau\\in[0,\\delta],\\ \\delta\\ll RTT",
+      "sha256": "49b83923bdd3f25687692c54ca22c49d3ddd9a644c03645c85343a62a303057f"
+    }
+  },
+  "ZH027": {
+    "p001-02": {
+      "latex": "\\text{buff\\textbackslash\\_size}\\propto\\frac1{\\sqrt n}",
+      "sha256": "241003f85d6d2c398ac668d065be2f11bf9d7b6c8e3877def7b3d5597e659721"
+    },
+    "p001-16": {
+      "latex": "\\mathrm{Var}(\\cdot),\\ \\sigma(\\cdot),\\ \\mathrm{E}\\left[\\frac SR\\right]",
+      "sha256": "a626da7b24b28742c6bf0307fc0da89a6bf11d1d2314a112942b2b9411186e43"
+    },
+    "p002-03": {
+      "latex": "\\text{buff\\textbackslash\\_size}\\propto\\frac1{\\sqrt n}",
+      "sha256": "22f366eccca3c8432d525e506bf4fbc871f307328bb63c914a35b73bbba5eb7a"
+    },
+    "p002-06": {
+      "latex": "\\mathrm{Var}(\\cdot),\\ \\sigma(\\cdot),\\ \\mathrm{E}\\left[\\frac SR\\right]",
+      "sha256": "746ea2bb9fec2b7abcbea8526a99454760619a7e9165233179ef743f9de0c481"
+    },
+    "p003-03": {
+      "latex": "50\\mu\\mathrm{s}\\sim500\\mu\\mathrm{s}",
+      "sha256": "b3d2993ff1452ce4e43577d7c359773dd8f07a05a2345a6728f8ee141bbbe3eb"
+    },
+    "p003-04": {
+      "latex": "1\\mathrm{ms}\\sim50\\mathrm{ms}",
+      "sha256": "08f46251b7d1b6cbf2fa507c67c266fe0bea7cea754345a4addc664c0e490c0b"
+    },
+    "p003-05": {
+      "latex": "\\mathrm{AQM}\\quad\\text{和}\\quad\\mathrm{AIMD}",
+      "sha256": "c93b25bf1e4b14a3b864ef5dec16e6b99e93aaf7867be955a8ae473db328e14f"
+    }
+  },
+  "ZH029": {
+    "p001-04": {
+      "latex": "\\text{loss-based}",
+      "sha256": "f888f1260e119d921208a4dcb5846df03485c72efcf2146f32b9a28eaac7f1f4"
+    },
+    "p001-05": {
+      "latex": "\\text{delay-based}",
+      "sha256": "934016ff404a325357c2a7609d47495d12bfa6054bd9c989ad9d75ca4112dce1"
+    },
+    "p001-33": {
+      "latex": "\\text{loss-based}",
+      "sha256": "b06c864c229fda797ea0f84c1ce1929ff10bae44fe984fd2e1049dfa9f2ee41a"
+    },
+    "p001-34": {
+      "latex": "\\text{delay-based}",
+      "sha256": "6c6bfca92ac225d2a734e065865fbad802241263a69b374a1339134b216e1b29"
+    }
+  },
+  "ZH030": {
+    "p001-04": {
+      "latex": "\\prod x_i^{\\alpha_i}",
+      "sha256": "f381c7c388bb40661302751c8bf9fab5962d70977f58962202cf400274a602ae"
+    },
+    "p002-02": {
+      "latex": "\\begin{aligned}\\max_x\\quad&f(x)\\quad\\text{（总效用，如 }\\sum\\alpha_i\\ln x_i\\text{）}\\\\\\mathrm{s.t.}\\quad&g(x)\\le c\\quad\\text{（带宽约束，如 }\\sum x_i\\le C\\text{）}\\\\&x\\ge0\\end{aligned}",
+      "sha256": "1df53462dbbc5a3d696ba2b7230b5ce36de7445a85a91ba07ace83ab5dd28ade"
+    },
+    "p002-18": {
+      "latex": "\\frac{\\partial L}{\\partial x_1}=\\frac1{x_1}-p=0\\Longrightarrow x_1=\\frac1p",
+      "sha256": "29633a5dfa439a1765a9048cb5e250ac1156694e642592a76de5758e7066ab55"
+    },
+    "p002-19": {
+      "latex": "\\frac{\\partial L}{\\partial x_2}=\\frac1{x_2}-p=0\\Longrightarrow x_2=\\frac1p",
+      "sha256": "35bdf421ed91060717f6df22e3fae1883586538148016910c25e0eaa96802b06"
+    },
+    "p002-21": {
+      "latex": "\\frac{\\mathrm{d}D}{\\mathrm{d}p}=-\\frac2p+100=0\\Longrightarrow p^*=0.02",
+      "sha256": "aea66bd7d36e39286ef7ddf5a770eb5cc560da8adb649a2e247a7d482fa2f58e"
+    },
+    "p003-08": {
+      "latex": "\\prod(x_i-d_i)^{\\alpha_i}",
+      "sha256": "b0d534e981f132fcefc687432bdd4779710d8126cc824bb85c7a8d7e4f1b3bd7"
+    },
+    "p003-12": {
+      "latex": "x\\propto W\\propto\\frac1{\\sqrt p}",
+      "sha256": "ae6daef724825c0ef15ce3494941a31076c016eabe34657d4cc66748c8aa2200"
+    },
+    "p003-17": {
+      "latex": "\\alpha-\\text{公平}",
+      "sha256": "75600ab88d71d7576fb7a4e7943fd6a7bf00567082c6131c80b59f83ac32e337"
+    },
+    "p003-29": {
+      "latex": "\\text{TCP公平}",
+      "sha256": "18fb26f902e04bb6ebe2a8449d0eb277256749765dc8e977b597247ecc5efcc6"
+    },
+    "p003-30": {
+      "latex": "\\alpha-\\text{公平}",
+      "sha256": "453e14bd4ca48cf2490ca946ebed3f2c63d29e1f3105fd2b85327f2220e59cda"
+    },
+    "p004-01": {
+      "latex": "U_\\alpha(x)=\\left\\{\\frac{x^{1-\\alpha}}{1-\\alpha},\\quad\\alpha>0,\\ \\alpha\\ne1\\ \\ln x,\\quad\\alpha=1\\right.",
+      "sha256": "573edf7db9ce0e58b18759b7a721a59c6eb9612261fd62682f08ebb77076b15e"
+    },
+    "p004-04": {
+      "latex": "\\text{TCP公平}",
+      "sha256": "43c50807a75e02d1acb280e85010c9f9eb53fba999536eb89968f1a839dbc4f9"
+    },
+    "p004-10": {
+      "latex": "\\alpha-\\text{公平}",
+      "sha256": "9a05ec000a8ab8f1037e57796fd445c747171ac50fd82b7090b261d2d44af878"
+    },
+    "p004-12": {
+      "latex": "U'\\alpha(x_i)=\\sum l\\in\\text{流}i\\text{的路径}p_l",
+      "sha256": "0107ddbdc9d6f27228d979dc4da06cd3abbedd9c99178a29ef79bb83a5c44162"
+    },
+    "p004-16": {
+      "latex": "\\text{边际效用}=\\text{路径总拥塞价格}",
+      "sha256": "fa691561c9814c8e6383fc4a3cc92795e93d83a6b65a0a4ec10c6d7cf7f5bf75"
+    },
+    "p004-18": {
+      "latex": "x\\propto\\frac1{\\sqrt p}",
+      "sha256": "5bc2534a34562aeaf58e6c7ee12bca4287cac7f8e98c74634d0cb3f3eca586d8"
+    },
+    "p004-21": {
+      "latex": "p_{\\mathrm{total}}\\approx\\sum_{l\\in\\text{路径}}p_l",
+      "sha256": "ca7b9376d98d6e98857252b29f6c231817c4da37193d73cfa86df2fba8090b29"
+    },
+    "p004-22": {
+      "latex": "x_i^{-2}\\propto\\sum_{l\\in\\text{路径}}p_l",
+      "sha256": "a1e9ccccfe5d5f21c69c116570d5eb3dac0f751cd5b1d732779c967ac40ff1f7"
+    },
+    "p005-20": {
+      "latex": "\\text{TCP公平}",
+      "sha256": "fbce6267c93f44b41c01d8d76ee4e548218f42cbad28ad5ba04ba62f75952c67"
+    },
+    "p005-23": {
+      "latex": "x_1=x_3=2-\\sqrt2\\approx0.586,\\quad x_2=\\sqrt2-1\\approx0.414",
+      "sha256": "876cfb8bb7741a9043218e3227616334fbb2068730fdfac6bb23b42749ce620f"
+    },
+    "p005-27": {
+      "latex": "\\text{TCP公平}",
+      "sha256": "161a36b8625014df56983654b03b0fbc9d7cc6f4b669a93d5a492a01390ffd39"
+    }
+  },
+  "ZH031": {
+    "p001-07": {
+      "latex": "\\text{OS Kernel},\\ \\mathrm{TCP},\\ \\mathrm{CPU}",
+      "sha256": "525a08d6f133d6e1d02d862e9440215b71ef668f0e53ab211f1d119027d2682b"
+    },
+    "p001-08": {
+      "latex": "\\mathrm{CPU},\\ \\mathrm{GPU}",
+      "sha256": "58baa0ac4e87c9bc36e3bdd92bfbab378a5cc4d6b85ce2b4a2e18e02fa7d08ef"
+    },
+    "p001-09": {
+      "latex": "\\mathrm{RDMA},\\ \\mathrm{DPDK}",
+      "sha256": "b946807b80210ea210a7639a250f39bbb678e43b108472d5d8ab3a392bede101"
+    },
+    "p002-08": {
+      "latex": "\\tilde\\mu_k=\\frac{\\mu_k}{\\sigma^k}",
+      "sha256": "453e2906fd19d464ab9c7239e3cd3a77000306e5769e7d9be3f3fe54185bcacc"
+    },
+    "p002-14": {
+      "latex": "\\tilde\\mu_1=\\frac{\\mathrm{E}[d]}{\\sigma}=0",
+      "sha256": "6af713980ef3389c9076af12312c9a361a0be512eb4aa54456d911276138745a"
+    },
+    "p002-15": {
+      "latex": "\\tilde\\mu_3",
+      "sha256": "f7f50add1e4ddb8c44e1d37341d7d3c64fbddb6b1c24459a12bc981e6c31d036"
+    },
+    "p002-16": {
+      "latex": "\\tilde\\mu_5",
+      "sha256": "6cd73256c459b0ff893bd81a6e21214665336d17a7b538d5c6462ce3b8548a80"
+    },
+    "p002-22": {
+      "latex": "|d|^k\\downarrow",
+      "sha256": "30947d4abdec171d8fb6abc602e6c8d681ea20f1bb5501ae2e138db7eee887b7"
+    },
+    "p002-24": {
+      "latex": "|d|\\gg1",
+      "sha256": "62583688434d58c8c10f524ea5dc0037af2032737b0be7050f3aadadedef032c"
+    },
+    "p002-25": {
+      "latex": "|d|^k\\uparrow",
+      "sha256": "3ff60a482c08890ec2bbbfd33ca687f2487147786925c13258adc31ced6dacd4"
+    },
+    "p002-28": {
+      "latex": "\\tilde\\mu_2=\\frac{\\mathrm{E}[d^2]}{\\sigma^2}=1",
+      "sha256": "5cdb42f64a9139459be30e9c360c9a3b92e24e856d88cccc45bb59755045e363"
+    },
+    "p002-29": {
+      "latex": "\\tilde\\mu_4",
+      "sha256": "bd55f0e516d276991eeed1c47c7ce919609d6b19665577ed65533f47191d5ea4"
+    },
+    "p003-01": {
+      "latex": "3,\\ 4",
+      "sha256": "e5471e4768a230398683e8758f36588075c7d25fa4fa32722e50ca71645180dd"
+    },
+    "p003-17": {
+      "latex": "d\\ll1",
+      "sha256": "3fb14e8d12924f347ee351118ed96944c18d0fc3ece493cf42658e2ca89a3493"
+    },
+    "p003-19": {
+      "latex": "d\\gg1",
+      "sha256": "974ac59a009505f00ae8b4569d6ed9ee0611e074305ea3ee961b42a38a3ad107"
+    },
+    "p003-20": {
+      "latex": "\\tilde\\mu_4",
+      "sha256": "6a359d2e39c99fd3bd8ce8ae38370d57e5e56bc74dc6d0bf0654170dc7c1c23f"
+    },
+    "p003-21": {
+      "latex": "\\tilde\\mu_3,\\tilde\\mu_5",
+      "sha256": "c3bbe02f34890cd09b7df98c50e18738242ad3036f601a1f08841dcbb85a0681"
+    },
+    "p003-23": {
+      "latex": "\\mathrm{RDMA},\\ \\mathrm{DPDK}",
+      "sha256": "519c65299a61cd1d30c035dac32528dc8cf2354ae85ecc8c068ae338803a1d7e"
+    },
+    "p003-28": {
+      "latex": "\\mathrm{DCB},\\ \\mathrm{PFC},\\ \\mathrm{ECN}",
+      "sha256": "2f9a88331e926df8fa6571cfad8a2c363f711c0d85451beca5226d235ece0fdd"
+    },
+    "p003-31": {
+      "latex": "\\text{ECN+AIMD-Based DCQCN}",
+      "sha256": "b074bfb0a8deb628eef4a62076812c6ef20fedfeb72f250c1059d04dbd79b872"
+    },
+    "p003-34": {
+      "latex": "4,\\ 5",
+      "sha256": "13f3e21347b70e1633aa853f8f5a034d69b9cc74d23a9d704d23221d3ade240a"
+    },
+    "p003-36": {
+      "latex": "d\\gg1",
+      "sha256": "34a88ba4437418b0c53ee26225a4edc259a636385b685307f8da21b609011c6f"
+    },
+    "p003-46": {
+      "latex": "\\mathrm{buffer}\\gg\\mathrm{BDP}",
+      "sha256": "873020c2afec886c982c332503f498521b7761cc00b5ed65a9f4b382ed053471"
+    },
+    "p003-48": {
+      "latex": "d\\gg1",
+      "sha256": "8688f3fb7653719be3ef09db45c2d015f125456992f9766559dcf0fbf68e09df"
+    },
+    "p003-49": {
+      "latex": "d\\ll1",
+      "sha256": "5f1c356cbc93f7410148eac765c1bb5165e0082d0d208c4a6057b665ccfadaf0"
+    },
+    "p004-05": {
+      "latex": "\\mathrm{RDMA},\\ \\mathrm{DPDK}",
+      "sha256": "2d3127187ff31eeaf7e76e492ccd398a4874cf057ee9a4b48ba04465f3e8de59"
+    },
+    "p004-06": {
+      "latex": "d\\ll1",
+      "sha256": "aa1fc45bbe1978443f9c19fa5733b028dae50fdad68875cc7a4a936f5b4f28f1"
+    },
+    "p004-07": {
+      "latex": "d\\gg1",
+      "sha256": "1ab7cee1c71de402d4eb6961afe0ee3aab97ffb01f340ac664d806edce033234"
+    },
+    "p004-12": {
+      "latex": "\\mu_2,\\tilde\\mu_4,\\tilde\\mu_5",
+      "sha256": "2f11373bae5dbb440a8bddaba78c7ae24df20145b3584a1ef686852d76100dbe"
+    },
+    "p004-18": {
+      "latex": "d\\ll1",
+      "sha256": "7168d5853b0a716826fc4a59e9efea02660ef890d27b0a5e330ed2b12bd851ec"
+    },
+    "p004-19": {
+      "latex": "d\\gg1",
+      "sha256": "0c06cfc79b5a7cc08bc335b5f30cfa47691c5385ae814c6cd236cc928ab7099d"
+    },
+    "p004-22": {
+      "latex": "d\\ll1",
+      "sha256": "ccb429c16dbddc6fc580dd7f6c479696f234b67ca7a75edd6265d08157da122d"
+    },
+    "p004-23": {
+      "latex": "d\\gg1",
+      "sha256": "f2e516db96b912797642fbc81f438f10edfe75facab86e11e2ce09828371f315"
+    },
+    "p004-29": {
+      "latex": "\\text{capacity-seeking}",
+      "sha256": "26462b423760e04ed42c391208fdfa0923e3f29125a8de661dbc8094b600df07"
+    }
+  },
+  "ZH032": {
+    "p001-10": {
+      "latex": "\\text{packet-spraying}",
+      "sha256": "9f0e010375c369a46c02c2722b906dcbd37cf7a8fea59a3f14e2560dc85624e4"
+    }
+  },
+  "ZH034": {
+    "p001-17": {
+      "latex": "n\\uparrow,\\lambda_n\\to0",
+      "sha256": "ab5dab3e7cfb4687853cf5500f096a2a830e8ba072a6ebc81221f82725f13fc5"
+    },
+    "p001-19": {
+      "latex": "C_a\\gg1",
+      "sha256": "2a797662eb19863b8c121ab474a4827c8f2687af304a59352779049fe8d75430"
+    },
+    "p001-28": {
+      "latex": "\\lambda=np_n=\\text{常数}",
+      "sha256": "06de61c573b5c061b7b667f3459100a92b84143abb0f6d47a890ae8d179d0a44"
+    },
+    "p001-32": {
+      "latex": "\\lim_{n\\to\\infty}\\binom{n}{k}\\left(\\frac{\\lambda}{n}\\right)^k\\left(1-\\frac{\\lambda}{n}\\right)^{n-k}=\\frac{\\lambda^ke^{-\\lambda}}{k!}",
+      "sha256": "03afc63afea01a964007f8466642c7464929a9945ebed63adc21aef98af9251e"
+    },
+    "p002-01": {
+      "latex": "n\\to\\infty,\\ p_n\\to0,\\ np_n=\\text{常数}",
+      "sha256": "4a42a6b6d1bc756a853a638edd0e5831e6da0efdbade6d26942a9516b3941215"
+    },
+    "p002-05": {
+      "latex": "C_a=\\frac{\\sqrt{\\mathrm{Var}(X)}}{\\mathrm{E}[X]}=\\frac{\\frac1\\lambda}{\\frac1\\lambda}=1",
+      "sha256": "411244af4c0637be2c33db5062a259fdfdefdb69d905b501dcd226b9c1f123c2"
+    },
+    "p002-24": {
+      "latex": "\\text{capacity-seeking}",
+      "sha256": "dab7ed9cb73f164c19125d0fa1432c36f8cf02a909200d7475412b1502bd204e"
+    },
+    "p003-07": {
+      "latex": "\\sigma_{S_n}=\\sqrt{\\mathrm{Var}(S_n)}=\\frac1{2\\sqrt n}",
+      "sha256": "cafc866334de136374e0003b98c09c34c33f1530f41eb1487048bb112d23ca0f"
+    },
+    "p003-08": {
+      "latex": "\\bar X_n",
+      "sha256": "e6401b3af7a13a584c5095dc2e4e114eb46dd3249e3286458f65089c398868d9"
+    },
+    "p003-22": {
+      "latex": "\\mathrm{E}[X_i]=\\mu,\\ \\mathrm{Var}(X_i)=\\sigma_0^2,\\quad\\sigma_{X_i}=\\sigma_0",
+      "sha256": "57706ab43278d6bd2a66d85f84b6c9dda7ef63d1d2cee243347a162040107a01"
+    },
+    "p003-27": {
+      "latex": "\\mathrm{E}[S_n]=n\\mu,\\quad\\mathrm{Var}(S_n)=n\\sigma_0^2,\\quad\\sigma_{S_n}=\\sigma_0\\sqrt n",
+      "sha256": "da1c0b4c0e2fa7bd0ccfa1d70a5b69c6a222612997a110f195bdede1718f62fc"
+    },
+    "p003-28": {
+      "latex": "\\sqrt n",
+      "sha256": "2efe479af7ae15609a53e69c242fe4adc1748f847e0adc74318cd0fb5ae52041"
+    },
+    "p003-29": {
+      "latex": "\\sigma_{S_n}",
+      "sha256": "80c5f2f411ad529c684ccee88f1685109a5695d34b07e2caa25056a22e06ea15"
+    },
+    "p003-30": {
+      "latex": "\\bar X_n=\\frac{S_n}{n}",
+      "sha256": "cd7ec6bf45d2e0c0a23f3bdb33fc1c368acac22e3b8f3740f2ed555933f5dc39"
+    },
+    "p003-31": {
+      "latex": "\\mathrm{E}[\\bar X_n]=\\mu,\\quad\\mathrm{Var}(\\bar X_n)=\\frac{\\sigma_0^2}{n},\\quad\\sigma_{\\bar X_n}=\\frac{\\sigma_0}{\\sqrt n}",
+      "sha256": "15dc82311e2d1981cce881ee1ead9a8acd71133166a99a8e2cba192b8d6e0a7b"
+    },
+    "p003-32": {
+      "latex": "\\frac1{\\sqrt n}",
+      "sha256": "6c85f193270dac65811de3b68ab973b2ace5b41a49cde8d6b697f06526073da2"
+    },
+    "p004-03": {
+      "latex": "\\delta=\\mathrm{E}[\\text{单时隙净增量}]=\\mathrm{E}[\\text{到达数}]-\\mathrm{E}[\\text{服务数}]",
+      "sha256": "ce524fdc77f6d4f9e18583cccea4f17f16adb4122f6f57e07226243341ad8834"
+    },
+    "p004-04": {
+      "latex": "\\rho=\\frac{\\text{平均到达率}}{\\text{平均服务率}}<1\\to\\delta<0",
+      "sha256": "e9147621beb2f0f33a88ee196a765070843529923519ff70222ac36bdd9d1277"
+    },
+    "p004-09": {
+      "latex": "f(x;\\alpha,x_m)=\\frac{\\alpha x_m^\\alpha}{x^{\\alpha+1}},\\quad x\\ge x_m",
+      "sha256": "3c4a479c9a226f51253526c4424036054ba41344a61d0e97a3529be93d1fdbad"
+    },
+    "p004-12": {
+      "latex": "X\\sim\\mathrm{Pareto}(\\alpha,x_m)",
+      "sha256": "505b4ea61ce116f58ec9e57e01d1a885fea182d7814bae1c7872005e0e92c0a7"
+    },
+    "p004-13": {
+      "latex": "cX\\sim\\mathrm{Pareto}(\\alpha,cx_m)",
+      "sha256": "994efa1e6f8aa578c8df50ac20557f247b8fbd6922c59ef27342186e378d5573"
+    },
+    "p005-03": {
+      "latex": "\\frac{R(n)}{S(n)}\\sim c\\cdot n^H",
+      "sha256": "31f337d761df63447c00a6b5255445898ee04884b6441e4230fa23340ca09344"
+    },
+    "p005-10": {
+      "latex": "0.7\\sim0.9",
+      "sha256": "7aec40ca22e77ada254ed58a4c0b6c50b6a4154cddfad3663620ce838b1da7db"
+    }
+  },
+  "ZH037": {
+    "p001-03": {
+      "latex": "\\text{CAP定理}",
+      "sha256": "2382da4d6fd94956d257c1516370ebbd31c3f6b3c174dea70a3306a786d26235"
+    },
+    "p001-04": {
+      "latex": "\\text{FLP不可能性}",
+      "sha256": "63fea9be6c569c163bf491f6021a98b7bb590399fd0228cfab4e5fe0c1660a39"
+    },
+    "p002-17": {
+      "latex": "\\text{Chiu-Jain}",
+      "sha256": "57958ad626c974b29b7d6e6c0ca495771d10c8ab94bd1d3ab623b60fe58f7330"
+    },
+    "p002-18": {
+      "latex": "\\text{Chiu-Jain}",
+      "sha256": "5bb73eb41bde78dee2b24292668599ac6f407c230f220db186b3959534b82e4f"
+    },
+    "p003-15": {
+      "latex": "\\begin{aligned}\\sigma^{\\prime2}&=\\frac1N\\sum(\\beta x_i+\\alpha)^2-(\\beta\\mu+\\alpha)^2\\\\&=\\frac1N\\left(\\beta^2\\sum x_i^2+2\\beta\\alpha\\sum x_i+N\\alpha^2\\right)-(\\beta^2\\mu^2+2\\beta\\alpha\\mu+\\alpha^2)\\\\&=\\beta^2\\left(\\frac1N\\sum x_i^2-\\mu^2\\right)\\\\&=\\beta^2\\cdot\\sigma^2\\end{aligned}",
+      "sha256": "457cd9b25122f989850214b83b7f7d7abaf5b046acc54c43827a4a2d58f62e5c"
+    },
+    "p004-01": {
+      "latex": "\\max_{x_i\\ge0}\\sum_{i=1}^N U_i(x_i)\\quad\\mathrm{s.t.}\\quad\\sum_{i=1}^N x_i\\le C",
+      "sha256": "031ee05b329695ac01264e951dbe86e154b3f189c42098a88bcd368b11c90e75"
+    },
+    "p004-09": {
+      "latex": "x=\\frac1{\\sqrt\\lambda}",
+      "sha256": "d650f6190f2cfe4fed55006455773474f9f5bf46f8de590f7319e3be47e61403"
+    },
+    "p004-10": {
+      "latex": "x\\propto\\frac1{\\mathrm{RTT}\\sqrt p}",
+      "sha256": "3ec140be07d4ea5189f9f66bc3436b9a2b603131831584b08d13340169613d89"
+    },
+    "p004-16": {
+      "latex": "\\text{边际效用}>\\text{拥塞价格}",
+      "sha256": "496de7c6e3bda11d1df54da4e25edbe24b2b6a8b3c7aec299a740921d6826fdc"
+    },
+    "p004-18": {
+      "latex": "\\text{边际效用}<\\text{拥塞价格}",
+      "sha256": "dcb75d31d8a6eb35537bca096991a33707c306391c9ddd02283d4d1566fc3305"
+    },
+    "p005-17": {
+      "latex": "e(t)=e_0\\cdot e^{\\gamma U''(x^*)t}",
+      "sha256": "a10c51d12389100d03fdc516a0299b515b1635c1594ed70b8794c8f398df9974"
+    },
+    "p007-21": {
+      "latex": "S=-\\left.\\frac{\\mathrm{d}x}{\\mathrm{d}\\lambda}\\right|_{\\lambda^*}>0",
+      "sha256": "b60ec8653cdc0701015f38477c5e800d566e139376ce3799d822c8b7a546f753"
+    },
+    "p008-02": {
+      "latex": "|1-\\mu S|<1\\Longrightarrow0<\\mu S<2",
+      "sha256": "1f210798b4ac122f0f2c89501c90aa3341ca1af751db6a59bbb2c70091d84bf1"
+    },
+    "p008-11": {
+      "latex": "x(\\lambda)=\\frac1{\\sqrt\\lambda}",
+      "sha256": "d24fa0d5a583019a36877c830758effc2ba46308ca41059dece1d200d8f88706"
+    }
+  },
+  "ZH039": {
+    "p002-13": {
+      "latex": "\\mathrm{E}[X]=\\rho=\\sqrt{\\mathrm{Var}(X)}=\\frac1\\lambda",
+      "sha256": "251fd05e8c6d91bd29924005f5fafd8464b52d07942422502ad9b1c2d8cde50e"
+    },
+    "p003-02": {
+      "latex": "P(T>t+s\\mid T>t)=P(T>s),\\quad\\forall t,s\\ge0",
+      "sha256": "ff42e410c881d911fa3d217099e6c7eb7def57cca8047a7fb5a9649b261c2673"
+    }
+  },
+  "ZH040": {
+    "p002-06": {
+      "latex": "K=\\sqrt[3]{\\frac{\\beta\\cdot W_{\\max}}{C}}",
+      "sha256": "c7b95451da84594eb624726a7474c8bdb996301e90d8d7bda669730d0fdcb00d"
+    },
+    "p003-03": {
+      "latex": "W\\propto\\sqrt{\\frac{\\alpha(2-\\beta)}{2\\beta}\\cdot\\frac1p}",
+      "sha256": "e26734a08a4398378c78e0bcd16d3befc4f761d8843f33746ed29582259802bf"
+    },
+    "p003-04": {
+      "latex": "\\alpha=1,\\ \\beta=0.5",
+      "sha256": "fdc03a2fe55b52d2195440ab861ad2d9b70adf85ec4b7e068b3f6a2aa9a32d54"
+    },
+    "p003-05": {
+      "latex": "W\\propto\\sqrt{\\frac32\\cdot\\frac1p}",
+      "sha256": "ddcda821ac8941ac01df751d4f64a6a95bc934591144d4183fcdb9e038495c2f"
+    },
+    "p003-09": {
+      "latex": "W=\\begin{cases}C\\cdot(t-K)^3+W_{\\max},&\\text{if }W\\ge W_{reno}\\\\(1-\\beta)\\cdot W_{\\max}+\\frac{3\\cdot\\beta}{2-\\beta}\\cdot\\frac{t}{\\mathrm{RTT}},&\\text{if }W<W_{reno}\\end{cases}",
+      "sha256": "39c2c485d0a81fa971f496a23abc452122d99e447a7bdd474583d5740848c157"
+    }
+  }
+}
