@@ -1134,5 +1134,115 @@
       "latex": "W=\\begin{cases}C\\cdot(t-K)^3+W_{\\max},&\\text{if }W\\ge W_{reno}\\\\(1-\\beta)\\cdot W_{\\max}+\\frac{3\\cdot\\beta}{2-\\beta}\\cdot\\frac{t}{\\mathrm{RTT}},&\\text{if }W<W_{reno}\\end{cases}",
       "sha256": "39c2c485d0a81fa971f496a23abc452122d99e447a7bdd474583d5740848c157"
     }
+  },
+  "ZH053": {
+    "p001-02": {
+      "latex": "S\\sim N\\left(\\frac{3\\cdot\\mathrm{BDP}}2,\\frac{\\mathrm{BDP}^2}{12n}\\right)",
+      "sha256": "0d68f9c97cfd16e959e3168a3e36cbbefefb0102bd04b393cb47e220c8342776"
+    },
+    "p001-04": {
+      "latex": "\\frac{\\mathrm{BDP}}{2\\cdot\\sqrt3\\sqrt n}",
+      "sha256": "c5ac69ee3b5265dd4c4b0ffd3bc539a685fed4a9337947c112fc359986cebded"
+    },
+    "p002-02": {
+      "latex": "\\sqrt n",
+      "sha256": "a4252776c7428bdb7b098d4081fa902cd1def85587bdb7da33f7544e30766828"
+    }
+  },
+  "ZH059": {
+    "p001-09": {
+      "latex": "P=\\frac{B}{\\frac{\\mathrm{Inflt}}{B}}=\\frac{B^2}{\\mathrm{Inflt}}",
+      "sha256": "63c4f2cf1dd268daa11a7c34335170c8c2fa8d9600767a21cd9fc2d5d9368219"
+    },
+    "p003-02": {
+      "latex": "\\mathrm{RTT}_{\\mathrm{path1}},\\quad \\mathrm{RTT}_{\\mathrm{path2}}",
+      "sha256": "1634de6e4a1f48de17e902e1413683f903211a263b0b2a192d13320bc5e2a742"
+    }
+  },
+  "ZH060": {
+    "p001-02": {
+      "latex": "T_{\\mathrm{Sub\\_arrive}}=\\frac{\\mathrm{SubQueueLen}}{\\mathrm{SubDeliveryRate}}+\\frac{\\mathrm{SubRTT}}2",
+      "sha256": "df89379105d4adfa6d05949187262cfd395ca2b5eabb5b0f0af29bd7bbf2e67d"
+    },
+    "p002-01": {
+      "latex": "T_{\\mathrm{Sub\\_arrive}}=\\alpha+\\frac{\\mathrm{SubRTT}}2",
+      "sha256": "337d463b4fe97c73fde043c05901ec299ca9e07b21883538d671eca4e694894e"
+    }
+  },
+  "ZH061": {
+    "p004-02": {
+      "latex": "H_{TCP\\_final}<H_{UDP\\_final}",
+      "sha256": "bde1d81dd183fbc085798a60db3aeb9f2872bf1872fccede7d97afd9a0abc733"
+    },
+    "p004-03": {
+      "latex": "\\Delta H_{MPTCP}=H_{MPTCP\\_initial}-H_{final}>\\Delta H_{TCP}=H_{TCP\\_initial}-H_{final}",
+      "sha256": "d978403688dcf90c9e5378b5610c5b17b7f19028f764884d82104f3f3dd326fc"
+    },
+    "p004-04": {
+      "latex": "H_{MPTCP\\_initial}",
+      "sha256": "da624ef8087a1a32fcda06177ee9bfe50e62ebc0b4df641e3f3f2383b15b9871"
+    },
+    "p004-05": {
+      "latex": "H_{TCP\\_initial}",
+      "sha256": "92ea6dc56282bcb64515bb1b2f94961b78775e934f601d4d66f0da37591b50d5"
+    },
+    "p004-07": {
+      "latex": "H_{MPTCP\\_initial}",
+      "sha256": "0a52488c25c50992a6df10d39fdd3c53259bd7bedc02d1ed01842a7be1659827"
+    },
+    "p004-11": {
+      "latex": "H_{MPTCP\\_initial}",
+      "sha256": "0e5fa91c19c56956925ad502c8af4849fbddfb1dcecb2c6676a78f025ac0ace3"
+    },
+    "p004-12": {
+      "latex": "H_{TCP\\_initial}",
+      "sha256": "e360785b4040e34fa8e485c75c454e834ec86add0e46dba8aa7d38136139fc45"
+    },
+    "p004-13": {
+      "latex": "H_{MPTCP\\_initial}",
+      "sha256": "ec4bcc363629a9963d2353098e0cc81bc94ae24a7ff760290cfd655c2319f653"
+    },
+    "p005-01": {
+      "latex": "H_{MPTCP\\_initial}>H_{TCP\\_initial}",
+      "sha256": "e461b42a6c291758d14fa3de37d3dde36f51c61e6e3b8506f7b0786a39285ce8"
+    },
+    "p005-05": {
+      "latex": "H(X)=\\log_2|\\mathcal{X}|",
+      "sha256": "2935158b8b87554ea20ba0e959b177a186a6fd2b2ab2a35e36b26a895b49bf75"
+    },
+    "p005-06": {
+      "latex": "H_{MPTCP\\_initial}=\\log_2 M^k=k\\cdot\\log_2 M=k\\cdot H_{TCP\\_initial}",
+      "sha256": "b3e82aff06a01464bd65f6757ba053e133d6ab18550e229971990b9ea8c4f865"
+    },
+    "p005-08": {
+      "latex": "H_{MPTCP\\_initial}>H_{TCP\\_initial}",
+      "sha256": "095f54b1fd755efc0548ed70c30eb3600626c085140062aaf2f30f970c1204aa"
+    }
+  },
+  "ZH063": {
+    "p001-01": {
+      "latex": "CV=\\frac{\\text{标准差}}{\\text{均值}}",
+      "sha256": "d919df9e95113c063e8239823233e35c5bcf98901e8e06c67b9e0cbfd18082a1"
+    },
+    "p001-04": {
+      "latex": "\\mathrm{CV}=\\frac{\\sigma}{\\sqrt n\\cdot\\mu}",
+      "sha256": "6366d767613c2f738104b1492b94466d90a244db97f8f153e2501c1d34cebb81"
+    }
+  },
+  "ZH064": {
+    "p002-02": {
+      "latex": "\\mathrm{BSize}=\\frac{\\mathrm{BDP}}{\\sqrt n}",
+      "sha256": "3c17b0019f40ffb60dd146b5e31b700872ca080ca36736064c6435a9588e9cfe"
+    }
+  },
+  "ZH065": {
+    "p002-02": {
+      "latex": "(\\text{惩罚量})\\cdot(\\text{惩罚概率})\\propto(\\text{奖励量})\\cdot(\\text{奖励概率})",
+      "sha256": "02ee3b669b6032aa1672f436b396f0b6ade393ff62127500352c4eb54b7ff327"
+    },
+    "p002-03": {
+      "latex": "\\frac{\\frac{R}{W}}{R}=\\frac1W",
+      "sha256": "01cb676a4944f1b691932c85ba2b789004895a212903255de6b8588fd14f3dfb"
+    }
   }
 }

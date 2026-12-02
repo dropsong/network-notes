@@ -58,7 +58,15 @@ def tagged_layout(page):
                 if text:
                     quad = [float(point) for point in char.get("quad").split()]
                     center = (sum(quad[::2]) / 4, sum(quad[1::2]) / 4)
-                    chars.append(Glyph(text, float(char.get("x")), float(char.get("y")), size, center, paragraph, role))
+                    x, y = float(char.get("x")), float(char.get("y"))
+                    if chars and max(quad[::2]) - min(quad[::2]) < 0.05 and not text.isspace():
+                        previous = chars[-1]
+                        right = 2 * previous.center[0] - previous.x
+                        # ActualText expands ligatures to a glyph followed by zero-width characters.
+                        if abs(y - previous.y) < 0.1 and abs(x - right) < 0.3:
+                            previous.text += text
+                            continue
+                    chars.append(Glyph(text, x, y, size, center, paragraph, role))
             return
         for child in node:
             scan(child, paragraph, role)
@@ -69,7 +77,7 @@ def tagged_layout(page):
         if not rows or abs(rows[-1].y - glyph.y) > min(2.8, glyph.size * 0.28):
             rows.append(Row(glyph.y))
         rows[-1].chars.append(glyph)
-    return rows, tables, Counter(c.text for c in chars)
+    return rows, tables, Counter(c for glyph in chars for c in glyph.text)
 
 
 def nearby(a, b, x, y):

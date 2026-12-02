@@ -1,0 +1,52 @@
+[
+  {
+    "page": 1,
+    "text_characters": 1183,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": []
+  },
+  {
+    "page": 2,
+    "text_characters": 1115,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p002-01",
+        "kind": "图像",
+        "page": 2,
+        "bbox_pt": [
+          26.399999618530273,
+          0.0,
+          502.79998779296875,
+          176.77505493164062
+        ],
+        "scale": 2.5,
+        "file": "p002-01.png"
+      },
+      {
+        "id": "p002-02",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          374.6999816894531,
+          577.2000732421875,
+          402.8999938964844,
+          593.925048828125
+        ],
+        "scale": 6.0,
+        "file": "p002-02.png",
+        "latex_origin": "vector",
+        "latex": "O ( 1 )"
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "text_characters": 395,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": []
+  }
+]

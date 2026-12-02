@@ -1,0 +1,308 @@
+[
+  {
+    "page": 1,
+    "text_characters": 1211,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p001-01",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          479.3249816894531,
+          338.92498779296875,
+          494.6999816894531,
+          353.625
+        ],
+        "scale": 6.0,
+        "file": "p001-01.png",
+        "latex_origin": "vector",
+        "latex": "n ^{2}"
+      },
+      {
+        "id": "p001-02",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          348.375,
+          340.2749938964844,
+          378.6000061035156,
+          357.0
+        ],
+        "scale": 6.0,
+        "file": "p001-02.png",
+        "latex_origin": "vector",
+        "latex": "O ( n )"
+      },
+      {
+        "id": "p001-03",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          147.89999389648438,
+          374.0249938964844,
+          184.1999969482422,
+          392.1000061035156
+        ],
+        "scale": 6.0,
+        "file": "p001-03.png",
+        "latex_origin": "vector",
+        "latex": "\\mathrm{O} ( n ^{2} )"
+      },
+      {
+        "id": "p001-04",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          371.3249816894531,
+          375.375,
+          400.875,
+          392.1000061035156
+        ],
+        "scale": 6.0,
+        "file": "p001-04.png",
+        "latex_origin": "vector",
+        "latex": "O ( n )"
+      },
+      {
+        "id": "p001-05",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          26.399999618530273,
+          727.0499877929688,
+          62.69999694824219,
+          745.1249389648438
+        ],
+        "scale": 6.0,
+        "file": "p001-05.png",
+        "latex_origin": "vector",
+        "latex": "O ( n ^{2} )"
+      },
+      {
+        "id": "p001-06",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          87.82499694824219,
+          728.4000244140625,
+          116.69999694824219,
+          745.1249389648438
+        ],
+        "scale": 6.0,
+        "file": "p001-06.png",
+        "latex_origin": "vector",
+        "latex": "O ( 1 )"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "text_characters": 940,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p002-01",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          180.29998779296875,
+          575.85009765625,
+          208.5,
+          592.5750122070312
+        ],
+        "scale": 6.0,
+        "file": "p002-01.png",
+        "latex_origin": "vector",
+        "latex": "O ( 1 )"
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "text_characters": 904,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p003-01",
+        "kind": "图像",
+        "page": 3,
+        "bbox_pt": [
+          26.399999618530273,
+          0.0,
+          502.79998779296875,
+          210.52511596679688
+        ],
+        "scale": 2.5,
+        "file": "p003-01.png"
+      }
+    ]
+  },
+  {
+    "page": 4,
+    "text_characters": 698,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p004-01",
+        "kind": "公式原图",
+        "page": 4,
+        "bbox_pt": [
+          455.0249938964844,
+          100.6500015258789,
+          483.2250061035156,
+          117.37499237060547
+        ],
+        "scale": 6.0,
+        "file": "p004-01.png",
+        "latex_origin": "vector",
+        "latex": "O ( 1 )"
+      },
+      {
+        "id": "p004-02",
+        "kind": "图像",
+        "page": 4,
+        "bbox_pt": [
+          26.399999618530273,
+          216.0749969482422,
+          502.79998779296875,
+          453.5249938964844
+        ],
+        "scale": 2.5,
+        "file": "p004-02.png"
+      },
+      {
+        "id": "p004-03",
+        "kind": "公式原图",
+        "page": 4,
+        "bbox_pt": [
+          115.5,
+          534.6749877929688,
+          151.125,
+          553.4249877929688
+        ],
+        "scale": 6.0,
+        "file": "p004-03.png",
+        "latex_origin": "vector",
+        "latex": "O ( n ^{2} )"
+      },
+      {
+        "id": "p004-04",
+        "kind": "公式原图",
+        "page": 4,
+        "bbox_pt": [
+          143.17498779296875,
+          636.6000366210938,
+          348.2250061035156,
+          664.1249389648438
+        ],
+        "scale": 6.0,
+        "file": "p004-04.png",
+        "latex_origin": "vector",
+        "latex": "( n \\cdot W - \\frac{n}{m} \\cdot W + \\alpha ( \\mathrm{jitter} ) ) \\cdot \\mathrm{RTT}"
+      }
+    ]
+  },
+  {
+    "page": 5,
+    "text_characters": 603,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p005-01",
+        "kind": "图像",
+        "page": 5,
+        "bbox_pt": [
+          26.399999618530273,
+          0.0,
+          502.79998779296875,
+          378.6002197265625
+        ],
+        "scale": 2.5,
+        "file": "p005-01.png"
+      },
+      {
+        "id": "p005-02",
+        "kind": "公式原图",
+        "page": 5,
+        "bbox_pt": [
+          180.29998779296875,
+          428.7002258300781,
+          423.1499938964844,
+          446.7752380371094
+        ],
+        "scale": 6.0,
+        "file": "p005-02.png",
+        "latex_origin": "vector",
+        "latex": "\\mathrm{RTT} _{\\mathrm{slowes} \\mathrm{t}} \\cdot W _{\\mathrm{slowes} \\mathrm{t}} < \\mathrm{RTT} _{\\mathrm{fastes} \\mathrm{t}} \\sum _{i = 0} ^{m} W _{i}"
+      },
+      {
+        "id": "p005-03",
+        "kind": "公式原图",
+        "page": 5,
+        "bbox_pt": [
+          26.399999618530273,
+          564.375244140625,
+          126.14999389648438,
+          597.3001708984375
+        ],
+        "scale": 6.0,
+        "file": "p005-03.png",
+        "latex_origin": "vector",
+        "latex": "O ( m n ) < O ( \\frac{n ^{2}}{m} )"
+      }
+    ]
+  },
+  {
+    "page": 6,
+    "text_characters": 497,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p006-01",
+        "kind": "图像",
+        "page": 6,
+        "bbox_pt": [
+          40.20000076293945,
+          358.91998291015625,
+          58.43999481201172,
+          377.6399841308594
+        ],
+        "scale": 2.5,
+        "file": "p006-01.png"
+      },
+      {
+        "id": "p006-02",
+        "kind": "矢量图形",
+        "page": 6,
+        "bbox_pt": [
+          411.2931823730469,
+          394.7197265625,
+          422.1941833496094,
+          405.4638671875
+        ],
+        "scale": 2.5,
+        "file": "p006-02.png"
+      },
+      {
+        "id": "p006-03",
+        "kind": "矢量图形",
+        "page": 6,
+        "bbox_pt": [
+          454.8880615234375,
+          395.02490234375,
+          466.3762512207031,
+          404.8938903808594
+        ],
+        "scale": 2.5,
+        "file": "p006-03.png"
+      }
+    ]
+  }
+]

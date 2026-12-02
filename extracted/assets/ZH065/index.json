@@ -1,0 +1,254 @@
+[
+  {
+    "page": 1,
+    "text_characters": 437,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p001-01",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          26.399999618530273,
+          201.89999389648438,
+          126.82499694824219,
+          230.10000610351562
+        ],
+        "scale": 6.0,
+        "file": "p001-01.png",
+        "latex_origin": "vector",
+        "latex": "T = \\frac{\\gamma}{\\mathrm{RTT}} \\cdot p ^{- 0 . 5}"
+      },
+      {
+        "id": "p001-02",
+        "kind": "图像",
+        "page": 1,
+        "bbox_pt": [
+          26.399999618530273,
+          358.4999694824219,
+          502.8000183105469,
+          707.324951171875
+        ],
+        "scale": 2.5,
+        "file": "p001-02.png"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "text_characters": 1110,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p002-01",
+        "kind": "图像",
+        "page": 2,
+        "bbox_pt": [
+          467.1750183105469,
+          267.3750915527344,
+          483.22503662109375,
+          283.42510986328125
+        ],
+        "scale": 2.5,
+        "file": "p002-01.png"
+      },
+      {
+        "id": "p002-02",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          26.399999618530273,
+          351.0750427246094,
+          258.45001220703125,
+          369.8250427246094
+        ],
+        "scale": 6.0,
+        "file": "p002-02.png",
+        "native_text": "惩罚量惩罚概率奖励量奖励概率",
+        "latex_origin": "visual",
+        "latex": "(\\text{惩罚量})\\cdot(\\text{惩罚概率})\\propto(\\text{奖励量})\\cdot(\\text{奖励概率})"
+      },
+      {
+        "id": "p002-03",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          26.399999618530273,
+          401.7000427246094,
+          84.29999542236328,
+          438.675048828125
+        ],
+        "scale": 6.0,
+        "file": "p002-03.png",
+        "latex_origin": "visual",
+        "latex": "\\frac{\\frac{R}{W}}{R}=\\frac1W"
+      },
+      {
+        "id": "p002-04",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          26.399999618530273,
+          452.3250427246094,
+          128.85000610351562,
+          483.2250671386719
+        ],
+        "scale": 6.0,
+        "file": "p002-04.png",
+        "latex_origin": "vector",
+        "latex": "\\beta \\cdot W \\cdot p \\propto 1 \\cdot \\frac{1}{W}"
+      },
+      {
+        "id": "p002-05",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          316.6499938964844,
+          564.3750610351562,
+          365.7749938964844,
+          585.8250122070312
+        ],
+        "scale": 6.0,
+        "file": "p002-05.png",
+        "latex_origin": "vector",
+        "latex": "W ^{2} \\propto \\frac{1}{p}"
+      },
+      {
+        "id": "p002-06",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          216.07498168945312,
+          617.0250854492188,
+          236.1750030517578,
+          647.925048828125
+        ],
+        "scale": 6.0,
+        "file": "p002-06.png",
+        "latex_origin": "vector",
+        "latex": "\\frac{1}{W}"
+      },
+      {
+        "id": "p002-07",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          272.0999755859375,
+          617.0250854492188,
+          357.0,
+          647.925048828125
+        ],
+        "scale": 6.0,
+        "file": "p002-07.png",
+        "latex_origin": "vector",
+        "latex": "W \\cdot p = 1 \\cdot \\frac{1}{W}"
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "text_characters": 1156,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p003-01",
+        "kind": "公式原图",
+        "page": 3,
+        "bbox_pt": [
+          26.399999618530273,
+          299.7751159667969,
+          139.65000915527344,
+          330.0001220703125
+        ],
+        "scale": 6.0,
+        "file": "p003-01.png",
+        "latex_origin": "vector",
+        "latex": "T = \\frac{\\gamma}{\\mathrm{RTProp}} \\cdot p ^{- \\alpha}"
+      },
+      {
+        "id": "p003-02",
+        "kind": "公式原图",
+        "page": 3,
+        "bbox_pt": [
+          175.5749969482422,
+          305.85009765625,
+          234.8249969482422,
+          319.8751220703125
+        ],
+        "scale": 6.0,
+        "file": "p003-02.png",
+        "latex_origin": "vector",
+        "latex": "0 < \\alpha \\le 1"
+      },
+      {
+        "id": "p003-03",
+        "kind": "公式原图",
+        "page": 3,
+        "bbox_pt": [
+          26.399999618530273,
+          494.85009765625,
+          165.3000030517578,
+          526.4251098632812
+        ],
+        "scale": 6.0,
+        "file": "p003-03.png",
+        "latex_origin": "vector",
+        "latex": "T = 1 . 0 5 \\cdot \\frac{\\mathrm{MSS}}{\\mathrm{RTT}} \\cdot p ^{- 0 . 7 5}"
+      }
+    ]
+  },
+  {
+    "page": 4,
+    "text_characters": 498,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p004-01",
+        "kind": "公式原图",
+        "page": 4,
+        "bbox_pt": [
+          26.399999618530273,
+          0.0,
+          144.375,
+          32.32499694824219
+        ],
+        "scale": 6.0,
+        "file": "p004-01.png",
+        "latex_origin": "vector",
+        "latex": "C = B \\cdot \\mathrm{log} _{2} ( 1 + \\frac{1}{p} )"
+      },
+      {
+        "id": "p004-02",
+        "kind": "图像",
+        "page": 4,
+        "bbox_pt": [
+          26.399999618530273,
+          78.37500762939453,
+          502.79998779296875,
+          243.60000610351562
+        ],
+        "scale": 2.5,
+        "file": "p004-02.png"
+      },
+      {
+        "id": "p004-03",
+        "kind": "公式原图",
+        "page": 4,
+        "bbox_pt": [
+          50.70000076293945,
+          540.75,
+          128.85000610351562,
+          572.324951171875
+        ],
+        "scale": 6.0,
+        "file": "p004-03.png",
+        "latex_origin": "vector",
+        "latex": "\\mathrm{RTT} = \\frac{\\mathrm{Inflt}}{\\mathrm{BW}}"
+      }
+    ]
+  }
+]

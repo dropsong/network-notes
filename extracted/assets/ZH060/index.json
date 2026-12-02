@@ -1,0 +1,78 @@
+[
+  {
+    "page": 1,
+    "text_characters": 1159,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p001-01",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          29.399999618530273,
+          728.4000244140625,
+          498.6000061035156,
+          765.5999755859375
+        ],
+        "scale": 3.196930902105605,
+        "file": "p001-01.png",
+        "latex_origin": "vector",
+        "latex": "T _{\\mathrm{arriv} \\mathrm{e}} = T _{\\mathrm{MainQueueWai} \\mathrm{t}} + \\frac{\\mathrm{MainRTT}}{2} = \\frac{\\mathrm{MainQueueLen}}{\\mathrm{MainDeliveryRate}} + \\frac{\\mathrm{MainRTT}}{2}"
+      },
+      {
+        "id": "p001-02",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          200.39999389648438,
+          781.6500244140625,
+          478.3500061035156,
+          818.8499755859375
+        ],
+        "scale": 5.396653837463133,
+        "file": "p001-02.png",
+        "latex_origin": "visual",
+        "latex": "T_{\\mathrm{Sub\\_arrive}}=\\frac{\\mathrm{SubQueueLen}}{\\mathrm{SubDeliveryRate}}+\\frac{\\mathrm{SubRTT}}2"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "text_characters": 457,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p002-01",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          80.4000015258789,
+          111.9000015258789,
+          251.85000610351562,
+          146.10000610351562
+        ],
+        "scale": 6.0,
+        "file": "p002-01.png",
+        "latex_origin": "visual",
+        "latex": "T_{\\mathrm{Sub\\_arrive}}=\\alpha+\\frac{\\mathrm{SubRTT}}2"
+      },
+      {
+        "id": "p002-02",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          291.8999938964844,
+          126.1500015258789,
+          302.8500061035156,
+          136.35000610351562
+        ],
+        "scale": 6.0,
+        "file": "p002-02.png",
+        "latex_origin": "vector",
+        "latex": "\\alpha"
+      }
+    ]
+  }
+]

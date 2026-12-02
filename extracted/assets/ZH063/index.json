@@ -1,0 +1,101 @@
+[
+  {
+    "page": 1,
+    "text_characters": 845,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p001-01",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          53.400001525878906,
+          385.5,
+          130.875,
+          425.8500061035156
+        ],
+        "scale": 6.0,
+        "file": "p001-01.png",
+        "native_text": "标准差均值",
+        "latex_origin": "visual",
+        "latex": "CV=\\frac{\\text{标准差}}{\\text{均值}}"
+      },
+      {
+        "id": "p001-02",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          53.400001525878906,
+          491.4749755859375,
+          130.1999969482422,
+          508.1999816894531
+        ],
+        "scale": 6.0,
+        "file": "p001-02.png",
+        "latex_origin": "vector",
+        "latex": "\\mathrm{E} [ S _{n} ] = n \\cdot \\mu"
+      },
+      {
+        "id": "p001-03",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          53.400001525878906,
+          524.5499877929688,
+          145.72500610351562,
+          541.2749633789062
+        ],
+        "scale": 6.0,
+        "file": "p001-03.png",
+        "latex_origin": "vector",
+        "latex": "\\mathrm{Var} ( S _{n} ) = n \\cdot \\sigma"
+      },
+      {
+        "id": "p001-04",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          53.400001525878906,
+          588.0,
+          134.25,
+          620.2499389648438
+        ],
+        "scale": 6.0,
+        "file": "p001-04.png",
+        "latex_origin": "visual",
+        "latex": "\\mathrm{CV}=\\frac{\\sigma}{\\sqrt n\\cdot\\mu}"
+      },
+      {
+        "id": "p001-05",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          393.5999755859375,
+          654.1500244140625,
+          521.699951171875,
+          668.8499755859375
+        ],
+        "scale": 6.0,
+        "file": "p001-05.png",
+        "latex_origin": "vector",
+        "latex": "1 0 \\cdot 1 \\mathrm{Mbps} < 1 0 \\mathrm{Mbps}"
+      },
+      {
+        "id": "p001-06",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          228.89999389648438,
+          671.7000122070312,
+          417.0749816894531,
+          688.4249877929688
+        ],
+        "scale": 6.0,
+        "file": "p001-06.png",
+        "latex_origin": "vector",
+        "latex": "\\mathrm{CV} ( 1 0 \\cdot 1 \\mathrm{Mbps} ) < \\mathrm{CV} ( 1 0 \\mathrm{Mbps} )"
+      }
+    ]
+  }
+]

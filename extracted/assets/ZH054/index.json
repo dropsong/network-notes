@@ -1,0 +1,46 @@
+[
+  {
+    "page": 1,
+    "text_characters": 1262,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": []
+  },
+  {
+    "page": 2,
+    "text_characters": 1149,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": []
+  },
+  {
+    "page": 3,
+    "text_characters": 951,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": []
+  },
+  {
+    "page": 4,
+    "text_characters": 389,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p004-01",
+        "kind": "公式原图",
+        "page": 4,
+        "bbox_pt": [
+          26.399999618530273,
+          85.80000305175781,
+          174.75,
+          102.52499389648438
+        ],
+        "scale": 6.0,
+        "file": "p004-01.png",
+        "latex_origin": "vector",
+        "latex": "\\mathrm{wnd} = \\mathrm{MIN} ( \\mathrm{rwnd} , \\mathrm{cwnd} )"
+      }
+    ]
+  }
+]

@@ -569,3 +569,341 @@
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH041.md
+- id: ZH042
+  title: BBR 的 buffer 动力学观感
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/BBR 的 buffer 动力学观感 - 知乎.pdf
+  page_count: 7
+  sha256: ac8555580ec86b09b78d8bd07923ffd3af2cdf6fbbe75329adf73599fb87786b
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH042.md
+- id: ZH043
+  title: Linux Kernel TCP 终于移除了 RFC6675
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/Linux Kernel TCP 终于移除了 RFC6675 - 知乎.pdf
+  page_count: 4
+  sha256: f6350aee3fe0876134db15ee7b01d58bb51aac5d5566465126714c4849c1dba2
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH043.md
+  author_evidence: 本 PDF 第 3 页评论中的作者标记
+- id: ZH044
+  title: Linux 内核 TCP 性能真的很差吗？
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/Linux 内核 TCP 性能真的很差吗？ - 知乎.pdf
+  page_count: 8
+  sha256: 07fb614d79aea2f40eb770c2a42429cdf7db22ac208411681c03523648524186
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH044.md
+  author_evidence: 本 PDF 第 6 页评论中的作者标记
+- id: ZH045
+  title: MPTCP DSS-Checksum 对吞吐的影响
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/MPTCP DSS-Checksum 对吞吐的影响 - 知乎.pdf
+  page_count: 2
+  sha256: 1831183d1369d36afbeaa052da5378b8792770c15753ecb0799d72786bc0d44b
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH045.md
+- id: ZH046
+  title: MPTCP 吞吐聚合的神奇方法
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/MPTCP 吞吐聚合的神奇方法 - 知乎.pdf
+  page_count: 3
+  sha256: 1d8b3abadcf115fbfbaf18e3c019a4bdf6848cba3c2d15e44eeb895f4dcb7b0c
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH046.md
+- id: ZH047
+  title: MPTCP 聚合吞吐
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/MPTCP 聚合吞吐 - 知乎.pdf
+  page_count: 2
+  sha256: 9c21bb6c334e03758ea9db331435b092852f7a74ea9e9d5e7278d85ed94b1a91
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH047.md
+- id: ZH048
+  title: TCP RTO 与丢包检测
+  author: anonymous
+  type: zhihu_article
+  url: https://zhuanlan.zhihu.com/p/1934744674821715021
+  file: sources/zhihu/TCP RTO 与丢包检测 - 知乎.pdf
+  page_count: 5
+  sha256: 84150828af032667c2eb4f36cae004470b5771744677a73daadc62536571f976
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  url_evidence: ZH043 PDF 第 1 页的同名链接
+  extraction_file: extracted/ZH048.md
+  author_evidence: 本 PDF 第 4 页评论中的作者标记
+- id: ZH049
+  title: TCP 重传的简化与 Reno 兼容性之辩
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/TCP 重传的简化与 Reno 兼容性之辩 - 知乎.pdf
+  page_count: 2
+  sha256: 08436a6ac8f2f90dc9393711e37cdb826abe02bce20b5bf22336d42394e54434
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH049.md
+- id: ZH050
+  title: TCP/IP 与高速网络
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/TCP_IP 与高速网络 - 知乎.pdf
+  page_count: 3
+  sha256: 937c4f9569f8d68ebccb58e41ff15cfbc629725dad7bc75266378352a98c6186
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH050.md
+- id: ZH051
+  title: scale up 不能优化 TCP 聚合性能
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/scale up 不能优化 TCP 聚合性能 - 知乎.pdf
+  page_count: 7
+  sha256: 3bdffefd83aab0a6a1c4cb162cc5bee6e217c6893a90c1e8329c0c8b4498209f
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH051.md
+  author_evidence: 本 PDF 第 6 页评论中的作者标记
+- id: ZH052
+  title: tun/tap 转发性能优化
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/tun_tap 转发性能优化 - 知乎.pdf
+  page_count: 10
+  sha256: 3160f66a811f9d084c55886a7422e7cc9fe7dccb384ac2efdcc3119a0d2e24a4
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH052.md
+  author_evidence: 本 PDF 第 10 页评论中的作者标记
+- id: ZH053
+  title: 主宰 TCP AIMD 的中心极限定理
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/主宰 TCP AIMD 的中心极限定理 - 知乎.pdf
+  page_count: 4
+  sha256: 0ba04d2c3970000a00f54561b0b99cae660562ca9ed28fdfce2cf2b28a8e5b25
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH053.md
+- id: ZH054
+  title: '乐观并发: TCP 与编程实践'
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/乐观并发_ TCP 与编程实践 - 知乎.pdf
+  page_count: 4
+  sha256: d02493caf6eb035c1f8a3ef4abbbf72c07e14a51c27f9dc0689e5036118e6304
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH054.md
+- id: ZH055
+  title: 仅做传输层拥塞控制就够了吗?
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/仅做传输层拥塞控制就够了吗_ - 知乎.pdf
+  page_count: 2
+  sha256: 5ee85fff8bbe3ea94bd95aa399a63257a628534c677f5eee12d7a360d9645bb6
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH055.md
+  author_evidence: 本 PDF 第 2 页评论中的作者标记
+- id: ZH056
+  title: 从 IP over 鸽子到 TCP 的适应性
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/从 IP over 鸽子到 TCP 的适应性 - 知乎.pdf
+  page_count: 4
+  sha256: ff777085d30df41107436759bc4a9adb557539f6d0baa8dd66ca9268d8c1c591
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH056.md
+  author_evidence: 本 PDF 第 4 页评论中的作者标记
+- id: ZH057
+  title: 从单核到多核系统的网络传输
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/从单核到多核系统的网络传输 - 知乎.pdf
+  page_count: 3
+  sha256: 010de32fbe8d6f0cc5636821c4e4f95d9be841bf5f134035e6474f83f30905c7
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH057.md
+- id: ZH058
+  title: 从电路交换，分组交换到带宽交换
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/从电路交换，分组交换到带宽交换 - 知乎.pdf
+  page_count: 3
+  sha256: 56700c24b2e6681cbf69eac28b6b2d33002b36c30dcfebcfe17283a37ab80ce5
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH058.md
+  author_evidence: 本 PDF 第 3 页评论中的作者标记
+- id: ZH059
+  title: 多路径传输(比如 MPTCP)对性能的意义
+  author: null
+  type: zhihu_article
+  url: https://zhuanlan.zhihu.com/p/1907087732141953081
+  file: sources/zhihu/多路径传输(比如 MPTCP)对性能的意义 - 知乎.pdf
+  page_count: 4
+  sha256: 054633989234ece6b5badb74f6d389671f325dc27cbd97ab6e2dfc14eea42405
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  url_evidence: ZH061 PDF 第 1 页的同名链接
+  extraction_file: extracted/ZH059.md
+- id: ZH060
+  title: 多路径传输(比如 MPTCP)控制实时突发
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/多路径传输(比如 MPTCP)控制实时突发 - 知乎.pdf
+  page_count: 2
+  sha256: c901f5c7f85b88d2b3a0be7b3216e2a5fb4dccdf7d9e889c7aa750d727303ae4
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH060.md
+- id: ZH061
+  title: 多路径可靠传输协议(比如 MPTCP)为什么低效
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/多路径可靠传输协议(比如 MPTCP)为什么低效 - 知乎.pdf
+  page_count: 7
+  sha256: 934d852482c637c9f4dd15c18ccdd03d33e471c1f5bedfbf4085614be988a634
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH061.md
+  author_evidence: 本 PDF 第 6 页评论中的作者标记
+- id: ZH062
+  title: 少即是多：从 MPTCP 看优化干预的边界
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/少即是多：从 MPTCP 看优化干预的边界 - 知乎.pdf
+  page_count: 2
+  sha256: 383bcb840ec61e2e8f97f3d754b174e1fd57a922620d51c9ec8385fb26b71d5b
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH062.md
+- id: ZH063
+  title: 广域网多路径传输
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/广域网多路径传输 - 知乎.pdf
+  page_count: 1
+  sha256: 201357ffaa868201ceedd7cf2d74b482bad091db6a884548275e8542d506cb15
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH063.md
+- id: ZH064
+  title: 摩尔定律与并行多路径传输
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/摩尔定律与并行多路径传输 - 知乎.pdf
+  page_count: 4
+  sha256: 1d60ca8e6bf7c37ad0cf4fc6b1c0882b8a15cb2029632c2077548a88d29903fc
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH064.md
+  author_evidence: 本 PDF 第 4 页评论中的作者标记
+- id: ZH065
+  title: 无懈可击的 TCP AIMD
+  author: null
+  type: zhihu_article
+  url: https://zhuanlan.zhihu.com/p/1944883386352145785
+  file: sources/zhihu/无懈可击的 TCP AIMD - 知乎.pdf
+  page_count: 4
+  sha256: fc13ccb93def0152c80f4f3557b4f5c45db46d5e01ec261156f468cfdd031afc
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  url_evidence: ZH054 PDF 第 1 页的同名链接
+  extraction_file: extracted/ZH065.md
+- id: ZH066
+  title: 避不开的数据拷贝(2)
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/避不开的数据拷贝(2) - 知乎.pdf
+  page_count: 5
+  sha256: 5bd7c71d53dc0b0ffc32af4d22b3119ef347dd1c44af33ec8f25883cbd2bdd1a
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH066.md
+- id: ZH067
+  title: 难以超越的 TCP AIMD
+  author: null
+  type: zhihu_article
+  url: https://zhuanlan.zhihu.com/p/1939582057069155098
+  file: sources/zhihu/难以超越的 TCP AIMD - 知乎.pdf
+  page_count: 2
+  sha256: 8459d6ad7922960e5910bf89ccb89e0a04e629c8583d8c3dd95a4dbab98b7486
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH067.md
+  url_evidence: ZH065 PDF 第 1 页的跨行同名链接
+- id: ZH068
+  title: 高速多路径传输之始末
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/高速多路径传输之始末 - 知乎.pdf
+  page_count: 6
+  sha256: 4504deda6e950fa3885d706aedf72af2745421aaa76b2888f856b57879d63d63
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH068.md
