@@ -1,0 +1,197 @@
+[
+  {
+    "page": 1,
+    "text_characters": 83,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p001-01",
+        "kind": "图像",
+        "page": 1,
+        "bbox_pt": [
+          29.399999618530273,
+          150.14999389648438,
+          558.5999145507812,
+          581.0999755859375
+        ],
+        "scale": 2.5,
+        "file": "p001-01.png"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "text_characters": 182,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p002-01",
+        "kind": "图像",
+        "page": 2,
+        "bbox_pt": [
+          29.399999618530273,
+          0.0,
+          558.5999755859375,
+          386.8500061035156
+        ],
+        "scale": 2.5,
+        "file": "p002-01.png"
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "text_characters": 54,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p003-01",
+        "kind": "图像",
+        "page": 3,
+        "bbox_pt": [
+          29.399999618530273,
+          0.0,
+          558.5999755859375,
+          443.8500061035156
+        ],
+        "scale": 2.5,
+        "file": "p003-01.png"
+      },
+      {
+        "id": "p003-02",
+        "kind": "公式原图",
+        "page": 3,
+        "bbox_pt": [
+          29.399999618530273,
+          495.8999938964844,
+          343.3500061035156,
+          530.0999755859375
+        ],
+        "scale": 4.777830766095994,
+        "file": "p003-02.png",
+        "latex_origin": "vector",
+        "latex": "N = ( \\frac{b W}{a} + 1 ) ( 1 - b ) W + \\frac{1}{2} ( \\frac{b W}{a} + 1 ) ( 1 - b ) W"
+      },
+      {
+        "id": "p003-03",
+        "kind": "公式原图",
+        "page": 3,
+        "bbox_pt": [
+          29.399999618530273,
+          581.4000244140625,
+          80.0999984741211,
+          614.8499755859375
+        ],
+        "scale": 6.0,
+        "file": "p003-03.png",
+        "latex_origin": "vector",
+        "latex": "P = \\frac{1}{N}"
+      },
+      {
+        "id": "p003-04",
+        "kind": "公式原图",
+        "page": 3,
+        "bbox_pt": [
+          29.399999618530273,
+          666.1500244140625,
+          225.60000610351562,
+          704.0999755859375
+        ],
+        "scale": 6.0,
+        "file": "p003-04.png",
+        "latex_origin": "vector",
+        "latex": "P = \\frac{2 a}{b ( 2 - b ) W ^{2} + a ( 2 - b ) W}"
+      },
+      {
+        "id": "p003-05",
+        "kind": "公式原图",
+        "page": 3,
+        "bbox_pt": [
+          29.399999618530273,
+          756.1500244140625,
+          147.60000610351562,
+          805.3499755859375
+        ],
+        "scale": 6.0,
+        "file": "p003-05.png",
+        "latex_origin": "visual",
+        "latex": "W=\\sqrt{\\frac{2a}{b(2-b)P}}"
+      }
+    ]
+  },
+  {
+    "page": 4,
+    "text_characters": 441,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p004-01",
+        "kind": "公式原图",
+        "page": 4,
+        "bbox_pt": [
+          29.399999618530273,
+          54.900001525878906,
+          264.6000061035156,
+          108.5999984741211
+        ],
+        "scale": 6.0,
+        "file": "p004-01.png",
+        "latex_origin": "vector",
+        "latex": "T = \\frac{\\frac{( 1 - b ) W + W}{2}}{R T T} = \\frac{2 - b}{2 \\times R T T} W"
+      },
+      {
+        "id": "p004-02",
+        "kind": "公式原图",
+        "page": 4,
+        "bbox_pt": [
+          29.399999618530273,
+          159.89999389648438,
+          200.10000610351562,
+          203.85000610351562
+        ],
+        "scale": 6.0,
+        "file": "p004-02.png",
+        "latex_origin": "visual",
+        "latex": "T=\\frac{1}{RTT}\\sqrt{\\frac{a(2-b)}{2b}}\\frac{1}{\\sqrt P}"
+      },
+      {
+        "id": "p004-03",
+        "kind": "图像",
+        "page": 4,
+        "bbox_pt": [
+          29.399999618530273,
+          255.15000915527344,
+          558.5999755859375,
+          489.6000061035156
+        ],
+        "scale": 2.5,
+        "file": "p004-03.png"
+      }
+    ]
+  },
+  {
+    "page": 5,
+    "text_characters": 569,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p005-01",
+        "kind": "图像",
+        "page": 5,
+        "bbox_pt": [
+          29.399999618530273,
+          109.6500015258789,
+          558.5999755859375,
+          498.6000061035156
+        ],
+        "scale": 2.5,
+        "file": "p005-01.png"
+      }
+    ]
+  }
+]

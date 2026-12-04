@@ -1,0 +1,230 @@
+[
+  {
+    "page": 1,
+    "text_characters": 392,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p001-01",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          29.399999618530273,
+          263.3999938964844,
+          128.10000610351562,
+          297.6000061035156
+        ],
+        "scale": 6.0,
+        "file": "p001-01.png",
+        "latex_origin": "vector",
+        "latex": "w = w + \\frac{1}{R T T}"
+      },
+      {
+        "id": "p001-02",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          29.399999618530273,
+          315.8999938964844,
+          131.10000610351562,
+          330.6000061035156
+        ],
+        "scale": 6.0,
+        "file": "p001-02.png",
+        "latex_origin": "vector",
+        "latex": "w = w - 0 . 5 \\cdot w"
+      },
+      {
+        "id": "p001-03",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          29.399999618530273,
+          388.6499938964844,
+          116.8499984741211,
+          403.3500061035156
+        ],
+        "scale": 6.0,
+        "file": "p001-03.png",
+        "latex_origin": "vector",
+        "latex": "w = w + 0 . 0 1"
+      },
+      {
+        "id": "p001-04",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          29.399999618530273,
+          425.3999938964844,
+          146.10000610351562,
+          440.1000061035156
+        ],
+        "scale": 6.0,
+        "file": "p001-04.png",
+        "latex_origin": "vector",
+        "latex": "w = w - 0 . 1 2 5 \\cdot w"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "text_characters": 91,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p002-01",
+        "kind": "图像",
+        "page": 2,
+        "bbox_pt": [
+          29.399999618530273,
+          0.0,
+          558.5999755859375,
+          409.3500061035156
+        ],
+        "scale": 2.5,
+        "file": "p002-01.png"
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "text_characters": 282,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p003-01",
+        "kind": "图像",
+        "page": 3,
+        "bbox_pt": [
+          29.399999618530273,
+          0.0,
+          558.6000366210938,
+          406.3500061035156
+        ],
+        "scale": 2.5,
+        "file": "p003-01.png"
+      },
+      {
+        "id": "p003-02",
+        "kind": "公式原图",
+        "page": 3,
+        "bbox_pt": [
+          29.399999618530273,
+          585.9000244140625,
+          236.10000610351562,
+          605.8499755859375
+        ],
+        "scale": 6.0,
+        "file": "p003-02.png",
+        "latex_origin": "vector",
+        "latex": "W _{m i n} \\cdot ( 1 + a ) ^{t} \\cdot ( 1 - b ) = W _{m i n}"
+      },
+      {
+        "id": "p003-03",
+        "kind": "公式原图",
+        "page": 3,
+        "bbox_pt": [
+          29.399999618530273,
+          657.9000244140625,
+          130.35000610351562,
+          698.0999755859375
+        ],
+        "scale": 6.0,
+        "file": "p003-03.png",
+        "latex_origin": "vector",
+        "latex": "t = - \\frac{\\mathrm{ln} ( 1 - b )}{\\mathrm{ln} ( 1 + a )}"
+      }
+    ]
+  },
+  {
+    "page": 4,
+    "text_characters": 272,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p004-01",
+        "kind": "公式原图",
+        "page": 4,
+        "bbox_pt": [
+          28.649999618530273,
+          0.0,
+          409.3500061035156,
+          55.349998474121094
+        ],
+        "scale": 3.9401102559717436,
+        "file": "p004-01.png",
+        "latex_origin": "visual",
+        "latex": "p=\\frac{1}{t\\cdot(1-b)\\cdot W+\\frac12\\cdot t\\cdot b\\cdot W}=\\frac{-\\ln(1+a)}{\\ln(1-b)\\cdot(1-\\frac b2)\\cdot W}"
+      },
+      {
+        "id": "p004-02",
+        "kind": "公式原图",
+        "page": 4,
+        "bbox_pt": [
+          29.399999618530273,
+          106.6500015258789,
+          363.6000061035156,
+          181.35000610351562
+        ],
+        "scale": 4.488330254019282,
+        "file": "p004-02.png",
+        "latex_origin": "visual",
+        "latex": "W=\\frac{-(a-\\frac{a^2}{2}+\\frac{a^3}{3}-\\ldots)}{(-b-\\frac{b^2}{2}+\\ldots)\\cdot(1-\\frac b2)\\cdot p}\\approx\\frac{a}{b\\cdot p}=0.08\\cdot p"
+      },
+      {
+        "id": "p004-03",
+        "kind": "公式原图",
+        "page": 4,
+        "bbox_pt": [
+          28.649999618530273,
+          269.3999938964844,
+          287.1000061035156,
+          322.3500061035156
+        ],
+        "scale": 5.80383038251981,
+        "file": "p004-03.png",
+        "latex_origin": "visual",
+        "latex": "p=\\frac{1}{(\\frac12\\cdot W)^2+\\frac12\\cdot(\\frac12\\cdot W)^2}=\\frac{8}{3\\cdot W^2}"
+      },
+      {
+        "id": "p004-04",
+        "kind": "公式原图",
+        "page": 4,
+        "bbox_pt": [
+          29.399999618530273,
+          373.6499938964844,
+          113.0999984741211,
+          410.1000061035156
+        ],
+        "scale": 6.0,
+        "file": "p004-04.png",
+        "latex_origin": "visual",
+        "latex": "W=\\sqrt{\\left(\\frac{8}{3p}\\right)}"
+      },
+      {
+        "id": "p004-05",
+        "kind": "图像",
+        "page": 4,
+        "bbox_pt": [
+          29.399999618530273,
+          480.8999938964844,
+          558.5999755859375,
+          737.8499755859375
+        ],
+        "scale": 2.5,
+        "file": "p004-05.png"
+      }
+    ]
+  },
+  {
+    "page": 5,
+    "text_characters": 236,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": []
+  }
+]

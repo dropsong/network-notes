@@ -1,0 +1,141 @@
+[
+  {
+    "page": 1,
+    "text_characters": 391,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p001-01",
+        "kind": "图像",
+        "page": 1,
+        "bbox_pt": [
+          29.399999618530273,
+          301.6499938964844,
+          558.5999755859375,
+          803.8499755859375
+        ],
+        "scale": 2.5,
+        "file": "p001-01.png"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "text_characters": 1139,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": []
+  },
+  {
+    "page": 3,
+    "text_characters": 867,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p003-01",
+        "kind": "图像",
+        "page": 3,
+        "bbox_pt": [
+          29.399999618530273,
+          507.1499938964844,
+          558.5999755859375,
+          644.0999755859375
+        ],
+        "scale": 2.5,
+        "file": "p003-01.png"
+      }
+    ]
+  },
+  {
+    "page": 4,
+    "text_characters": 1287,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p004-01",
+        "kind": "公式原图",
+        "page": 4,
+        "bbox_pt": [
+          29.399999618530273,
+          611.4000244140625,
+          356.1000061035156,
+          648.5999755859375
+        ],
+        "scale": 4.591368136593342,
+        "file": "p004-01.png",
+        "latex_origin": "vector",
+        "latex": "T _{\\mathrm{arriv} \\mathrm{e}} = T _{\\mathrm{wai} \\mathrm{t}} + \\frac{\\mathrm{RTT}}{2} = \\frac{\\mathrm{LocalQueueLen}}{\\mathrm{DeliveryRate}} + \\frac{\\mathrm{RTT}}{2}"
+      }
+    ]
+  },
+  {
+    "page": 5,
+    "text_characters": 623,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": []
+  },
+  {
+    "page": 6,
+    "text_characters": 125,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p006-01",
+        "kind": "图像",
+        "page": 6,
+        "bbox_pt": [
+          29.399999618530273,
+          0.0,
+          558.5999755859375,
+          447.6000061035156
+        ],
+        "scale": 2.5,
+        "file": "p006-01.png"
+      },
+      {
+        "id": "p006-02",
+        "kind": "图像",
+        "page": 6,
+        "bbox_pt": [
+          44.76000213623047,
+          567.47998046875,
+          64.68000030517578,
+          588.1199340820312
+        ],
+        "scale": 2.5,
+        "file": "p006-02.png"
+      },
+      {
+        "id": "p006-03",
+        "kind": "矢量图形",
+        "page": 6,
+        "bbox_pt": [
+          472.8091125488281,
+          623.14404296875,
+          484.7879943847656,
+          634.9486083984375
+        ],
+        "scale": 2.5,
+        "file": "p006-03.png"
+      },
+      {
+        "id": "p006-04",
+        "kind": "矢量图形",
+        "page": 6,
+        "bbox_pt": [
+          520.4978637695312,
+          623.483154296875,
+          533.129150390625,
+          634.3153076171875
+        ],
+        "scale": 2.5,
+        "file": "p006-04.png"
+      }
+    ]
+  }
+]

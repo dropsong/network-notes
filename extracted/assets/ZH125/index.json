@@ -1,0 +1,99 @@
+[
+  {
+    "page": 1,
+    "text_characters": 833,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p001-01",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          29.399999618530273,
+          431.3999938964844,
+          235.35000610351562,
+          466.3500061035156
+        ],
+        "scale": 6.0,
+        "file": "p001-01.png",
+        "latex_origin": "vector",
+        "latex": "\\frac{d W}{d t} = ( 1 - p ) \\ast \\frac{a}{W} - p \\ast b \\ast W"
+      },
+      {
+        "id": "p001-02",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          29.399999618530273,
+          555.9000244140625,
+          146.85000610351562,
+          576.5999755859375
+        ],
+        "scale": 6.0,
+        "file": "p001-02.png",
+        "native_text": "实际实时采样",
+        "latex_origin": "visual",
+        "latex": "z(t)=\\text{实际实时采样}"
+      },
+      {
+        "id": "p001-03",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          29.399999618530273,
+          576.1500244140625,
+          131.10000610351562,
+          610.3499755859375
+        ],
+        "scale": 6.0,
+        "file": "p001-03.png",
+        "latex_origin": "vector",
+        "latex": "\\frac{d x}{d t} = k _{1} ( z - y )"
+      },
+      {
+        "id": "p001-04",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          29.399999618530273,
+          609.1500244140625,
+          130.35000610351562,
+          643.3499755859375
+        ],
+        "scale": 6.0,
+        "file": "p001-04.png",
+        "latex_origin": "vector",
+        "latex": "\\frac{d y}{d t} = k _{2} ( y - z )"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "text_characters": 704,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p002-01",
+        "kind": "图像",
+        "page": 2,
+        "bbox_pt": [
+          29.399999618530273,
+          163.64999389648438,
+          558.5999755859375,
+          429.6000061035156
+        ],
+        "scale": 2.5,
+        "file": "p002-01.png"
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "text_characters": 331,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": []
+  }
+]

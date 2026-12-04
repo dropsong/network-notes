@@ -1,0 +1,143 @@
+[
+  {
+    "page": 1,
+    "text_characters": 821,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": []
+  },
+  {
+    "page": 2,
+    "text_characters": 470,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p002-01",
+        "kind": "图像",
+        "page": 2,
+        "bbox_pt": [
+          29.399999618530273,
+          54.900001525878906,
+          558.5999755859375,
+          387.6000061035156
+        ],
+        "scale": 2.5,
+        "file": "p002-01.png"
+      },
+      {
+        "id": "p002-02",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          266.3999938964844,
+          477.1499938964844,
+          385.3500061035156,
+          498.6000061035156
+        ],
+        "scale": 6.0,
+        "file": "p002-02.png",
+        "native_text": "（",
+        "latex_origin": "visual",
+        "latex": "f(\\ldots)=(\\prod a_i)^n"
+      },
+      {
+        "id": "p002-03",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          401.3999938964844,
+          480.1499938964844,
+          550.3499755859375,
+          499.3500061035156
+        ],
+        "scale": 6.0,
+        "file": "p002-03.png",
+        "latex_origin": "vector",
+        "latex": "f ( . . . ) = ( \\Sigma a _{i} ) ^{n} - \\Sigma a _{i} ^{n}"
+      },
+      {
+        "id": "p002-04",
+        "kind": "表格原图",
+        "page": 2,
+        "bbox_pt": [
+          39.150001525878906,
+          612.75,
+          512.9749145507812,
+          719.6624755859375
+        ],
+        "scale": 2.5,
+        "file": "p002-04.png"
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "text_characters": 508,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": []
+  },
+  {
+    "page": 4,
+    "text_characters": 189,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p004-01",
+        "kind": "图像",
+        "page": 4,
+        "bbox_pt": [
+          29.399999618530273,
+          0.0,
+          558.5999755859375,
+          320.8500061035156
+        ],
+        "scale": 2.5,
+        "file": "p004-01.png"
+      },
+      {
+        "id": "p004-02",
+        "kind": "图像",
+        "page": 4,
+        "bbox_pt": [
+          29.399999618530273,
+          391.6499938964844,
+          558.5999755859375,
+          645.5999755859375
+        ],
+        "scale": 2.5,
+        "file": "p004-02.png"
+      }
+    ]
+  },
+  {
+    "page": 5,
+    "text_characters": 519,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p005-01",
+        "kind": "图像",
+        "page": 5,
+        "bbox_pt": [
+          29.399999618530273,
+          0.0,
+          558.5999755859375,
+          302.8499755859375
+        ],
+        "scale": 2.5,
+        "file": "p005-01.png"
+      }
+    ]
+  },
+  {
+    "page": 6,
+    "text_characters": 350,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": []
+  }
+]

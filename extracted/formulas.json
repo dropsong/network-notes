@@ -1244,5 +1244,513 @@
       "latex": "\\frac{\\frac{R}{W}}{R}=\\frac1W",
       "sha256": "01cb676a4944f1b691932c85ba2b789004895a212903255de6b8588fd14f3dfb"
     }
+  },
+  "ZH071": {
+    "p003-03": {
+      "latex": "\\frac{\\frac12 W_{max}+W_{max}}{2}=\\frac34\\cdot W_{max}",
+      "sha256": "e6c71241b8e76b15dea6ad64bb808124929b58254864070ceb8a872a51e5a64d"
+    },
+    "p004-01": {
+      "latex": "T=\\frac{\\frac38\\cdot W_{max}^{2}}{\\mathrm{RTT}\\cdot\\frac12\\cdot W_{max}}=\\frac34\\cdot\\frac{W_{max}}{RTT}",
+      "sha256": "d0d9f26a87198834e12f36e80edf9cef7bcc0ee2c93f906f43883a08dad34aab"
+    },
+    "p004-02": {
+      "latex": "p=\\frac1N=\\frac{1}{\\frac38\\cdot W_{max}^{2}}",
+      "sha256": "92ece1238e6821af0f2eb0e04503051938745a4589fcc97f10bea6f0dec5f58a"
+    },
+    "p004-03": {
+      "latex": "T=\\alpha\\cdot\\frac{1}{\\mathrm{RTT}\\cdot\\sqrt p}",
+      "sha256": "9a630ce2c8f133fa0024472d0fcad8c6cfef1bfb9f876de3a185924101b1afda"
+    },
+    "p005-02": {
+      "latex": "\\mathrm{Effective\\_BtlBw}=\\mathrm{BtlBw}\\cdot(1-p)",
+      "sha256": "b523c78522b001675ec8f7112c77225c350d1817d401e083eb00cf691107b92d"
+    },
+    "p005-03": {
+      "latex": "\\mathrm{Effective\\_BtlBw}\\ge R",
+      "sha256": "4fb39510061f7bdefd6b40f9431cddad612a4d0ea4013f2057af428bab7f1a8f"
+    },
+    "p005-04": {
+      "latex": "\\mathrm{Effective\\_BtlBw}\\cdot(1-p)\\ge 1.25\\cdot\\mathrm{BtlBw}",
+      "sha256": "f1e280999d485629fbbcbf9ed9266cc5ed873b61e3e57f74b7b72cc90cc930a7"
+    }
+  },
+  "ZH079": {
+    "p004-01": {
+      "latex": "p=\\frac{1}{t\\cdot(1-b)\\cdot W+\\frac12\\cdot t\\cdot b\\cdot W}=\\frac{-\\ln(1+a)}{\\ln(1-b)\\cdot(1-\\frac b2)\\cdot W}",
+      "sha256": "5d3c7f2a9cefc67fb6c8cd390c68c9ed319b5b8b145e97f17fbbccab8800382e"
+    },
+    "p004-02": {
+      "latex": "W=\\frac{-(a-\\frac{a^2}{2}+\\frac{a^3}{3}-\\ldots)}{(-b-\\frac{b^2}{2}+\\ldots)\\cdot(1-\\frac b2)\\cdot p}\\approx\\frac{a}{b\\cdot p}=0.08\\cdot p",
+      "sha256": "d1a4c11a39e487108dc0c2c754760e385fd3fd92748288a75ad5b502eaaf41c2"
+    },
+    "p004-03": {
+      "latex": "p=\\frac{1}{(\\frac12\\cdot W)^2+\\frac12\\cdot(\\frac12\\cdot W)^2}=\\frac{8}{3\\cdot W^2}",
+      "sha256": "1d662592c85ada1b38029223a04b78d26df8d1ab3e2576ba439418b98bde93a6"
+    },
+    "p004-04": {
+      "latex": "W=\\sqrt{\\left(\\frac{8}{3p}\\right)}",
+      "sha256": "55d6f712f34400354d11619888493caf4f0f11a170ed803f62b504d05a51dabb"
+    }
+  },
+  "ZH084": {
+    "p003-05": {
+      "latex": "W=\\sqrt{\\frac{2a}{b(2-b)P}}",
+      "sha256": "3ca0bab538c3017009efc338f38d5553e95f2c1d7ecc9005d6216906107eda3b"
+    },
+    "p004-02": {
+      "latex": "T=\\frac{1}{RTT}\\sqrt{\\frac{a(2-b)}{2b}}\\frac{1}{\\sqrt P}",
+      "sha256": "b2320662456d38595f38f1f9c3257fc3d25a03568e3ef1b59cf9a9d697fc6097"
+    }
+  },
+  "ZH089": {
+    "p001-03": {
+      "latex": "sdev=\\sqrt{\\sum |m-a|^2}",
+      "sha256": "f361c4e411d268a85e4d26798063572ab0b3719c763fb53343c657b439d20133"
+    },
+    "p001-05": {
+      "latex": "mdev=\\sum|m-a|\\ge\\sqrt{\\sum|m-a|^2}=sdev",
+      "sha256": "c74028b0a6a987b2784497a71dae849a43e6d7f2b2b35fa1237423ba6fa99252"
+    },
+    "p001-06": {
+      "latex": "\\sqrt{\\frac{\\pi}{2}}\\approx1",
+      "sha256": "ffcf6a0e2d251a1739c78d775a8b63cc26957e1c8fa833dcb57f7caaf07baf83"
+    },
+    "p002-06": {
+      "latex": "2^{n_1}\\cdot a=2^{n_1}\\cdot a+Err",
+      "sha256": "bac4dbd57c23424932f622a202fb1bee06261aef0a20978106cb4164fc8a97e7"
+    },
+    "p002-07": {
+      "latex": "4=2^{n_2}=\\frac{1}{g_2}",
+      "sha256": "274457d7dab651796f9dc5796bdf0cfcd6bdd9c41d11c7dd86cf28ceb9323497"
+    }
+  },
+  "ZH092": {
+    "p001-02": {
+      "latex": "\\frac{dW}{dt}=\\begin{cases}1,&y\\le0\\\\-0.5\\cdot y\\cdot W,&y>0\\end{cases}",
+      "sha256": "fce68dc22b9655924a8131464b01880db9034e6bdf0d3e96f2ab2b4076b608bd"
+    },
+    "p001-03": {
+      "latex": "\\frac{dW}{dt}=\\begin{cases}1,&y\\le0\\\\-\\beta\\cdot W,&y>0\\end{cases}",
+      "sha256": "953915798c4554859db16b1a5366a0971b90e869a991d74bd4e27dce2d7ab80f"
+    }
+  },
+  "ZH093": {
+    "p010-02": {
+      "latex": "\\rho\\sim\\mu T(\\rho)",
+      "sha256": "3badbf4cd09433877dc2a10685aa5775154164df61ec1f23e490a2d9f2a71bca"
+    },
+    "p010-05": {
+      "latex": "\\rho\\sim\\frac1{\\mu T(\\rho)}",
+      "sha256": "2376994b97b8246a85083c0ae32dcddea3b6828a72c487fbfcb46f7a1ab4a229"
+    },
+    "p011-02": {
+      "latex": "\\rho\\sim\\mu T(\\rho)",
+      "sha256": "515b7b7147ea11b10da6674c90c587b9c2cde729baa78973a7dc31761dbd0211"
+    },
+    "p011-03": {
+      "latex": "\\rho\\sim\\frac1{\\mu T(\\rho)}",
+      "sha256": "bad635bffad47adb42b6ed08fc3ffb323ee54abaaef24d03145f7e52f268caa1"
+    },
+    "p011-05": {
+      "latex": "\\rho\\sim\\frac1{\\mu T(\\rho)}",
+      "sha256": "4d7ccd2640defb070ce07d5ce1ad24c7e7ee5a705c28d3dfaefac13bfce475f2"
+    },
+    "p011-06": {
+      "latex": "\\rho\\sim\\mu T(\\rho)",
+      "sha256": "c6531254434b90185334af75bb3552cfdd36288c38d813071fe23a283151cacb"
+    },
+    "p011-07": {
+      "latex": "\\rho\\sim\\frac1{\\mu T(\\rho)}",
+      "sha256": "ec97c85ec1165b43d853c45ee7b79a222dd93abbd6e974dbf84f645af6a03afd"
+    }
+  },
+  "ZH102": {
+    "p002-02": {
+      "latex": "f(\\ldots)=(\\prod a_i)^n",
+      "sha256": "ea1fb7792921b70820a2a5653c8339cc065126ea5db5308ec45ce819bc70e0d8"
+    }
+  },
+  "ZH105": {
+    "p002-01": {
+      "latex": "F(x;\\alpha,\\theta)=1-\\left(\\frac{\\theta}{x}\\right)^\\alpha",
+      "sha256": "73e1f36aa3ddc0757f972963a651c7423b2e47d9a9b5b8aa33a0bc8152a9aa4f"
+    },
+    "p002-03": {
+      "latex": "1-F(t;\\alpha,\\theta)=\\left(\\frac{\\theta}{t}\\right)^\\alpha",
+      "sha256": "e220f21fc377c9ddd15b0602e2e10e5faef50a117cbf12aab73602842114beab"
+    }
+  },
+  "ZH106": {
+    "p003-04": {
+      "latex": "\\mathrm{seq}=\\mathrm{SEQ}_{\\mathrm{curr}}+\\alpha\\cdot\\mathrm{BDP}_f,\\text{其中}\\alpha=\\frac{\\mathrm{RTT}_s}{\\mathrm{RTT}_f}",
+      "sha256": "62340ec516147bb2dfd2d2d4c70360c3e90f558e296bffe7240b328cef5a6503"
+    }
+  },
+  "ZH108": {
+    "p002-03": {
+      "latex": "f(\\text{项目数量})=0.5",
+      "sha256": "661a803f2785b013a89f98840cec3b75bc058798b96c20156cea7982eebfd25a"
+    },
+    "p002-04": {
+      "latex": "A=\\frac{2}{1+e^{(0.5\\cdot a)}}",
+      "sha256": "41125003b3f47f69cd3f14408531cc09abdc5856f82e8dead1b144ebbe61a3d3"
+    },
+    "p002-05": {
+      "latex": "B=\\frac{2}{1+e^{(0.5\\cdot b)}}",
+      "sha256": "87ba4afff44500b8269fbb90ff69adaee9c49c1628ec3013ed9e4bbd7f2a6cfb"
+    },
+    "p002-06": {
+      "latex": "I=\\frac{2}{1+e^{(0.64\\cdot(A+B))}}",
+      "sha256": "9e29e31bd6725a5fb224be108b7738b4df64f5218c76a9b7876d16a8e7f6bfbb"
+    }
+  },
+  "ZH109": {
+    "p005-03": {
+      "latex": "q=P(D>RTO)=1-\\Phi\\left(\\frac{RTO-\\mu_D}{\\sigma_D}\\right)",
+      "sha256": "1baa11baca9535c1699f4e293327a3b4e668bebda38f853a6e2d88089d91b239"
+    },
+    "p005-04": {
+      "latex": "\\Phi",
+      "sha256": "753fffd22407dab7d13c0aed32cbb35ef740fc567391b86afe0016f0804e7e22"
+    },
+    "p006-11": {
+      "latex": "q=1-\\Phi\\left(\\frac{RTO-(\\alpha p+\\beta)}{\\gamma p+\\delta}\\right)",
+      "sha256": "563769afacb851d7c40e7da39442f39c555d1cf750b85371a0bd443e7e28f4fd"
+    }
+  },
+  "ZH113": {
+    "p003-06": {
+      "latex": "\\frac{dw_1}{dt}=\\begin{cases}1,&D=0\\\\0.5\\cdot w_1,&D=1\\end{cases}",
+      "sha256": "e845aaa1f90d42f26bbfdd0bd6d3300717a94f0aba2578de80e3b381f9f047ea"
+    },
+    "p003-07": {
+      "latex": "\\frac{dw_{21}}{dt}=\\begin{cases}1,&D=0\\\\0.5\\cdot w_{21},&D=1\\end{cases}",
+      "sha256": "b7f8fecf59f149e4fbbcb84456e987839459606a507480d5a553cbde555face1"
+    },
+    "p003-08": {
+      "latex": "\\frac{dw_3}{dt}=\\begin{cases}1,&D=0\\\\0.5\\cdot w_3,&D=1\\end{cases}",
+      "sha256": "e12272e6006e0b1d6e10b1ba6e9ea12ab6d2fb1968a667e2175cf64a2429a366"
+    }
+  },
+  "ZH114": {
+    "p001-18": {
+      "latex": "U(x)=\\sqrt{\\frac ab}\\cdot d\\cdot\\arctan\\left(\\sqrt{\\frac ba}\\cdot d\\cdot x\\right)",
+      "sha256": "348bc55d54b6e0185c4dc8750f773ff28bb3289ecd0ce06ee5297bf572599419"
+    }
+  },
+  "ZH116": {
+    "p002-10": {
+      "latex": "X_1,\\ X_2,\\ \\ldots X_n",
+      "sha256": "e7efdf2b1f148a07bbc7bc7ef6435bc3d81141b47ef04a1723cd29166e4fce5a"
+    },
+    "p002-12": {
+      "latex": "\\overline X=\\frac1n\\sum_{i=1}^n X_i",
+      "sha256": "9bdc63bcb23257d5de3febb8bc7e6d5ed481f2a1f5862303c32b119c70797d89"
+    },
+    "p002-14": {
+      "latex": "E[\\overline X]=e",
+      "sha256": "8845cb82f1b6c4fbeca823384e94ebe46b87c37fa31c16c5a0bd1d15daabbdfb"
+    },
+    "p002-15": {
+      "latex": "\\mathrm{Var}(\\overline X)=\\frac vn",
+      "sha256": "97190ea5d33a66ebc58c4c7b6a6f286737fe534da64a1ca777162e25cc9db622"
+    },
+    "p003-01": {
+      "latex": "E[\\overline X]",
+      "sha256": "db94380d34588a9e2819cf5dfa66a24b5da800825befc5ecdca05e93c09247e1"
+    },
+    "p003-05": {
+      "latex": "S_j=\\sum_{i\\in\\text{分配到}j}X_i",
+      "sha256": "bb7b240f97fc5bdf6615ebbdbb8a99f5c7f7fa4ca3fd0a32d5845091c2cb0840"
+    },
+    "p003-06": {
+      "latex": "K_j\\sim\\mathrm{Bin}\\left(N,\\frac1M\\right)",
+      "sha256": "aca0b3b995ccee3e63cb023fb783c984b0ac589745a02ec033d3679ad32d4ef9"
+    },
+    "p003-08": {
+      "latex": "\\mathrm{Var}(S_j^{flow})=E[\\mathrm{Var}(S_j\\mid K_j)]+\\mathrm{Var}(E[S_j\\mid K_j])=\\ldots=\\frac{N}{M}\\cdot\\sigma^2+\\frac{N}{M}\\cdot\\left(1-\\frac1M\\right)\\cdot\\mu^2",
+      "sha256": "542546843a86bf263d0f3c90cd1ae4f2e52c4618ec9a2d7ace1e24c6ef38260b"
+    },
+    "p003-11": {
+      "latex": "S_j\\sim\\mathrm{Bin}\\left(N\\cdot\\mu,\\frac1M\\right)",
+      "sha256": "5afd7301514d98b78983e93cfc4d378669a404c271a70d9459f901e98bc6736f"
+    },
+    "p003-13": {
+      "latex": "\\mathrm{Var}(S_j^{flow})\\gg\\mathrm{Var}(S_j^{packet})",
+      "sha256": "95211eabd39f6251e6418e73a38ca0795b34949f3f3cb477428031fc2aec1284"
+    }
+  },
+  "ZH120": {
+    "p003-01": {
+      "latex": "V_i=R_i-R_{i-1}=\\frac{R_i}{2}",
+      "sha256": "8bbe5b8e3ee25ef33b7ced9bc6a58583275a51d4a61f329d4a76ea1d1235cefd"
+    },
+    "p003-03": {
+      "latex": "RTO_i=R_i+R_i+4V_i=3R_i>2R_i>R_{i+1}",
+      "sha256": "e65cea127437487dbd9b035b402cd832d6d877b093b3ac36046d1f70b1bb66fe"
+    }
+  },
+  "ZH121": {
+    "p001-01": {
+      "latex": "C(t)=K_p e(t)+K_i\\int_0^t e(r)dr+K_d\\frac{de(t)}{dt}",
+      "sha256": "bee64e852e47a3973f9dee024daa18c7b3787b65c62d1bb1fc05936778fb01e7"
+    }
+  },
+  "ZH122": {
+    "p001-01": {
+      "latex": "\\frac{dx_1}{dt}=\\frac{\\frac{y_1+I}{z}}{z+R}-x_1",
+      "sha256": "ed4ac1bd470a4b338296d46dd2cc939098a8d9eed83b12ed2beb6a8c58192013"
+    },
+    "p001-04": {
+      "latex": "\\frac{dx_2}{dt}=\\frac{\\frac{y_2+I}{z}}{z+R}-x_2",
+      "sha256": "ead8d2c9541b2d65265b3b973ce948d6a1f2a70467cb49c4212c0c8385f776b4"
+    },
+    "p001-07": {
+      "latex": "\\frac{dx_3}{dt}=\\frac{\\frac{y_3+I}{z}}{z+R}-x_3",
+      "sha256": "8ce578e268ee5d347a03a8bed4db1ce4a6e49d8ddb01455cb5a6e51078dbfa79"
+    }
+  },
+  "ZH125": {
+    "p001-02": {
+      "latex": "z(t)=\\text{实际实时采样}",
+      "sha256": "a6272fa49f43313901eb1ee37842bfeaea5838da44b6aaad63aa539a21100c0e"
+    }
+  },
+  "PAPER001": {
+    "p003-06": {
+      "latex": "\\begin{aligned}\\bar D&=\\frac{1}{(\\frac12)(c(l_1)+c(l_2))}\\sum\\left(\\frac{c(l_i)}{2}\\cdot\\frac{1}{c(l_i)-(c(l_i)/2)}\\right)\\\\&=\\frac{4}{(c(l_1)+c(l_2))}\\end{aligned}\\qquad\\text{(1)}",
+      "sha256": "78a631f049db7315280dda208dde5b9a1c9e1a4572bdd81be998ae0ea7fdee12"
+    },
+    "p003-10": {
+      "latex": "\\bar D=\\frac{1}{c_1-x}\\frac{x}{x+y}+\\frac{1}{c_2-y}\\frac{y}{x+y}",
+      "sha256": "25252c4c3232a84dfe08578eb7b8e8d745cb6b0df2f87335ad5b2729eeac2897"
+    },
+    "p003-02": {
+      "latex": "\\bar D_\\epsilon=\\frac{1}{c_1-(x-\\epsilon)}\\frac{x-\\epsilon}{x+y}+\\frac{1}{c_2-(y+\\epsilon)}\\frac{y+\\epsilon}{x+y}\\qquad\\text{(2)}",
+      "sha256": "49755bc9f73dd9980a137fc5f05e71a3646d8c1c8638820b9338e97b9ffec527"
+    },
+    "p003-03": {
+      "latex": "f(z)=\\frac{z}{c_1-z}\\qquad\\text{(3)}",
+      "sha256": "a160c8af131f6bb05b4dcd195678e20349a19870cf3940c89e44cecf6abcc9d7"
+    },
+    "p003-04": {
+      "latex": "g(w)=\\frac{w}{c_2-w}.\\qquad\\text{(4)}",
+      "sha256": "d923eab1c05d1e0fd2655c7e637c43e8cfc6efe11f0ecdb2483cc7e1c466e447"
+    },
+    "p003-05": {
+      "latex": "\\begin{aligned}&\\left(\\frac{1}{c_1-(x-\\epsilon)}\\frac{x-\\epsilon}{x+y}+\\frac{1}{c_2-(y+\\epsilon)}\\frac{y+\\epsilon}{x+y}\\right)\\\\&<\\left(\\frac{1}{c_1-x}\\frac{x}{x+y}+\\frac{1}{c_2-y}\\frac{y}{x+y}\\right)\\end{aligned}\\qquad\\text{(5)}",
+      "sha256": "88c2bf5fb86acb1da50bd38798d321a5a42c243399d900669eb1093c31e0c905"
+    },
+    "p003-07": {
+      "latex": "\\frac{y+\\epsilon}{c_2-(y+\\epsilon)}-\\frac{y}{c_2-y}<\\frac{x}{c_1-x}-\\frac{x-\\epsilon}{c_1-(x-\\epsilon)}\\qquad\\text{(6)}",
+      "sha256": "e4b6b56fb324917bed16dccbd405ed0e106bd3d41c8f2e199c5405ec7f340b9f"
+    },
+    "p003-08": {
+      "latex": "g(y+\\epsilon)-g(y)<f(x)-f(x-\\epsilon).\\qquad\\text{(7)}",
+      "sha256": "a8763dee2ec7209e52d1e6656e2990fdb6a016318cf1aa01aafa2c1918075efd"
+    },
+    "p003-09": {
+      "latex": "\\left.\\frac{d\\left(\\frac{z}{c-z}\\right)}{dz}\\right|_{z=x}\\qquad\\text{(8)}",
+      "sha256": "8d0ac9c3e445316a22630358e0605fb6d49ec416535ea3c6b2041987784c546d"
+    },
+    "p003-11": {
+      "latex": "\\left.\\frac{d\\left(\\frac{z}{c_1-z}\\right)}{dz}\\right|_{z=x}=\\left.\\frac{d\\left(\\frac{w}{c_2-w}\\right)}{dw}\\right|_{w=y}\\qquad\\text{(9)}",
+      "sha256": "918339522286f2138b222d5320c1eacd6208ef11bed7a261df41989609af6f80"
+    },
+    "p004-04": {
+      "latex": "\\left.d\\left(\\frac{\\frac{z}{c-z}}{dz}\\right)\\right|_{z=x}=\\frac{c}{(c-x)^2}.\\qquad\\text{(10)}",
+      "sha256": "36da0d38996752ea38b017e4a1b6945adab5ba21688229c698f1673686ca54d2"
+    },
+    "p004-05": {
+      "latex": "c\\to0,\\ \\frac{c}{(c-x)^2}\\to\\infty\\qquad\\text{(11)}",
+      "sha256": "ae3907371f895958fccb70858b8a3ff54aeb0d9c18d527ee7fa5a810ea23cc5a"
+    },
+    "p004-06": {
+      "latex": "\\sum_{l\\in l(p)}\\frac{d_l(\\gamma)}{(1/1/c(l))}=\\sum_{l\\in l(p)}c(l)d_l(\\gamma).\\qquad\\text{(12)}",
+      "sha256": "72fdc41212d9b5f3621a203c43f63688ebfa6bb1d5a73e93502259e0101267f0"
+    },
+    "p004-07": {
+      "latex": "\\frac{1}{(1/c_{\\min})}D_i(\\gamma)=c_{\\min}D_i(\\gamma)\\qquad\\text{(13)}",
+      "sha256": "b8f1a8650aaf35ff14be3e1d865131dcf8762599a61084ec3b6d005cc37e7205"
+    },
+    "p004-08": {
+      "latex": "\\frac{1}{\\displaystyle\\sum_{l\\in l(p)}\\frac1{c(l)}}D_i(\\gamma).\\qquad\\text{(14)}",
+      "sha256": "3187f55eb3876c1b0125103eceece700ac1d5a0058415571085e029232024817"
+    },
+    "p005-04": {
+      "latex": "\\begin{aligned}P_1(\\gamma)&=\\gamma_1(1-\\gamma_1-\\gamma_2)\\\\P_2(\\gamma)&=\\frac{\\gamma_2}{1/(1-\\gamma_1-\\gamma_2)+n/(1-\\gamma_2)}\\\\\\Pi P&=\\frac{\\gamma_1\\gamma_2(1-\\gamma_1-\\gamma_2)}{1/(1-\\gamma_1-\\gamma_2)+n/(1-\\gamma_2)}.\\end{aligned}\\qquad\\text{(15)}",
+      "sha256": "76897c79ea95253d384831ececa5b38ca7d8ea6cbb9c23620ac8ba139ed507f2"
+    },
+    "p005-05": {
+      "latex": "P=\\frac{xy(1-x-y)}{1/(1-x-y)+n/(1-x)}\\qquad\\text{(16)}",
+      "sha256": "5078a96c34a0068e91a425a8eccfda36e9d85e91cc366a534cd8ac5e6530792c"
+    },
+    "p005-06": {
+      "latex": "\\frac{\\partial P}{\\partial x}=\\frac{\\left(\\frac{1}{1-x-y}+\\frac{n}{1-x}\\right)(-xy+(1-x-y)(y))-(xy)(1-x-y)\\left(\\frac{1}{(1-x-y)^2}+\\frac{n}{(1-x)^2}\\right)}{\\left(\\frac{1}{1-x-y}+\\frac{n}{1-x}\\right)^2}.\\qquad\\text{(17)}",
+      "sha256": "01684a812780581bf4ad4df9497cceae2c133535dc4954a78ca398114b6c42f0"
+    },
+    "p005-07": {
+      "latex": "\\begin{aligned}&\\left(\\frac{(1-x)^2}{n}+(1-x)(1-x-y)\\right)(y-2xy-y^2)\\\\&\\qquad-xy\\left(\\frac{(1-x)^2}{n}+(1-x-y)^2\\right)\\\\&=0.\\end{aligned}\\qquad\\text{(18)}",
+      "sha256": "3ef6c021c43108141057e4ac74dbd1a5fdf438863d4a5444f1ef11688b15bbf3"
+    },
+    "p005-08": {
+      "latex": "3x^2+x(2y-x)+(1-y)=0\\qquad\\text{(19)}",
+      "sha256": "2aa27d52fe40b04454fa194d97646c894a1ea12b7269da80c08b85fa8b9ce8f8"
+    },
+    "p005-09": {
+      "latex": "(1-x-y)(1-x-2y)=0.\\qquad\\text{(20)}",
+      "sha256": "cd6802805811f2af358cbd39aa8633bd6c3d6b28438341c1c494c553a2f7fccc"
+    },
+    "p005-10": {
+      "latex": "2x^2-\\frac52x+\\frac12=0\\qquad\\text{(21)}",
+      "sha256": "3dea434e06505c60abc7801d290d187f4d566324bced78e337d843558e5c986f"
+    },
+    "p006-02": {
+      "latex": "\\begin{aligned}T&=\\sum_{i=1}^m\\left(x-x\\sum_{j\\ne i}\\gamma_j\\right)\\\\&=mx-x\\sum_{i=1}^m\\sum_{j\\ne i}\\gamma_j\\\\&=mx-x(m-1)T.\\end{aligned}\\qquad\\text{(22)}",
+      "sha256": "76f35683bb36a2f5c5a5b74a2841cff277232a471f452711f17e5f869967db00"
+    },
+    "p006-03": {
+      "latex": "T=\\frac{mx}{1+x(m-1)}.\\qquad\\text{(23)}",
+      "sha256": "34498504336c80a53f9ae321e63a31921a06778fc1b35d328a545fb9f384a4f7"
+    },
+    "p006-04": {
+      "latex": "\\frac{(mx)(1-x)}{(1+(m-1)x)^2}\\qquad\\text{(24)}",
+      "sha256": "c8fc16e3a5169b0efe9c7dc1dfd4ac9badafaea415d1d7ddc016aa34168fb8d6"
+    }
+  },
+  "PAPER002": {
+    "p005-02": {
+      "latex": "\\overline N=\\rho\\mu T(\\rho)\\qquad\\text{(2.1)}",
+      "sha256": "6a6d25fa35e5ba017f2cc5a0c796a9a03a8474590c8bbde1660aa63daf2ff134"
+    },
+    "p008-02": {
+      "latex": "\\overline{N^*}=\\sum_{k=1}^{K}\\mu_s/\\mu_k\\qquad\\text{(3.1)}",
+      "sha256": "17fcba46471d345f7fbd3f04ebc971fc2d8ec6568c8d043c392ab605c189725a"
+    },
+    "p011-03": {
+      "latex": "P(G)=\\frac{G}{B(G)}\\qquad\\text{(5.1)}",
+      "sha256": "6cc0a3981d8b827adc51c2051ca9b7bd21a7f229d2038821b6e6f2330e4d61d9"
+    },
+    "p012-02": {
+      "latex": "\\frac{dB(G)}{dG}=\\frac{B(G)}{G}\\qquad\\text{(5.2)}",
+      "sha256": "b6ae9c0d8df04801b812f5a1272494489f60d067038012a32453033f3b047b87"
+    },
+    "p013-04": {
+      "latex": "P(\\rho)=\\rho/\\mu T(\\rho)\\qquad\\text{(6.1)}",
+      "sha256": "a44a87dff4e358be3109f169491097142aae6e7ff88b9e7689689a8d99d55cf7"
+    },
+    "p013-05": {
+      "latex": "P(\\rho)=\\rho^2/\\overline N\\qquad\\text{(6.2)}",
+      "sha256": "66aeae295e20bc8a91d5aac11fe22ba6acd599a846014ac112aee0385dd95cac"
+    },
+    "p014-03": {
+      "latex": "P(\\rho)\\le1\\qquad\\text{(6.3)}",
+      "sha256": "94e4166107e946f959ae966332dc1c9ae4a0031b3225575d165b75f36c478f36"
+    },
+    "p015-02": {
+      "latex": "\\overline{N^*}=1\\qquad\\text{(6.4)}",
+      "sha256": "73f135e2fd659194598f9635ad12b9d2d8a202c2ef81e63253960694f211c552"
+    },
+    "p016-02": {
+      "latex": "\\overline{N^*}=1\\qquad\\mathit{for}\\ M/G/1\\qquad\\text{(6.5)}",
+      "sha256": "2ed40ade82ead1376be98c93cd9dc409c206ffd5ae84e6941189120a78eeea08"
+    },
+    "p022-03": {
+      "latex": "\\overline{N^*}=K\\qquad\\text{(7.1)}",
+      "sha256": "7e8b9865c714fbf800f860748980edd81cef300affad883e8907fe99e7c46b0a"
+    },
+    "p022-02": {
+      "latex": "\\sum_{k=1}^K\\frac{\\mu_s}{\\mu_k}\\le\\overline{N^*}\\le K\\qquad\\text{(7.2)}",
+      "sha256": "9cd6f5614fe74ba4c4e703d7cdeb3fa9d44629a471be464c64ac8fd9a942dd8e"
+    },
+    "p022-04": {
+      "latex": "\\overline{N^*}=K\\qquad\\text{(7.3)}",
+      "sha256": "f6f90bf16be2ed3fa55a868c9f895e016a9f37562845e96e4dc355d576a7986f"
+    },
+    "p023-03": {
+      "latex": "T(\\rho)=\\frac{\\rho_s}{2\\mu_s(1-\\rho_s)}+\\sum_{k=1}^{K}1/\\mu_k\\qquad\\text{(7.4)}",
+      "sha256": "529925b06d9cbbac7f0f3fdf0be8893a37369fd543817035edd559744782f910"
+    },
+    "p023-04": {
+      "latex": "\\overline{N^*}=\\sum_{k=1}^{K}\\frac{\\mu_s}{\\mu_k}\\le K\\qquad\\text{(7.5)}",
+      "sha256": "504db29d7efd79bedcea6c3e6912ba903317a9f043c8a3187c9128615a9d60b4"
+    },
+    "p023-02": {
+      "latex": "\\overline{N^*}_{M/D/1}\\le\\overline{N^*}_{M/M/1}\\qquad\\text{(7.6)}",
+      "sha256": "36c851aaba0caa91dfcef3e91c9f45f616386ada91b84b8c088a8287071fd560"
+    },
+    "p027-02": {
+      "latex": "\\overline{N^*}=BDP\\qquad\\text{(8.1)}",
+      "sha256": "e996d4312cf55937806db9cd21f99b03c3c76467f62864e5b2a38958d2454bc0"
+    },
+    "p027-03": {
+      "latex": "\\overline{N^*}=1\\qquad\\text{(8.2)}",
+      "sha256": "1f0e2b5c8aa1acd13fd524a4fe4d6623f23de89060652a39377452b8985e9c59"
+    },
+    "p027-04": {
+      "latex": "\\overline{N^*}=K\\qquad\\text{(8.3)}",
+      "sha256": "2106f79772faa12cb959caf9f6b7546be419ec91425271fa1f6d34e92d63f6f5"
+    },
+    "p027-05": {
+      "latex": "\\overline{N^*}=\\sum_{k=1}^{K}\\frac{\\mu_s}{\\mu_k}\\le K\\qquad\\text{(8.4)}",
+      "sha256": "84d908a44a50d82f164baa28d268a9fe6b70dbd72e1afff0ce5e27851718cf8d"
+    },
+    "p028-02": {
+      "latex": "P_r(G)=\\frac{G^r}{B(G)}\\qquad\\text{(A-1)}",
+      "sha256": "974d0e34861019c32e9e5c0b98b294749114a972a8db413cb38d5d1584da26fb"
+    },
+    "p028-03": {
+      "latex": "\\frac{dB(G)}{dG}=\\frac{rB(G)}{G}\\qquad\\text{(A-2)}",
+      "sha256": "de7fa55fa10f5f68ed20da117324b7291140084a9d396158ee072188c8670a86"
+    },
+    "p029-03": {
+      "latex": "\\overline{N^*}=r\\qquad\\text{(A-3)}",
+      "sha256": "7490b612f900e4561e43e1d299ead2090c51556f56742b579003b72d4eb1eb38"
+    },
+    "p029-04": {
+      "latex": "\\rho^*=\\frac{r}{r+1}\\qquad\\text{(A-4)}",
+      "sha256": "2a042ef374638132359b37fcaede3486cbcacaf29e4457e246f4a685e4fa9208"
+    },
+    "p029-06": {
+      "latex": "\\overline{N^*}=Kr\\quad\\mathit{for\\ identical\\ nodes}\\qquad\\text{(A-5)}",
+      "sha256": "fb59d910d3ecd2d49b353714a1a718f50092b2a9aca825d669df6cd8e2f1369c"
+    },
+    "p029-02": {
+      "latex": "\\overline{N^*}\\le Kr\\quad\\mathit{for\\ heterogeneous\\ nodes}\\qquad\\text{(A-6)}",
+      "sha256": "569208f5cc9d8f3ca665d61428ee8daaa9dd642061230e46f26e52d3afe2caab"
+    },
+    "p029-05": {
+      "latex": "P_{[p_B]}(G)=\\frac{G(1-p_B)}{B(G)}\\qquad\\text{(A-7)}",
+      "sha256": "4718cc8c3509526f7f9cc19f9a96a080a1008410ba9cc5e914d6d84fdeda37f6"
+    },
+    "p029-07": {
+      "latex": "P_{[p_B],r}(G)=\\frac{G^r(1-p_B)}{B(G)}\\qquad\\text{(A-8)}",
+      "sha256": "f41eee867294169e96094ba2e279f0567afcc7fc0ae9ecd883d93944888e2747"
+    },
+    "p030-03": {
+      "latex": "T(\\rho)=A\\frac{Z-\\rho}{P-\\rho}\\qquad\\text{(B-1)}",
+      "sha256": "e8c186da21bafa07f7296270465c26fc4dd1672c33340cd57bbd27436147fccf"
+    },
+    "p030-04": {
+      "latex": "\\frac{T(\\rho)}{T(0)}=\\frac{P}{Z}\\frac{Z-\\rho}{P-\\rho}\\qquad\\text{(B-2)}",
+      "sha256": "937bc92396876648d76962290d87ea77f69b6c73defd95bb51ec04903fd79996"
+    },
+    "p030-05": {
+      "latex": "\\rho^*=Z-\\sqrt{Z}\\sqrt{Z-P}\\qquad\\text{(B-3)}",
+      "sha256": "05aa68404ec10756091da407e5c4374d48cc1c65bee8d091b67b3260b86c914d"
+    },
+    "p030-02": {
+      "latex": "\\overline{N^*}=P\\qquad\\text{(B-4)}",
+      "sha256": "ba187698b7322d443ba43e86204b34383d3c9a67bc7622904fbfe3598d794ed6"
+    },
+    "p011-04": {
+      "latex": "\\frac{dP(G)}{dG}=\\frac{G\\frac{dB(G)}{dG}-B(G)}{B^2(G)}",
+      "sha256": "3935e92397bcdf605ed1ca7ab0c75740377546cd4c49ea0860eff7a403d02b83"
+    },
+    "p013-06": {
+      "latex": "\\left.\\frac{dB(G)}{dG}\\right|_{G=G^*}=\\left.\\frac{B(G)}{G}\\right|_{G=G^*}",
+      "sha256": "08f687b69577a220f4ed866b31465c8f5629ef5721e74e9684fa9cf1975b7b31"
+    }
   }
 }

@@ -1,0 +1,111 @@
+[
+  {
+    "page": 1,
+    "text_characters": 679,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p001-01",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          444.8999938964844,
+          318.1499938964844,
+          537.5999755859375,
+          350.1000061035156
+        ],
+        "scale": 6.0,
+        "file": "p001-01.png",
+        "latex_origin": "vector",
+        "latex": "y = B \\ast \\frac{x}{x + b}"
+      },
+      {
+        "id": "p001-02",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          198.89999389648438,
+          348.8999938964844,
+          314.8500061035156,
+          387.6000061035156
+        ],
+        "scale": 6.0,
+        "file": "p001-02.png",
+        "latex_origin": "vector",
+        "latex": "y ^{\\prime} = B \\ast \\frac{b}{( x + b ) ^{2}}"
+      },
+      {
+        "id": "p001-03",
+        "kind": "图像",
+        "page": 1,
+        "bbox_pt": [
+          29.399999618530273,
+          441.8999938964844,
+          558.5999755859375,
+          670.3499755859375
+        ],
+        "scale": 2.5,
+        "file": "p001-03.png"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "text_characters": 761,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p002-01",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          219.14999389648438,
+          315.8999938964844,
+          327.6000061035156,
+          351.6000061035156
+        ],
+        "scale": 6.0,
+        "file": "p002-01.png",
+        "latex_origin": "vector",
+        "latex": "y = 2 t x - \\frac{b x}{a - x}"
+      },
+      {
+        "id": "p002-02",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          159.14999389648438,
+          441.8999938964844,
+          337.3500061035156,
+          487.3500061035156
+        ],
+        "scale": 6.0,
+        "file": "p002-02.png",
+        "latex_origin": "vector",
+        "latex": "y = \\frac{x}{\\frac{b}{a - x} + t} = \\frac{a x - x ^{2}}{b + t a - t x}"
+      },
+      {
+        "id": "p002-03",
+        "kind": "图像",
+        "page": 2,
+        "bbox_pt": [
+          29.399999618530273,
+          538.6500244140625,
+          558.5999755859375,
+          743.0999755859375
+        ],
+        "scale": 2.5,
+        "file": "p002-03.png"
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "text_characters": 965,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": []
+  }
+]

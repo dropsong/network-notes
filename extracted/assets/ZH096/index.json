@@ -1,0 +1,111 @@
+[
+  {
+    "page": 1,
+    "text_characters": 558,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p001-01",
+        "kind": "图像",
+        "page": 1,
+        "bbox_pt": [
+          29.399999618530273,
+          450.1500244140625,
+          558.6000366210938,
+          841.3499755859375
+        ],
+        "scale": 2.5,
+        "file": "p001-01.png"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "text_characters": 327,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p002-01",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          214.64999389648438,
+          73.6500015258789,
+          254.85000610351562,
+          106.3499984741211
+        ],
+        "scale": 6.0,
+        "file": "p002-01.png",
+        "latex_origin": "vector",
+        "latex": "\\frac{x + q}{b}"
+      },
+      {
+        "id": "p002-02",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          29.399999618530273,
+          75.9000015258789,
+          89.8499984741211,
+          109.3499984741211
+        ],
+        "scale": 6.0,
+        "file": "p002-02.png",
+        "latex_origin": "vector",
+        "latex": "b \\ast \\frac{x}{x + q}"
+      },
+      {
+        "id": "p002-03",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          29.399999618530273,
+          125.4000015258789,
+          183.60000610351562,
+          198.60000610351562
+        ],
+        "scale": 6.0,
+        "file": "p002-03.png",
+        "latex_origin": "vector",
+        "latex": "E = \\frac{\\frac{b \\ast x}{x + q}}{\\frac{x + q}{b}} = \\frac{b ^{2} \\ast x}{( x + q ) ^{2}}"
+      },
+      {
+        "id": "p002-04",
+        "kind": "图像",
+        "page": 2,
+        "bbox_pt": [
+          29.399999618530273,
+          249.89999389648438,
+          558.5999755859375,
+          611.0999755859375
+        ],
+        "scale": 2.5,
+        "file": "p002-04.png"
+      },
+      {
+        "id": "p002-05",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          29.399999618530273,
+          736.6500244140625,
+          136.35000610351562,
+          809.8499755859375
+        ],
+        "scale": 6.0,
+        "file": "p002-05.png",
+        "latex_origin": "vector",
+        "latex": "E = \\frac{\\frac{b \\ast x}{x + q}}{R + \\frac{x + q}{b}}"
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "text_characters": 1143,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": []
+  }
+]

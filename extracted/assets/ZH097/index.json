@@ -1,0 +1,109 @@
+[
+  {
+    "page": 1,
+    "text_characters": 1149,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": []
+  },
+  {
+    "page": 2,
+    "text_characters": 1201,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": []
+  },
+  {
+    "page": 3,
+    "text_characters": 1147,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": []
+  },
+  {
+    "page": 4,
+    "text_characters": 377,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p004-01",
+        "kind": "图像",
+        "page": 4,
+        "bbox_pt": [
+          44.76000213623047,
+          233.1599884033203,
+          64.68000030517578,
+          253.8000030517578
+        ],
+        "scale": 2.5,
+        "file": "p004-01.png"
+      },
+      {
+        "id": "p004-02",
+        "kind": "矢量图形",
+        "page": 4,
+        "bbox_pt": [
+          472.8091125488281,
+          272.8940124511719,
+          484.7879943847656,
+          284.6986389160156
+        ],
+        "scale": 2.5,
+        "file": "p004-02.png"
+      },
+      {
+        "id": "p004-03",
+        "kind": "矢量图形",
+        "page": 4,
+        "bbox_pt": [
+          520.4978637695312,
+          273.23309326171875,
+          533.129150390625,
+          284.0653381347656
+        ],
+        "scale": 2.5,
+        "file": "p004-03.png"
+      },
+      {
+        "id": "p004-04",
+        "kind": "图像",
+        "page": 4,
+        "bbox_pt": [
+          44.76000213623047,
+          302.7599792480469,
+          64.68000030517578,
+          323.3999938964844
+        ],
+        "scale": 2.5,
+        "file": "p004-04.png"
+      },
+      {
+        "id": "p004-05",
+        "kind": "矢量图形",
+        "page": 4,
+        "bbox_pt": [
+          457.0591125488281,
+          374.1440124511719,
+          469.0379943847656,
+          385.9486389160156
+        ],
+        "scale": 2.5,
+        "file": "p004-05.png"
+      },
+      {
+        "id": "p004-06",
+        "kind": "矢量图形",
+        "page": 4,
+        "bbox_pt": [
+          505.49786376953125,
+          374.48309326171875,
+          518.129150390625,
+          385.3153381347656
+        ],
+        "scale": 2.5,
+        "file": "p004-06.png"
+      }
+    ]
+  }
+]

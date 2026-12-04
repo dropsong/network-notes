@@ -1,0 +1,83 @@
+[
+  {
+    "page": 1,
+    "text_characters": 644,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p001-01",
+        "kind": "图像",
+        "page": 1,
+        "bbox_pt": [
+          29.399999618530273,
+          169.64999389648438,
+          558.5999755859375,
+          469.3500061035156
+        ],
+        "scale": 2.5,
+        "file": "p001-01.png"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "text_characters": 1157,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p002-01",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          225.89999389648438,
+          35.400001525878906,
+          368.1000061035156,
+          58.349998474121094
+        ],
+        "scale": 6.0,
+        "file": "p002-01.png",
+        "latex_origin": "visual",
+        "latex": "F(x;\\alpha,\\theta)=1-\\left(\\frac{\\theta}{x}\\right)^\\alpha"
+      },
+      {
+        "id": "p002-02",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          29.399999618530273,
+          59.400001525878906,
+          62.849998474121094,
+          75.5999984741211
+        ],
+        "scale": 6.0,
+        "file": "p002-02.png",
+        "latex_origin": "vector",
+        "latex": "t \\ge \\theta"
+      },
+      {
+        "id": "p002-03",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          29.399999618530273,
+          132.14999389648438,
+          166.35000610351562,
+          155.10000610351562
+        ],
+        "scale": 6.0,
+        "file": "p002-03.png",
+        "latex_origin": "visual",
+        "latex": "1-F(t;\\alpha,\\theta)=\\left(\\frac{\\theta}{t}\\right)^\\alpha"
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "text_characters": 171,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": []
+  }
+]

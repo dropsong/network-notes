@@ -1,0 +1,82 @@
+[
+  {
+    "page": 1,
+    "text_characters": 977,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p001-01",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          172.97999572753906,
+          229.07998657226562,
+          255.36000061035156,
+          259.32000732421875
+        ],
+        "scale": 6.0,
+        "file": "p001-01.png",
+        "latex_origin": "vector",
+        "latex": "a < \\frac{a + b}{2} < b"
+      },
+      {
+        "id": "p001-02",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          25.799999237060547,
+          321.47998046875,
+          329.2799987792969,
+          354.3599853515625
+        ],
+        "scale": 4.942665092469265,
+        "file": "p001-02.png",
+        "latex_origin": "vector",
+        "latex": "T _{\\mathrm{arriv} \\mathrm{e}} = T _{\\mathrm{wai} \\mathrm{t}} + \\frac{\\mathrm{RTT}}{2} = \\frac{\\mathrm{SubflowQueueLen}}{\\mathrm{DeliveryRate}} + \\frac{\\mathrm{RTT}}{2}"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "text_characters": 1406,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": []
+  },
+  {
+    "page": 3,
+    "text_characters": 1439,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": []
+  },
+  {
+    "page": 4,
+    "text_characters": 611,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p004-01",
+        "kind": "图像",
+        "page": 4,
+        "bbox_pt": [
+          25.799999237060547,
+          332.0400085449219,
+          491.6399841308594,
+          693.5999755859375
+        ],
+        "scale": 2.5,
+        "file": "p004-01.png"
+      }
+    ]
+  },
+  {
+    "page": 5,
+    "text_characters": 1636,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": []
+  }
+]

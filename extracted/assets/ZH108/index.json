@@ -1,0 +1,178 @@
+[
+  {
+    "page": 1,
+    "text_characters": 659,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p001-01",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          321.1499938964844,
+          483.8999938964844,
+          364.3500061035156,
+          520.3499755859375
+        ],
+        "scale": 6.0,
+        "file": "p001-01.png",
+        "latex_origin": "vector",
+        "latex": "\\frac{W _{c u r r}}{W _{m a x}}"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "text_characters": 312,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p002-01",
+        "kind": "图像",
+        "page": 2,
+        "bbox_pt": [
+          29.399999618530273,
+          0.0,
+          558.5999755859375,
+          221.84999084472656
+        ],
+        "scale": 2.5,
+        "file": "p002-01.png"
+      },
+      {
+        "id": "p002-02",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          29.399999618530273,
+          328.6499938964844,
+          137.10000610351562,
+          362.1000061035156
+        ],
+        "scale": 6.0,
+        "file": "p002-02.png",
+        "latex_origin": "vector",
+        "latex": "f ( x ) = \\frac{a}{1 + e ^{( b x )}}"
+      },
+      {
+        "id": "p002-03",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          153.14999389648438,
+          377.3999938964844,
+          261.6000061035156,
+          398.1000061035156
+        ],
+        "scale": 6.0,
+        "file": "p002-03.png",
+        "native_text": "项目数量",
+        "latex_origin": "visual",
+        "latex": "f(\\text{项目数量})=0.5"
+      },
+      {
+        "id": "p002-04",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          29.399999618530273,
+          469.6499938964844,
+          131.85000610351562,
+          506.1000061035156
+        ],
+        "scale": 6.0,
+        "file": "p002-04.png",
+        "latex_origin": "visual",
+        "latex": "A=\\frac{2}{1+e^{(0.5\\cdot a)}}"
+      },
+      {
+        "id": "p002-05",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          147.89999389648438,
+          469.6499938964844,
+          248.85000610351562,
+          506.1000061035156
+        ],
+        "scale": 6.0,
+        "file": "p002-05.png",
+        "latex_origin": "visual",
+        "latex": "B=\\frac{2}{1+e^{(0.5\\cdot b)}}"
+      },
+      {
+        "id": "p002-06",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          29.399999618530273,
+          557.4000244140625,
+          160.35000610351562,
+          593.8499755859375
+        ],
+        "scale": 6.0,
+        "file": "p002-06.png",
+        "latex_origin": "visual",
+        "latex": "I=\\frac{2}{1+e^{(0.64\\cdot(A+B))}}"
+      },
+      {
+        "id": "p002-07",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          29.399999618530273,
+          648.9000244140625,
+          126.5999984741211,
+          665.8499755859375
+        ],
+        "scale": 6.0,
+        "file": "p002-07.png",
+        "latex_origin": "vector",
+        "latex": "W _{n} = I \\cdot W _{n - 1}"
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "text_characters": 779,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": []
+  },
+  {
+    "page": 4,
+    "text_characters": 221,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p004-01",
+        "kind": "图像",
+        "page": 4,
+        "bbox_pt": [
+          29.399999618530273,
+          0.0,
+          558.5999755859375,
+          310.3500061035156
+        ],
+        "scale": 2.5,
+        "file": "p004-01.png"
+      },
+      {
+        "id": "p004-02",
+        "kind": "图像",
+        "page": 4,
+        "bbox_pt": [
+          29.399999618530273,
+          361.6499938964844,
+          558.5999755859375,
+          676.3499755859375
+        ],
+        "scale": 2.5,
+        "file": "p004-02.png"
+      }
+    ]
+  }
+]

@@ -1,0 +1,104 @@
+[
+  {
+    "page": 1,
+    "text_characters": 191,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p001-01",
+        "kind": "图像",
+        "page": 1,
+        "bbox_pt": [
+          29.399999618530273,
+          169.64999389648438,
+          558.5999755859375,
+          503.1000061035156
+        ],
+        "scale": 2.5,
+        "file": "p001-01.png"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "text_characters": 133,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p002-01",
+        "kind": "图像",
+        "page": 2,
+        "bbox_pt": [
+          29.399999618530273,
+          0.0,
+          558.5999755859375,
+          509.1000061035156
+        ],
+        "scale": 2.5,
+        "file": "p002-01.png"
+      },
+      {
+        "id": "p002-02",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          29.399999618530273,
+          560.4000244140625,
+          301.3500061035156,
+          600.5999755859375
+        ],
+        "scale": 5.515719669904905,
+        "file": "p002-02.png",
+        "latex_origin": "vector",
+        "latex": "x _{t} = C \\cdot \\frac{g ( t - \\varphi _{1} ) \\cdot x _{t - 1}}{g ( t - \\varphi _{1} ) \\cdot x _{t - 1} + g ( t - \\varphi _{2} ) \\cdot y _{t - 1}}"
+      },
+      {
+        "id": "p002-03",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          29.399999618530273,
+          615.9000244140625,
+          300.6000061035156,
+          656.0999755859375
+        ],
+        "scale": 5.53097331906976,
+        "file": "p002-03.png",
+        "latex_origin": "vector",
+        "latex": "y _{t} = C \\cdot \\frac{g ( t - \\varphi _{2} ) \\cdot y _{t - 1}}{g ( t - \\varphi _{2} ) \\cdot y _{t - 1} + g ( t - \\varphi _{1} ) \\cdot x _{t - 1}}"
+      },
+      {
+        "id": "p002-04",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          61.650001525878906,
+          711.1500244140625,
+          155.10000610351562,
+          728.0999755859375
+        ],
+        "scale": 6.0,
+        "file": "p002-04.png",
+        "latex_origin": "vector",
+        "latex": "\\varphi _{1} = n \\cdot T \\cdot \\varphi _{2}"
+      },
+      {
+        "id": "p002-05",
+        "kind": "公式原图",
+        "page": 2,
+        "bbox_pt": [
+          61.650001525878906,
+          730.6500244140625,
+          112.3499984741211,
+          747.5999755859375
+        ],
+        "scale": 6.0,
+        "file": "p002-05.png",
+        "latex_origin": "vector",
+        "latex": "\\varphi _{1} - \\varphi _{2}"
+      }
+    ]
+  }
+]

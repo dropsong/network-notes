@@ -1,0 +1,120 @@
+[
+  {
+    "page": 1,
+    "text_characters": 287,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p001-01",
+        "kind": "图像",
+        "page": 1,
+        "bbox_pt": [
+          29.399999618530273,
+          224.3999786376953,
+          558.5999755859375,
+          469.3500061035156
+        ],
+        "scale": 2.5,
+        "file": "p001-01.png"
+      },
+      {
+        "id": "p001-02",
+        "kind": "图像",
+        "page": 1,
+        "bbox_pt": [
+          29.399999618530273,
+          559.6500244140625,
+          558.5999755859375,
+          836.0999755859375
+        ],
+        "scale": 2.5,
+        "file": "p001-02.png"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "text_characters": 391,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p002-01",
+        "kind": "图像",
+        "page": 2,
+        "bbox_pt": [
+          29.399999618530273,
+          258.8999938964844,
+          558.5999755859375,
+          807.5999755859375
+        ],
+        "scale": 2.5,
+        "file": "p002-01.png"
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "text_characters": 531,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p003-01",
+        "kind": "图像",
+        "page": 3,
+        "bbox_pt": [
+          173.39999389648438,
+          222.9000244140625,
+          414.6000061035156,
+          597.5999755859375
+        ],
+        "scale": 2.5,
+        "file": "p003-01.png"
+      }
+    ]
+  },
+  {
+    "page": 4,
+    "text_characters": 162,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p004-01",
+        "kind": "图像",
+        "page": 4,
+        "bbox_pt": [
+          29.399999618530273,
+          0.0,
+          558.6000366210938,
+          212.85000610351562
+        ],
+        "scale": 2.5,
+        "file": "p004-01.png"
+      }
+    ]
+  },
+  {
+    "page": 5,
+    "text_characters": 443,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p005-01",
+        "kind": "图像",
+        "page": 5,
+        "bbox_pt": [
+          29.399999618530273,
+          0.0,
+          558.5999755859375,
+          529.3499755859375
+        ],
+        "scale": 2.5,
+        "file": "p005-01.png"
+      }
+    ]
+  }
+]

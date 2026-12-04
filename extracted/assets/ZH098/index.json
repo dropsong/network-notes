@@ -1,0 +1,81 @@
+[
+  {
+    "page": 1,
+    "text_characters": 323,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p001-01",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          253.64999389648438,
+          114.1500015258789,
+          363.6000061035156,
+          149.85000610351562
+        ],
+        "scale": 6.0,
+        "file": "p001-01.png",
+        "latex_origin": "vector",
+        "latex": "y = 2 c x - \\frac{b x}{a - x}"
+      },
+      {
+        "id": "p001-02",
+        "kind": "公式原图",
+        "page": 1,
+        "bbox_pt": [
+          152.39999389648438,
+          148.64999389648438,
+          258.6000061035156,
+          186.60000610351562
+        ],
+        "scale": 6.0,
+        "file": "p001-02.png",
+        "latex_origin": "vector",
+        "latex": "y = \\frac{a x - x ^{2}}{b + c a - c x}"
+      },
+      {
+        "id": "p001-03",
+        "kind": "图像",
+        "page": 1,
+        "bbox_pt": [
+          29.399999618530273,
+          293.3999938964844,
+          558.5999755859375,
+          572.8499755859375
+        ],
+        "scale": 2.5,
+        "file": "p001-03.png"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "text_characters": 500,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p002-01",
+        "kind": "图像",
+        "page": 2,
+        "bbox_pt": [
+          29.399999618530273,
+          0.0,
+          558.6000366210938,
+          278.1000061035156
+        ],
+        "scale": 2.5,
+        "file": "p002-01.png"
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "text_characters": 290,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": []
+  }
+]

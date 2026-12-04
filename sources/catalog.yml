@@ -907,3 +907,801 @@
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH068.md
+- id: PAPER001
+  title: Flow Control Power is Nondecentralizable
+  author: Jeffrey M. Jaffe
+  type: paper
+  url: https://doi.org/10.1109/TCOM.1981.1095152
+  file: sources/papers/Flow_Control_Power_is_Nondecentralizable.pdf
+  page_count: 6
+  sha256: 7b720411fc681baad7d9ae8f2b4737ef97b9f5b39f6f816f56951e00be337d2c
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  author_evidence: 本 PDF 第 1 页署名
+  url_evidence: 本 PDF 元数据 Subject 所列 DOI
+  extraction_file: extracted/PAPER001.md
+- id: PAPER002
+  title: 'Internet Congestion Control Using the Power Metric: Keep the Pipe Just Full, But No Fuller'
+  author: Leonard Kleinrock
+  type: paper
+  url: null
+  file: sources/papers/Internet Congestion Control Using the Power Metric-Keep the Pipe Just Full, But No Fuller July 2018.pdf
+  page_count: 32
+  sha256: 9e1fbd9485d3772b045c2d0311283dd73707420e482d184028b96827b5686a22
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  author_evidence: 本 PDF 第 1 页署名
+  version: 2018-06-29 Elsevier preprint（PDF 第 1 页页脚）
+  extraction_file: extracted/PAPER002.md
+- id: ZH069
+  title: BBR 与 AIMD 共存公平性探究
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/BBR 与 AIMD 共存公平性探究 - 知乎.pdf
+  page_count: 6
+  sha256: fac6493fc93a5fd4abb0411d285371bd9928519f9203c6c12fed6059f1f80229
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH069.md
+  author_evidence: 本 PDF 第 6 页评论中的作者标记
+- id: ZH070
+  title: BBR 为什么没有替代 CUBIC 成为 Linux 内核缺省算法
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/BBR 为什么没有替代 CUBIC 成为 Linux 内核缺省算法 - 知乎.pdf
+  page_count: 4
+  sha256: 0ae97eed7ba2c63a500f063ef5f9a86a6821db14ebdc9a2a6bcc72c5381a9856
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH070.md
+  author_evidence: 本 PDF 第 3 页评论中的作者标记
+- id: ZH071
+  title: BBR 和 CUBIC 对长肥管道的不同反应
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/BBR 和 CUBIC 对长肥管道的不同反应 - 知乎.pdf
+  page_count: 8
+  sha256: 55982819b56ab2f7536233b4cc68516fae70d988afbfa9f03550380e86c7e71e
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH071.md
+  author_evidence: 本 PDF 第 8 页评论中的作者标记
+- id: ZH072
+  title: BBR 对 buffer 的侵占
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/BBR 对 buffer 的侵占 - 知乎.pdf
+  page_count: 5
+  sha256: 6643558f66b96b4a7468a4382930141521a6eef01c3bb074e648aa2e69b7854a
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH072.md
+- id: ZH073
+  title: BBRv2，v3 吞吐为什么不如 BBRv1
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/BBRv2，v3 吞吐为什么不如 BBRv1 - 知乎.pdf
+  page_count: 4
+  sha256: 737af368fd04a4f09f07b15e013d365344824fe73b114d050d611aa9ebe49c99
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH073.md
+  author_evidence: 本 PDF 第 4 页评论中的作者标记
+- id: ZH074
+  title: Delay-Based 拥塞控制算法
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/Delay-Based 拥塞控制算法 - 知乎.pdf
+  page_count: 4
+  sha256: 85313147f381338b18c0fbef911130314271d554e09417a9af400f6d7505f4ed
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH074.md
+- id: ZH075
+  title: Linux kernel 协议栈与高速网络
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/Linux kernel 协议栈与高速网络 - 知乎.pdf
+  page_count: 4
+  sha256: 00003d50a6f42556ad9688bc29c437f0ffc9c35817a91d5cccb1dc4da86360b7
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH075.md
+  author_evidence: 本 PDF 第 3 页评论中的作者标记
+- id: ZH076
+  title: MPTCP 的吞吐困局
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/MPTCP 的吞吐困局 - 知乎.pdf
+  page_count: 5
+  sha256: 8e6a54e269c0fb47f5033e0284b91832b1f5efa620f7490fae4072d4bcbbbfb9
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH076.md
+- id: ZH077
+  title: PFC(Priority-based Flow Control) 的 100 种优化方法
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/PFC(Priority-based Flow Control) 的 100 种优化方法 - 知乎.pdf
+  page_count: 3
+  sha256: a1bbfcecea2a16389db4387501a1fe8f7b4de86bcb5a972a03fe938f01f76dcd
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH077.md
+  author_evidence: 本 PDF 第 3 页评论中的作者标记
+- id: ZH078
+  title: RFC6937 PRR 的兑换细节
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/RFC6937 PRR 的兑换细节 - 知乎.pdf
+  page_count: 3
+  sha256: 8b63fedfac8d12ea1c4260e56535bdad6b2cc9497477643322025fe29d54ecb7
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH078.md
+- id: ZH079
+  title: Scalable TCP 如何优化长肥管道
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/Scalable TCP 如何优化长肥管道 - 知乎.pdf
+  page_count: 5
+  sha256: 0b3ce6c796683140f2b1fcd7a880f65508147ae1eef2c884b65de590f9b9e07e
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH079.md
+- id: ZH080
+  title: TCP TIME-WAIT 状态为什么要坚持 2MSL
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/TCP TIME-WAIT 状态为什么要坚持 2MSL - 知乎.pdf
+  page_count: 2
+  sha256: 25e511e68c98294b728a5da14659be16f35f045d7c78bceacd8f6329e839db3f
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH080.md
+- id: ZH081
+  title: TCP 与 UDP 如何互通
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/TCP 与 UDP 如何互通 - 知乎.pdf
+  page_count: 4
+  sha256: 6bde127172764fed07b94fdb3a9b7248524c444dc32dba2e8b25fcf864f51c3b
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH081.md
+- id: ZH082
+  title: TCP 演进之路：软硬件跷跷板与新征程
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/TCP 演进之路：软硬件跷跷板与新征程 - 知乎.pdf
+  page_count: 3
+  sha256: 074626bcdfa103d47365b60aaaf66e42fedadaafb8426fcdb955f3ef55c15320
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH082.md
+  author_evidence: 本 PDF 第 3 页评论中的作者标记
+- id: ZH083
+  title: TCP 疑难杂症解析(2023年更新)
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/TCP 疑难杂症解析(2023年更新) - 知乎.pdf
+  page_count: 9
+  sha256: d9b9b14e6a40838da02e4bd5ccd81dd91db869b37e23979cdf649ddb877653ac
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH083.md
+  author_evidence: 本 PDF 第 9 页评论中的作者标记
+- id: ZH084
+  title: TCP 的自然律
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/TCP 的自然律 - 知乎.pdf
+  page_count: 5
+  sha256: 39726d8712dd612c1dabfc31039a4c99850283a4ad165825c977a3f81d6811ab
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH084.md
+- id: ZH085
+  title: TCP 真的不合时宜了吗
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/TCP 真的不合时宜了吗 - 知乎.pdf
+  page_count: 4
+  sha256: 3febd92dac55d2775b021b874006913ad0c311837775d554dc747fa508cfd5b6
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH085.md
+- id: ZH086
+  title: TCP 端口号为何位于首部前四个字节？协议设计的智慧与启示
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/TCP 端口号为何位于首部前四个字节？协议设计的智慧与启示 - 知乎.pdf
+  page_count: 2
+  sha256: 1930d0b78ed6b7fa7ddeea94ffb51c411971397ef78bcb9b380f3b9776d5b180
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH086.md
+- id: ZH087
+  title: TSN 时隙调度思辨：从广域网症结到网络中立权衡
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/TSN 时隙调度思辨：从广域网症结到网络中立权衡 - 知乎.pdf
+  page_count: 2
+  sha256: 665125c68acd82769e153ebf7b5a2c8ff70e8f1e6dce88b1d7c6ffc69b2b334e
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH087.md
+  author_evidence: 本 PDF 第 2 页评论中的作者标记
+- id: ZH088
+  title: UDP 比 TCP 更快吗？
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/UDP 比 TCP 更快吗？ - 知乎.pdf
+  page_count: 2
+  sha256: a98d1f4c5c602c3ed3e16da5a23f4a35ebb958c8dfe08d850fc3bd0bf67f2401
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH088.md
+- id: ZH089
+  title: VJ 对 SRTT/RTO 公式参数的推导
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/VJ 对 SRTT_RTO 公式参数的推导 - 知乎.pdf
+  page_count: 3
+  sha256: df1a8d2c7df88415e5b82b4958ca9b587266a0b35c0e777591a0021d9eb36d7a
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH089.md
+- id: ZH090
+  title: Yet another PFC(新样式 PFC)
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/Yet another PFC(新样式 PFC) - 知乎.pdf
+  page_count: 3
+  sha256: 4028720541caa54fc4370de2cc7aeb9509920ea3d22c79e062d667989e003ad2
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH090.md
+- id: ZH091
+  title: aimd，bbr，inflt 守恒的收敛相图总结
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/aimd，bbr，inflt 守恒的收敛相图总结 - 知乎.pdf
+  page_count: 1
+  sha256: 6ce18a0afe6ed4e94a03c6aa8b7aea72656b0befcf27ef10f850ebac98dfcd6d
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH091.md
+- id: ZH092
+  title: dctcp 比 reno，cubic 好在哪
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/dctcp 比 reno，cubic 好在哪 - 知乎.pdf
+  page_count: 3
+  sha256: ef6be011d18a09c5a436181c6f0e04f924afa1c190d0add1bec0411912b7a9ed
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH092.md
+- id: ZH093
+  title: keep the pipe Just full But no fuller - BBR 与尘封 40 年的求索
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/keep the pipe Just full But no fuller - BBR 与尘封 40 年的求索 - 知乎.pdf
+  page_count: 14
+  sha256: 59d50eb265c0b81860282416b85a38831765ca9b59595749e034f0bddd46e342
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  author_evidence: 本 PDF 第 14 页评论中的作者标记
+  extraction_file: extracted/ZH093.md
+- id: ZH094
+  title: kleinrock's optimal point 辩证考
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/kleinrock's optimal point 辩证考 - 知乎.pdf
+  page_count: 5
+  sha256: 5f04ae259c7564b73da685726bab4a38b86171d3a2bfc3e4f7cd7dbc77322051
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH094.md
+  author_evidence: 本 PDF 第 5 页评论中的作者标记
+- id: ZH095
+  title: mimd 公平收敛在相图中的细节
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/mimd 公平收敛在相图中的细节 - 知乎.pdf
+  page_count: 2
+  sha256: c8d386ea34db1f1185d76c309fbe3a6be69ccc0502e8347d8bc6f97fcea86cdd
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH095.md
+- id: ZH096
+  title: tcp inflight 守恒拥塞控制(tcp_ccr)的正确性
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/tcp inflight 守恒拥塞控制(tcp_ccr)的正确性 - 知乎.pdf
+  page_count: 3
+  sha256: 3030452206adb4a05172fe1c9a469496b241520994415d1a7eb0c370e1624717
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH096.md
+- id: ZH097
+  title: “小坝” 策略：始发站 buffer 控制与优化
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/“小坝” 策略：始发站 buffer 控制与优化 - 知乎.pdf
+  page_count: 4
+  sha256: 1f08c76b1368103b16dd0a3d256c97ed8b9173a0a78f0210955ac101dd6a9059
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH097.md
+- id: ZH098
+  title: 为什么 buffer 越大传输效率越低
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/为什么 buffer 越大传输效率越低 - 知乎.pdf
+  page_count: 3
+  sha256: 94f3089b91bcd7dc5499296ce38d76193ccdeca26d05d8bb7a00e658c50991e5
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH098.md
+- id: ZH099
+  title: 云数据中心传输的出路
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/云数据中心传输的出路 - 知乎.pdf
+  page_count: 3
+  sha256: 18fa72f30db5b6d82f1115445346640cb2110e892f7156092758e8ded7477212
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH099.md
+- id: ZH100
+  title: 从边际效益递减看 buffer 中挤占带宽
+  author: null
+  type: zhihu_article
+  url: https://zhuanlan.zhihu.com/p/699239241
+  file: sources/zhihu/从边际效益递减看 buffer 中挤占带宽 - 知乎.pdf
+  page_count: 3
+  sha256: 62f6f5ee45582cad03726ab378e653b1df54d04d1403a97722dc032d29fb08a4
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  url_evidence: ZH098 PDF 第 1 页的同名链接
+  extraction_file: extracted/ZH100.md
+- id: ZH101
+  title: 从阻抗匹配看拥塞控制
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/从阻抗匹配看拥塞控制 - 知乎.pdf
+  page_count: 4
+  sha256: 7d083525ed5c6d47c8f087e0ee91c56dff545c15fb413e803bbc9e38e19259ab
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH101.md
+- id: ZH102
+  title: 传输质量评价体系简介
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/传输质量评价体系简介 - 知乎.pdf
+  page_count: 6
+  sha256: f779bf5ecb230b1f43b5f1648be3c86a6a7da0f4b843cc04d1d78ea1606ce7b4
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH102.md
+- id: ZH103
+  title: 再看 MPTCP 时的思考
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/再看 MPTCP 时的思考 - 知乎.pdf
+  page_count: 6
+  sha256: 481940e653f74c39fc3a7f4a6815254d84b45e8af7912b77f1022fb3b04cb1dd
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH103.md
+- id: ZH104
+  title: 再谈数据中心网络传输
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/再谈数据中心网络传输 - 知乎.pdf
+  page_count: 4
+  sha256: 501f8804aad991c2612bf12b2dd63559d28cc0e688d265e5993d2f898d121161
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH104.md
+- id: ZH105
+  title: 在数据中心网络中隔离大象流
+  author: null
+  type: zhihu_article
+  url: https://zhuanlan.zhihu.com/p/698830644
+  file: sources/zhihu/在数据中心网络中隔离大象流 - 知乎.pdf
+  page_count: 3
+  sha256: 271c91f6fdae9f1f15c9c058fbc9621eff7a46fc9e5ac51019233729996b33f8
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  url_evidence: ZH039 PDF 第 3 页的同名链接
+  extraction_file: extracted/ZH105.md
+- id: ZH106
+  title: 多路径 TCP 调度的另一面
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/多路径 TCP 调度的另一面 - 知乎.pdf
+  page_count: 5
+  sha256: 33fa2670686aa876e0e160f18b1a8452d04b2144d7a542a24deeff8b81e97488
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH106.md
+  author_evidence: 本 PDF 第 4 页评论中的作者标记
+- id: ZH107
+  title: 大历史下的 tcp：忘了 3 次重复确认的快速重传吧
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/大历史下的 tcp：忘了 3 次重复确认的快速重传吧 - 知乎.pdf
+  page_count: 3
+  sha256: 604d134ea664527f095fd2c9964ddeebc4e735cf0088dd56122abadc96a0f577
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH107.md
+- id: ZH108
+  title: 引入一个链路指数指导拥塞控制
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/引入一个链路指数指导拥塞控制 - 知乎.pdf
+  page_count: 4
+  sha256: d4769be9fc9ce39a46e2391dd964d6e1a3c89f2fa6013ec38a77627b621ced78
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH108.md
+- id: ZH109
+  title: 弱网(不限于 Wi-Fi)环境的传输优化分析
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/弱网(不限于 Wi-Fi)环境的传输优化分析 - 知乎.pdf
+  page_count: 6
+  sha256: e4cc8750197b22c67da6d72004bac5e691676b11c1c271536ed8d1aef52101e0
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH109.md
+  author_evidence: 本 PDF 第 6 页评论中的作者标记
+- id: ZH110
+  title: 当 HTTP 抛弃 TCP 和 QUIC
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/当 HTTP 抛弃 TCP 和 QUIC - 知乎.pdf
+  page_count: 5
+  sha256: 02ee8a595d247dc6ec8dc62fe830afbc365122c66d94a9d55a731f9ce35766ae
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH110.md
+  author_evidence: 本 PDF 第 5 页评论中的作者标记
+- id: ZH111
+  title: 拥塞控制的微观行为与力学解释
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/拥塞控制的微观行为与力学解释 - 知乎.pdf
+  page_count: 5
+  sha256: 2ddd4fc43897ebb053ae935e9febb9d5ca1dca9f7d0568a630ba9105d75554b3
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH111.md
+- id: ZH112
+  title: 拥塞控制的自适应 AQM 探索
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/拥塞控制的自适应 AQM 探索 - 知乎.pdf
+  page_count: 3
+  sha256: a1da7e328b084e75affec010cf761c239c2d9613b3d796ebe3436bb69c310f2c
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH112.md
+- id: ZH113
+  title: 拥塞控制算法为何失效，网络为何难以测量？
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/拥塞控制算法为何失效，网络为何难以测量？ - 知乎.pdf
+  page_count: 6
+  sha256: ce3efca0af4e73d0110fcab1875823b42037daec455c4fe937f11d0f0a3a0ae8
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH113.md
+  author_evidence: 本 PDF 第 5 页评论中的作者标记
+- id: ZH114
+  title: 拥塞控制算法的 Utility-Function
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/拥塞控制算法的 Utility-Function - 知乎.pdf
+  page_count: 4
+  sha256: f3572989642e515db297c7ea4b10309e97479eb2d0a16c67ec0b0b0dab461806
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH114.md
+  author_evidence: 本 PDF 第 3 页评论中的作者标记
+- id: ZH115
+  title: 提升网络传输性能的误区
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/提升网络传输性能的误区 - 知乎.pdf
+  page_count: 3
+  sha256: 92275199670e4686cdc1ed709eb85be39f978b8fefa6f9853b0a04d2b84bfbf4
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH115.md
+  author_evidence: 本 PDF 第 3 页评论中的作者标记
+- id: ZH116
+  title: 数据中心传输：消除流抽象，重塑多路径
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/数据中心传输：消除流抽象，重塑多路径 - 知乎.pdf
+  page_count: 4
+  sha256: 736cfe0a6c372560bc986d106ae3d28681d27627bf422caa4b0623f1aaa02986
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH116.md
+- id: ZH117
+  title: 数据中心网络不是互联网
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/数据中心网络不是互联网 - 知乎.pdf
+  page_count: 7
+  sha256: b482107bd4b603e62badff9055e1c9c415ed455d4bfc369b0034e5e9dcdb2088
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  author_evidence: 本 PDF 第 6 页评论中的作者标记
+  extraction_file: extracted/ZH117.md
+- id: ZH118
+  title: 时延抖动和通信的本质
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/时延抖动和通信的本质 - 知乎.pdf
+  page_count: 4
+  sha256: 39ba414f320beb53bc231ac8a07bb3c5cee26a299b121812fb405219ab5a7634
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH118.md
+- id: ZH119
+  title: 流媒体拥塞控制与流控
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/流媒体拥塞控制与流控 - 知乎.pdf
+  page_count: 3
+  sha256: b6c3cadcb3b4a432ddd38121f5dd92ad1120ac29bd7a7f50d97e39a000bd4dce
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH119.md
+- id: ZH120
+  title: 深入 TCP VJ-Style
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/深入 TCP VJ-Style - 知乎.pdf
+  page_count: 3
+  sha256: 36b4058c5b8b9388aa18de1ebcabeb0241c3626447ed3e8eecd9a6e62715e63b
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH120.md
+- id: ZH121
+  title: 用 PID 优化拥塞控制
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/用 PID 优化拥塞控制 - 知乎.pdf
+  page_count: 3
+  sha256: 75c3d8df2b4d2cde53a1c9eb8b5e6f47512057d0d13202955c4acea82f658871
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH121.md
+  author_evidence: 本 PDF 第 3 页评论中的作者标记
+- id: ZH122
+  title: 用 python 求拥塞控制模型欧拉数值解
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/用 python 求拥塞控制模型欧拉数值解 - 知乎.pdf
+  page_count: 3
+  sha256: 024da6c9a5b0792597138ac95e565de9fcf7118215cc6c653f010893b197a7e4
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH122.md
+- id: ZH123
+  title: 用脑补而不是重传对有损传输进行纠错
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/用脑补而不是重传对有损传输进行纠错 - 知乎.pdf
+  page_count: 4
+  sha256: 45c279efc705f38612129cc63e51dc6ba3ef19aeb6036d43549114921e7740fd
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH123.md
+  author_evidence: 本 PDF 第 3 页评论中的作者标记
+- id: ZH124
+  title: 程序员做网络 - buffer 越大越好吗?
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/程序员做网络 - buffer 越大越好吗_ - 知乎.pdf
+  page_count: 6
+  sha256: 867eff821e61f1e8b4d071c66e7755b2ecee57b0a07e8293fc7497b8c19e2fca
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH124.md
+  author_evidence: 本 PDF 第 6 页评论中的作者标记
+- id: ZH125
+  title: 端到端拥塞控制的本质
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/端到端拥塞控制的本质 - 知乎.pdf
+  page_count: 3
+  sha256: 579f6360e3965d78191d63193bf907114bf9c4c91b8135211ed690956a8920c0
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH125.md
+- id: ZH126
+  title: 网络传输 pacing 与 burst 趣谈
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/网络传输 pacing 与 burst 趣谈 - 知乎.pdf
+  page_count: 3
+  sha256: 70e17600ecda192313654b6bd19b2ba3376ca8abccb2570de46f7ecdbede8256
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH126.md
+- id: ZH127
+  title: 网络基础设施 & 拥塞控制
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/网络基础设施 & 拥塞控制 - 知乎.pdf
+  page_count: 3
+  sha256: 061dcddf977ea2b2f7d81d4a13d364d465367500e53497639524900cb5701359
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH127.md
+- id: ZH128
+  title: 谈谈网络拥塞的根源
+  author: null
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/谈谈网络拥塞的根源 - 知乎.pdf
+  page_count: 3
+  sha256: 9b16ba75f0c7ec003409e4fb195720ed23fc458842449f61e343c7a7108626ee
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  extraction_file: extracted/ZH128.md
+- id: ZH129
+  title: 谈谈网络流量控制
+  author: anonymous
+  type: zhihu_article
+  url: https://zhuanlan.zhihu.com/p/13570387086
+  file: sources/zhihu/谈谈网络流量控制 - 知乎.pdf
+  page_count: 4
+  sha256: dd4898168a4c305c5415d69cde4567f2610defbef5f7c7bfa0e1c53358d0dae2
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  url_evidence: ZH085 PDF 第 1 页的同名链接
+  extraction_file: extracted/ZH129.md
+  author_evidence: 本 PDF 第 3 页评论中的作者标记
+- id: ZH130
+  title: 谈谈越来越无效的拥塞控制
+  author: anonymous
+  type: zhihu_article
+  url: null
+  file: sources/zhihu/谈谈越来越无效的拥塞控制 - 知乎.pdf
+  page_count: 5
+  sha256: 41c1784aecd67df6f484a5f9a19642176b188aaa15fc19ef38efb8168ba1a973
+  topics: []
+  extraction_status: completed
+  review_status: pending
+  author_evidence: 本 PDF 第 4 页评论中的作者标记
+  extraction_file: extracted/ZH130.md

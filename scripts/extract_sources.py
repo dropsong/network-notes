@@ -29,6 +29,7 @@ class Glyph:
     center: tuple[float, float]
     paragraph: int
     role: str
+    flow: int = 0
 
 
 @dataclass
@@ -36,6 +37,7 @@ class Row:
     y: float
     chars: list[Glyph] = field(default_factory=list)
     media: list[dict] = field(default_factory=list)
+    flow: int = 0
 
 
 def tagged_layout(page):
@@ -72,12 +74,65 @@ def tagged_layout(page):
             scan(child, paragraph, role)
 
     scan(tree)
+    return group_rows(chars), tables, Counter(c for glyph in chars for c in glyph.text)
+
+
+def group_rows(chars):
     rows = []
-    for glyph in sorted(chars, key=lambda c: (c.y, c.x)):
-        if not rows or abs(rows[-1].y - glyph.y) > min(2.8, glyph.size * 0.28):
-            rows.append(Row(glyph.y))
+    for glyph in sorted(chars, key=lambda c: (c.flow, c.y, c.x)):
+        if (not rows or rows[-1].flow != glyph.flow
+                or abs(rows[-1].y - glyph.y) > min(2.8, glyph.size * 0.28)):
+            rows.append(Row(glyph.y, flow=glyph.flow))
         rows[-1].chars.append(glyph)
-    return rows, tables, Counter(c for glyph in chars for c in glyph.text)
+    return rows
+
+
+def column_flow(x, y, columns):
+    if not columns:
+        return 0
+    divider, start, end = columns
+    if y < start:
+        return 0
+    if y >= end:
+        return 3
+    return 1 if x < divider else 2
+
+
+def paper_layout(page, columns):
+    """Read untagged papers without merging the two columns at each baseline."""
+    chars = []
+    blocks = page.get_text("rawdict", flags=pdf.TEXTFLAGS_DICT & ~pdf.TEXT_PRESERVE_IMAGES)["blocks"]
+    for index, block in enumerate(blocks, 1):
+        for line in block["lines"]:
+            spans = line["spans"]
+            text = "".join(char["c"] for span in spans for char in span["chars"]).strip()
+            role = ""
+            if re.match(r"^(?:[IVX]+\.|\d+(?:\.\d+)*\.)\s+[A-Za-z]", text):
+                if len(text) < 88 and (text.isupper() or "Bold" in spans[0]["font"]
+                                       or spans[0]["font"].startswith(("CMBX", "CMTI"))):
+                    role = "H3" if re.match(r"^\d+\.\d+", text) else "H2"
+            for span in spans:
+                for char in span["chars"]:
+                    value = char["c"].translate(INVISIBLE)
+                    if not value or (value.isspace() and value != " "):
+                        continue
+                    x, y = char["origin"]
+                    x0, y0, x1, y1 = char["bbox"]
+                    center = ((x0 + x1) / 2, (y0 + y1) / 2)
+                    chars.append(Glyph(value, x, y, span["size"], center, index, role,
+                                       column_flow(*center, columns)))
+    return group_rows(chars), Counter(c for glyph in chars for c in glyph.text)
+
+
+def paper_regions(page, layout):
+    page_box = page.rect
+    result = [("原页图", page_box, [])]
+    for image in page.get_image_info():
+        bounds = pdf.Rect(image["bbox"]) & page_box
+        if 2 < min(bounds.width, bounds.height) and bounds.get_area() < 0.9 * page_box.get_area():
+            result.append(("图像", bounds, []))
+    result.extend((kind, pdf.Rect(bounds) & page_box, []) for kind, bounds in layout.get("regions", ()))
+    return sorted(result, key=lambda item: (item[1].y0, item[1].x0))
 
 
 def nearby(a, b, x, y):
@@ -168,11 +223,13 @@ def move_native_text(rows, bounds):
     return "".join(text), inline_row
 
 
-def place_media(rows, record, baseline=None):
+def place_media(rows, record, baseline=None, flow=0):
     x0, y0, x1, y1 = record["bbox_pt"]
     if record["kind"] == "公式原图":
         candidates = []
         for row in rows:
+            if row.flow != flow:
+                continue
             glyphs = [glyph for glyph in row.chars if glyph.text.strip()]
             if not glyphs or any(x0 + 0.7 < glyph.center[0] < x1 - 0.7 for glyph in glyphs):
                 continue
@@ -185,7 +242,7 @@ def place_media(rows, record, baseline=None):
         if candidates:
             min(candidates, key=lambda item: item[:2])[2].media.append(record)
             return
-    rows.append(Row(y0, media=[record]))
+    rows.append(Row(y0, media=[record], flow=flow))
 
 
 def escaped(text):
@@ -205,7 +262,11 @@ def render_rows(rows, asset_prefix, formulas):
     output = []
     group, prev_y = None, None
     code = False
-    for row in sorted(rows, key=lambda r: (r.y, min((c.x for c in r.chars), default=0))):
+    flow = None
+    for row in sorted(rows, key=lambda r: (r.flow, r.y, min((c.x for c in r.chars), default=0))):
+        if row.flow != flow:
+            group, prev_y, flow = None, None, row.flow
+            output.append("")
         if not any(c.text.strip() for c in row.chars):
             if row.media:
                 if code:
@@ -286,22 +347,34 @@ def extract(entry, output_root, verified, vector_math):
     page_checks = []
     note_file = ROOT / "extracted/page-notes.json"
     notes = json.loads(note_file.read_text(encoding="utf-8")).get(source_id, {}) if note_file.exists() else {}
+    layout_file = ROOT / "extracted/paper-layout.json"
+    layouts = json.loads(layout_file.read_text(encoding="utf-8")).get(source_id, {}) if layout_file.exists() else {}
+    if layouts.get("transcript_note"):
+        sections.append(f"\n> 解析备注。{layouts['transcript_note']}\n")
     with pdf.open(path) as doc:
         if len(doc) != entry["page_count"]:
             raise ValueError(f"PDF page count differs: {path}")
         for page in doc:
             page_number = page.number + 1
+            layout = layouts.get(str(page_number))
             label = page.get_label()
             sections.append(f"\n## PDF 第 {page_number} 页\n")
+            if layout and layout.get("printed_page"):
+                sections.append(f"印刷页码: {layout['printed_page']}\n")
             if label and label != str(page_number):
                 sections.append(f"PDF 页标签: {escaped(label)}\n")
             sections.append(f"[查看原页]({uri}#page={page_number})\n")
             sections.extend(f"> 解析备注。{note}\n" for note in notes.get(str(page_number), ()))
-            rows, tables, chars = tagged_layout(page)
+            if layout is None:
+                rows, tables, chars = tagged_layout(page)
+                visual = visual_regions(page, tables)
+            else:
+                rows, chars = paper_layout(page, layout.get("columns"))
+                visual = paper_regions(page, layout)
             native = Counter(page.get_text().translate(INVISIBLE))
             missing = sum(count for ch, count in (native - chars).items() if not ch.isspace())
             records, formulas = [], {}
-            for index, (kind, bounds, drawings) in enumerate(visual_regions(page, tables), 1):
+            for index, (kind, bounds, drawings) in enumerate(visual, 1):
                 record = crop(page, kind, bounds, index, assets)
                 inline_row, baseline = None, None
                 if kind == "公式原图":
@@ -321,10 +394,12 @@ def extract(entry, output_root, verified, vector_math):
                 if inline_row is not None:
                     inline_row.media.append(record)
                 else:
-                    place_media(rows, record, baseline)
+                    flow = column_flow(bounds.x0, (bounds.y0 + bounds.y1) / 2,
+                                       layout.get("columns")) if layout and kind != "原页图" else 0
+                    place_media(rows, record, baseline, flow)
                 records.append(record)
             rendered = render_rows(rows, f"assets/{source_id}", formulas)
-            if not rendered or missing or "\ufffd" in chars:
+            if not rendered or not any(not ch.isspace() for ch in chars) or missing or "\ufffd" in chars:
                 sections.append("> 待核对原页。文本层为空、存在字符映射缺口，或结构提取有差异。\n")
             if rendered:
                 sections.append(rendered)

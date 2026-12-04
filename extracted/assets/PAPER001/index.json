@@ -1,0 +1,585 @@
+[
+  {
+    "page": 1,
+    "text_characters": 4774,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p001-01",
+        "kind": "原页图",
+        "page": 1,
+        "bbox_pt": [
+          0.0,
+          0.0,
+          613.9193115234375,
+          795.359619140625
+        ],
+        "scale": 1.8859393460542153,
+        "file": "p001-01.png"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "text_characters": 5415,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p002-01",
+        "kind": "原页图",
+        "page": 2,
+        "bbox_pt": [
+          0.0,
+          0.0,
+          636.5994873046875,
+          797.759033203125
+        ],
+        "scale": 1.8802670199512121,
+        "file": "p002-01.png"
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "text_characters": 3153,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p003-01",
+        "kind": "原页图",
+        "page": 3,
+        "bbox_pt": [
+          0.0,
+          0.0,
+          614.8795166015625,
+          798.2391357421875
+        ],
+        "scale": 1.8791361295576277,
+        "file": "p003-01.png"
+      },
+      {
+        "id": "p003-02",
+        "kind": "公式原图",
+        "page": 3,
+        "bbox_pt": [
+          304.8169860839844,
+          78.1500015258789,
+          552.2669677734375,
+          112.68299865722656
+        ],
+        "scale": 6.0,
+        "file": "p003-02.png",
+        "native_text": "- 1 X - € 1 D, = + Y-.  + E (2)c , - ( x - € ) x + y cz-(y+€) x + y ",
+        "latex_origin": "visual",
+        "latex": "\\bar D_\\epsilon=\\frac{1}{c_1-(x-\\epsilon)}\\frac{x-\\epsilon}{x+y}+\\frac{1}{c_2-(y+\\epsilon)}\\frac{y+\\epsilon}{x+y}\\qquad\\text{(2)}"
+      },
+      {
+        "id": "p003-03",
+        "kind": "公式原图",
+        "page": 3,
+        "bbox_pt": [
+          305.2330017089844,
+          178.14999389648438,
+          552.2669677734375,
+          208.5170135498047
+        ],
+        "scale": 6.0,
+        "file": "p003-03.png",
+        "latex_origin": "visual",
+        "latex": "f(z)=\\frac{z}{c_1-z}\\qquad\\text{(3)}"
+      },
+      {
+        "id": "p003-04",
+        "kind": "公式原图",
+        "page": 3,
+        "bbox_pt": [
+          304.8169860839844,
+          235.64999389648438,
+          552.2669677734375,
+          268.1000061035156
+        ],
+        "scale": 6.0,
+        "file": "p003-04.png",
+        "native_text": "W g(w) = -.  c2 -w ",
+        "latex_origin": "visual",
+        "latex": "g(w)=\\frac{w}{c_2-w}.\\qquad\\text{(4)}"
+      },
+      {
+        "id": "p003-05",
+        "kind": "公式原图",
+        "page": 3,
+        "bbox_pt": [
+          304.8169860839844,
+          296.4830017089844,
+          553.5169677734375,
+          372.2669982910156
+        ],
+        "scale": 6.0,
+        "file": "p003-05.png",
+        "native_text": "1 X - € + c ~ - ( x - € ) X + y c , - Q + € ) x + y 1Y c1 - x x + y +c-2--)y  x + y ",
+        "latex_origin": "visual",
+        "latex": "\\begin{aligned}&\\left(\\frac{1}{c_1-(x-\\epsilon)}\\frac{x-\\epsilon}{x+y}+\\frac{1}{c_2-(y+\\epsilon)}\\frac{y+\\epsilon}{x+y}\\right)\\\\&<\\left(\\frac{1}{c_1-x}\\frac{x}{x+y}+\\frac{1}{c_2-y}\\frac{y}{x+y}\\right)\\end{aligned}\\qquad\\text{(5)}"
+      },
+      {
+        "id": "p003-06",
+        "kind": "公式原图",
+        "page": 3,
+        "bbox_pt": [
+          44.400001525878906,
+          315.2330017089844,
+          289.7669982910156,
+          386.0169982910156
+        ],
+        "scale": 6.0,
+        "file": "p003-06.png",
+        "native_text": "1 jj= --  4 (1) (CUl) + 421)  ",
+        "latex_origin": "visual",
+        "latex": "\\begin{aligned}\\bar D&=\\frac{1}{(\\frac12)(c(l_1)+c(l_2))}\\sum\\left(\\frac{c(l_i)}{2}\\cdot\\frac{1}{c(l_i)-(c(l_i)/2)}\\right)\\\\&=\\frac{4}{(c(l_1)+c(l_2))}\\end{aligned}\\qquad\\text{(1)}"
+      },
+      {
+        "id": "p003-07",
+        "kind": "公式原图",
+        "page": 3,
+        "bbox_pt": [
+          307.3169860839844,
+          399.3999938964844,
+          553.0999755859375,
+          431.4330139160156
+        ],
+        "scale": 6.0,
+        "file": "p003-07.png",
+        "native_text": "Y + E Y X X - - € -- <-- (6)c z - @ + E ) c 2 - y c1-x c l - ( X - € ) ",
+        "latex_origin": "visual",
+        "latex": "\\frac{y+\\epsilon}{c_2-(y+\\epsilon)}-\\frac{y}{c_2-y}<\\frac{x}{c_1-x}-\\frac{x-\\epsilon}{c_1-(x-\\epsilon)}\\qquad\\text{(6)}"
+      },
+      {
+        "id": "p003-08",
+        "kind": "公式原图",
+        "page": 3,
+        "bbox_pt": [
+          306.0669860839844,
+          458.1499938964844,
+          553.9329833984375,
+          476.8500061035156
+        ],
+        "scale": 6.0,
+        "file": "p003-08.png",
+        "native_text": "gb+  €1 -gb)<f (x) -f(x - €1. (7) ",
+        "latex_origin": "visual",
+        "latex": "g(y+\\epsilon)-g(y)<f(x)-f(x-\\epsilon).\\qquad\\text{(7)}"
+      },
+      {
+        "id": "p003-09",
+        "kind": "公式原图",
+        "page": 3,
+        "bbox_pt": [
+          306.0669860839844,
+          601.9000244140625,
+          554.7669677734375,
+          656.4329833984375
+        ],
+        "scale": 6.0,
+        "file": "p003-09.png",
+        "native_text": "dz . z = x ",
+        "latex_origin": "visual",
+        "latex": "\\left.\\frac{d\\left(\\frac{z}{c-z}\\right)}{dz}\\right|_{z=x}\\qquad\\text{(8)}"
+      },
+      {
+        "id": "p003-10",
+        "kind": "公式原图",
+        "page": 3,
+        "bbox_pt": [
+          44.81700134277344,
+          654.4000244140625,
+          208.93299865722656,
+          687.6829833984375
+        ],
+        "scale": 6.0,
+        "file": "p003-10.png",
+        "native_text": "-1 X 1Y D=--+-- c1 -x x + y c2 -y x + y ",
+        "latex_origin": "visual",
+        "latex": "\\bar D=\\frac{1}{c_1-x}\\frac{x}{x+y}+\\frac{1}{c_2-y}\\frac{y}{x+y}"
+      },
+      {
+        "id": "p003-11",
+        "kind": "公式原图",
+        "page": 3,
+        "bbox_pt": [
+          304.8169860839844,
+          682.7330322265625,
+          556.0169677734375,
+          736.8499755859375
+        ],
+        "scale": 5.971338014882423,
+        "file": "p003-11.png",
+        "native_text": "d - (cl 4,) --  d(*) dz dw w = y ",
+        "latex_origin": "visual",
+        "latex": "\\left.\\frac{d\\left(\\frac{z}{c_1-z}\\right)}{dz}\\right|_{z=x}=\\left.\\frac{d\\left(\\frac{w}{c_2-w}\\right)}{dw}\\right|_{w=y}\\qquad\\text{(9)}"
+      }
+    ]
+  },
+  {
+    "page": 4,
+    "text_characters": 3729,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p004-01",
+        "kind": "原页图",
+        "page": 4,
+        "bbox_pt": [
+          0.0,
+          0.0,
+          641.3994140625,
+          800.3990478515625
+        ],
+        "scale": 1.8740651978863692,
+        "file": "p004-01.png"
+      },
+      {
+        "id": "p004-02",
+        "kind": "图像",
+        "page": 4,
+        "bbox_pt": [
+          415.6499938964844,
+          56.483001708984375,
+          517.2669677734375,
+          91.01699829101562
+        ],
+        "scale": 2.5,
+        "file": "p004-02.png"
+      },
+      {
+        "id": "p004-03",
+        "kind": "图像",
+        "page": 4,
+        "bbox_pt": [
+          431.8999938964844,
+          95.23300170898438,
+          523.0999755859375,
+          164.7670135498047
+        ],
+        "scale": 2.5,
+        "file": "p004-03.png"
+      },
+      {
+        "id": "p004-04",
+        "kind": "公式原图",
+        "page": 4,
+        "bbox_pt": [
+          86.9000015258789,
+          95.6500015258789,
+          336.0169982910156,
+          148.10000610351562
+        ],
+        "scale": 6.0,
+        "file": "p004-04.png",
+        "native_text": "/\"\\ I ",
+        "latex_origin": "visual",
+        "latex": "\\left.d\\left(\\frac{\\frac{z}{c-z}}{dz}\\right)\\right|_{z=x}=\\frac{c}{(c-x)^2}.\\qquad\\text{(10)}"
+      },
+      {
+        "id": "p004-05",
+        "kind": "公式原图",
+        "page": 4,
+        "bbox_pt": [
+          87.31700134277344,
+          174.39999389648438,
+          336.0169982910156,
+          206.43299865722656
+        ],
+        "scale": 6.0,
+        "file": "p004-05.png",
+        "latex_origin": "visual",
+        "latex": "c\\to0,\\ \\frac{c}{(c-x)^2}\\to\\infty\\qquad\\text{(11)}"
+      },
+      {
+        "id": "p004-06",
+        "kind": "公式原图",
+        "page": 4,
+        "bbox_pt": [
+          87.73300170898438,
+          356.8999938964844,
+          334.7669982910156,
+          392.6830139160156
+        ],
+        "scale": 6.0,
+        "file": "p004-06.png",
+        "latex_origin": "visual",
+        "latex": "\\sum_{l\\in l(p)}\\frac{d_l(\\gamma)}{(1/1/c(l))}=\\sum_{l\\in l(p)}c(l)d_l(\\gamma).\\qquad\\text{(12)}"
+      },
+      {
+        "id": "p004-07",
+        "kind": "公式原图",
+        "page": 4,
+        "bbox_pt": [
+          86.06700134277344,
+          479.3999938964844,
+          333.9330139160156,
+          516.0169677734375
+        ],
+        "scale": 6.0,
+        "file": "p004-07.png",
+        "latex_origin": "visual",
+        "latex": "\\frac{1}{(1/c_{\\min})}D_i(\\gamma)=c_{\\min}D_i(\\gamma)\\qquad\\text{(13)}"
+      },
+      {
+        "id": "p004-08",
+        "kind": "公式原图",
+        "page": 4,
+        "bbox_pt": [
+          85.23300170898438,
+          540.2330322265625,
+          333.9330139160156,
+          588.0999755859375
+        ],
+        "scale": 6.0,
+        "file": "p004-08.png",
+        "latex_origin": "visual",
+        "latex": "\\frac{1}{\\displaystyle\\sum_{l\\in l(p)}\\frac1{c(l)}}D_i(\\gamma).\\qquad\\text{(14)}"
+      }
+    ]
+  },
+  {
+    "page": 5,
+    "text_characters": 2985,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p005-01",
+        "kind": "原页图",
+        "page": 5,
+        "bbox_pt": [
+          0.0,
+          0.0,
+          614.3994140625,
+          802.5589599609375
+        ],
+        "scale": 1.869021560824651,
+        "file": "p005-01.png"
+      },
+      {
+        "id": "p005-02",
+        "kind": "图像",
+        "page": 5,
+        "bbox_pt": [
+          136.4829864501953,
+          58.56700134277344,
+          191.85000610351562,
+          94.3499984741211
+        ],
+        "scale": 2.5,
+        "file": "p005-02.png"
+      },
+      {
+        "id": "p005-03",
+        "kind": "图像",
+        "page": 5,
+        "bbox_pt": [
+          55.233001708984375,
+          96.48300170898438,
+          278.1000061035156,
+          133.10000610351562
+        ],
+        "scale": 2.5,
+        "file": "p005-03.png"
+      },
+      {
+        "id": "p005-04",
+        "kind": "公式原图",
+        "page": 5,
+        "bbox_pt": [
+          47.31700134277344,
+          166.06700134277344,
+          293.9330139160156,
+          255.18299865722656
+        ],
+        "scale": 6.0,
+        "file": "p005-04.png",
+        "latex_origin": "visual",
+        "latex": "\\begin{aligned}P_1(\\gamma)&=\\gamma_1(1-\\gamma_1-\\gamma_2)\\\\P_2(\\gamma)&=\\frac{\\gamma_2}{1/(1-\\gamma_1-\\gamma_2)+n/(1-\\gamma_2)}\\\\\\Pi P&=\\frac{\\gamma_1\\gamma_2(1-\\gamma_1-\\gamma_2)}{1/(1-\\gamma_1-\\gamma_2)+n/(1-\\gamma_2)}.\\end{aligned}\\qquad\\text{(15)}"
+      },
+      {
+        "id": "p005-05",
+        "kind": "公式原图",
+        "page": 5,
+        "bbox_pt": [
+          48.150001525878906,
+          283.5669860839844,
+          294.7669982910156,
+          315.6000061035156
+        ],
+        "scale": 6.0,
+        "file": "p005-05.png",
+        "native_text": "XY(l - x -u> P = 1/(1 - x -y) + n/(l - x ) ",
+        "latex_origin": "visual",
+        "latex": "P=\\frac{xy(1-x-y)}{1/(1-x-y)+n/(1-x)}\\qquad\\text{(16)}"
+      },
+      {
+        "id": "p005-06",
+        "kind": "公式原图",
+        "page": 5,
+        "bbox_pt": [
+          106.48300170898438,
+          351.8999938964844,
+          556.4329833984375,
+          422.6830139160156
+        ],
+        "scale": 3.333703880524372,
+        "file": "p005-06.png",
+        "native_text": "( 1 - x -+-  y 1 - x ) ",
+        "latex_origin": "visual",
+        "latex": "\\frac{\\partial P}{\\partial x}=\\frac{\\left(\\frac{1}{1-x-y}+\\frac{n}{1-x}\\right)(-xy+(1-x-y)(y))-(xy)(1-x-y)\\left(\\frac{1}{(1-x-y)^2}+\\frac{n}{(1-x)^2}\\right)}{\\left(\\frac{1}{1-x-y}+\\frac{n}{1-x}\\right)^2}.\\qquad\\text{(17)}"
+      },
+      {
+        "id": "p005-07",
+        "kind": "公式原图",
+        "page": 5,
+        "bbox_pt": [
+          47.31700134277344,
+          458.9830017089844,
+          295.6000061035156,
+          551.8499755859375
+        ],
+        "scale": 6.0,
+        "file": "p005-07.png",
+        "native_text": "(1 -x)? + (1 -x)(l  -x - y ) 0, - 2xy -yZ) (7 ) ( 1 -x)2 n = 0 . (1 8)",
+        "latex_origin": "visual",
+        "latex": "\\begin{aligned}&\\left(\\frac{(1-x)^2}{n}+(1-x)(1-x-y)\\right)(y-2xy-y^2)\\\\&\\qquad-xy\\left(\\frac{(1-x)^2}{n}+(1-x-y)^2\\right)\\\\&=0.\\end{aligned}\\qquad\\text{(18)}"
+      },
+      {
+        "id": "p005-08",
+        "kind": "公式原图",
+        "page": 5,
+        "bbox_pt": [
+          49.400001525878906,
+          589.4000244140625,
+          292.2669982910156,
+          608.0999755859375
+        ],
+        "scale": 6.0,
+        "file": "p005-08.png",
+        "native_text": "3x2 + x(-2x y)  + ( 1 -r) = 0 (1 9)",
+        "latex_origin": "visual",
+        "latex": "3x^2+x(2y-x)+(1-y)=0\\qquad\\text{(19)}"
+      },
+      {
+        "id": "p005-09",
+        "kind": "公式原图",
+        "page": 5,
+        "bbox_pt": [
+          49.81700134277344,
+          635.6500244140625,
+          297.2669982910156,
+          658.5169677734375
+        ],
+        "scale": 6.0,
+        "file": "p005-09.png",
+        "native_text": "(1 - x -y)(l - x -2y) = 0. (20) ",
+        "latex_origin": "visual",
+        "latex": "(1-x-y)(1-x-2y)=0.\\qquad\\text{(20)}"
+      },
+      {
+        "id": "p005-10",
+        "kind": "公式原图",
+        "page": 5,
+        "bbox_pt": [
+          49.81700134277344,
+          693.5670166015625,
+          298.1000061035156,
+          717.2669677734375
+        ],
+        "scale": 6.0,
+        "file": "p005-10.png",
+        "latex_origin": "visual",
+        "latex": "2x^2-\\frac52x+\\frac12=0\\qquad\\text{(21)}"
+      }
+    ]
+  },
+  {
+    "page": 6,
+    "text_characters": 2531,
+    "native_only_characters": 0,
+    "replacement_characters": 0,
+    "regions": [
+      {
+        "id": "p006-01",
+        "kind": "原页图",
+        "page": 6,
+        "bbox_pt": [
+          0.0,
+          0.0,
+          612.47900390625,
+          809.5198974609375
+        ],
+        "scale": 1.8529501309415077,
+        "file": "p006-01.png"
+      },
+      {
+        "id": "p006-02",
+        "kind": "公式原图",
+        "page": 6,
+        "bbox_pt": [
+          48.150001525878906,
+          91.48300170898438,
+          292.6830139160156,
+          187.2670135498047
+        ],
+        "scale": 6.0,
+        "file": "p006-02.png",
+        "native_text": "m T = i=E 1  (.-.Zj #. )i  m =..(-.E& i = l j#i = mx -x(m - 1)T. (22)",
+        "latex_origin": "visual",
+        "latex": "\\begin{aligned}T&=\\sum_{i=1}^m\\left(x-x\\sum_{j\\ne i}\\gamma_j\\right)\\\\&=mx-x\\sum_{i=1}^m\\sum_{j\\ne i}\\gamma_j\\\\&=mx-x(m-1)T.\\end{aligned}\\qquad\\text{(22)}"
+      },
+      {
+        "id": "p006-03",
+        "kind": "公式原图",
+        "page": 6,
+        "bbox_pt": [
+          48.150001525878906,
+          248.56700134277344,
+          292.6830139160156,
+          283.1000061035156
+        ],
+        "scale": 6.0,
+        "file": "p006-03.png",
+        "native_text": "mx T = 1 +x(m - 1) ",
+        "latex_origin": "visual",
+        "latex": "T=\\frac{mx}{1+x(m-1)}.\\qquad\\text{(23)}"
+      },
+      {
+        "id": "p006-04",
+        "kind": "公式原图",
+        "page": 6,
+        "bbox_pt": [
+          47.733001708984375,
+          321.0669860839844,
+          293.1000061035156,
+          354.3500061035156
+        ],
+        "scale": 6.0,
+        "file": "p006-04.png",
+        "latex_origin": "visual",
+        "latex": "\\frac{(mx)(1-x)}{(1+(m-1)x)^2}\\qquad\\text{(24)}"
+      },
+      {
+        "id": "p006-05",
+        "kind": "图像",
+        "page": 6,
+        "bbox_pt": [
+          302.3169860839844,
+          395.6499938964844,
+          381.4330139160156,
+          491.8500061035156
+        ],
+        "scale": 2.5,
+        "file": "p006-05.png"
+      }
+    ]
+  }
+]
