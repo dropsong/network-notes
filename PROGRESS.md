@@ -2,6 +2,8 @@
 
 ## 当前阶段
 
+2026-12-05 完成 Phase 3 知识体系构建与教材架构设计。四篇十四章覆盖全部 56 个概念。下次从 Phase 4 首项 Power 与分散可达性开始。[教材结构表](knowledge/outline.md) · [审核入口](review/issues.md#phase4-entry)
+
 2026-12-05 完成 Phase 2 知识提取与归并。11 批共 134 份资料、591 页，形成 56 篇概念笔记。教材结构整理为下一阶段的独立工作。[知识索引](knowledge/index.md) · [来源覆盖表](knowledge/source-map.md)
 
 2026-12-04 完成 Phase 1 第三轮处理。提交 `b6d1007` 新增的 64 份 PDF 共 294 页，全部已登记并解析，整份解析失败 0 份。转写 349 处公式与数学符号，保留 780 处图表及其他附图（含 38 处论文整页图）。三页图像层及两篇论文的行内数学限制已登记。全项目累计 134 份、591 页。Phase 1 达到验收条件。[提取记录](review/extraction.md) · [资料索引](sources/catalog.yml) · [审核问题](review/issues.md)
@@ -111,6 +113,18 @@
 
 [批次队列](knowledge/phase2-batches.md) · [知识依赖](knowledge/dependencies.md) · [数学缺口](knowledge/math_backlog.md) · [符号与术语](knowledge/notation.md) · [审核问题](review/issues.md) · [订正记录](review/corrections.md)
 
+## Phase 3 验收
+
+| 验收项 | 核验结果 |
+| --- | --- |
+| 教材定位与顺序 | 以计算机网络的交付边界、可行容量、反馈信息和实现约束组织四篇十四章。每章记录起始问题、分节、推导或例题、与前后章的关系。 |
+| 唯一主位置与页序 | 逐行对照概念索引、主章、来源覆盖表和 catalog。56 个概念各有一个主章。235 条来源—概念关联全部对应到结构表中的来源页，覆盖 134 份资料。重新核对 591 页的提取页序和原 PDF 哈希。 |
+| 依赖关系 | 56 个节点、106 条分型关系，包括 59 条必要前置、33 条推荐前置、5 条理论关联、3 条应用、6 条对比。必要子图通过拓扑检查，输入均在目标节之前。原直接前置表保留，跨章的双向阅读另标类型。 |
+| 数学与证据 | MATH-001–028 均有具体用途、补充位置和使用章。章节到数学、数学到章节的映射一致。逐概念审核问题可从结构表定位，资料级限制和优先审核次序见问题表末节。 |
+| 状态与边界 | 目录为暂定。现有局部订正、待审模型、带版本的案例及扩展阅读均有区分。结构设计、概念和来源链接已检查。本阶段工作止于审核交接。 |
+
+[暂定目录](knowledge/outline.md) · [教学依赖](knowledge/dependencies.md#typed-graph) · [数学安排](knowledge/math_backlog.md#math-plan)
+
 ## 下次任务入口
 
-Phase 3 从 [知识索引](knowledge/index.md) 和 [直接前置](knowledge/dependencies.md) 读取概念，先按前置关系检查条目位置，再在 [教材知识结构](knowledge/outline.md) 中登记暂定主题、概念、来源页和数学依赖。证据不足的定理、实证和版本断言引用对应 REVIEW 编号，供 Phase 4 逐条查证。
+Phase 4 先读[优先审核表](review/issues.md#phase4-entry)第 1 项，沿 [CH-06](knowledge/outline.md#ch-06) 的 NET-016–018 回到两篇论文，核对目标、归一化、算法信息集和反例。涉及 BBR 的外推由 [CH-09](knowledge/outline.md#ch-09) 单独对照。后续按审核结果回写概念状态及订正，并复查必要边和章内推导顺序。
