@@ -1,6 +1,7 @@
 # 来源记录按稳定的 Source ID 登记，例如知乎文章使用 ZH001。
 # 字段包括 id、title、author、type、url、file、page_count、topics、
 # extraction_status 和 review_status。file 路径相对于项目根目录。
+# Phase 2 已归并的 Source ID 的 topics 链接至 knowledge/index.md 的概念 ID。
 # type 可用 zhihu_article、wechat_article、paper 或 rfc。
 # 解析可处于 pending、in_progress、completed 或 failed。completed 表示已有逐页稿并通过提取检查。
 # 来源未在 PDF 或本地互引中得到确认时保留 null。主张的审核状态记录在知识笔记中。
@@ -13,7 +14,7 @@
   file: sources/wechat/思科发布芯片，硬刚博通英伟达.pdf
   page_count: 9
   sha256: 2e9411f1ac43105df6df7baefe3f3b7c14a3fdf419f7eb0ff069a31285b255c6
-  topics: []
+  topics: [NET-048]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/WX001.md
@@ -26,7 +27,7 @@
   file: sources/wechat/聊聊字节跳动自研的RDMA传输协议veRoCE.pdf
   page_count: 15
   sha256: ac50721f646ffb1034e5320dee037736f4b2def34206d4bef3f6b2fb15e12056
-  topics: []
+  topics: [NET-040, NET-042]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/WX002.md
@@ -39,7 +40,7 @@
   file: sources/zhihu/AIMD CUBIC 在实际网络有效的原因 - 知乎.pdf
   page_count: 4
   sha256: 32c78daeca1bf37bd253c9c0291a0b63d2f65f66e22cba51de52b2c620f9fb6b
-  topics: []
+  topics: [NET-020, NET-021, NET-022, NET-042]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH001.md
@@ -52,7 +53,7 @@
   file: sources/zhihu/DCN 与 WAN 的不同优化目标 - 知乎.pdf
   page_count: 4
   sha256: 295ae614b383163cb9a880421aa402278b2fb21c77effc03325cbe568c3c68a4
-  topics: []
+  topics: [NET-009]
   extraction_status: completed
   review_status: pending
   url_evidence: ZH031 PDF 第 1 页的同名链接
@@ -66,7 +67,7 @@
   file: sources/zhihu/RDMA 网络的 QoS：队列、无损传输与拥塞控制 - 知乎.pdf
   page_count: 6
   sha256: a84868631d6864a0983bfc20275be750bafa6914d1ef890d800f2dc84a15eb9a
-  topics: []
+  topics: [NET-042]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH003.md
@@ -79,7 +80,7 @@
   file: sources/zhihu/RDMA有损网络（Lossy）和选择性重传 - 知乎.pdf
   page_count: 12
   sha256: 72b33d08e68714de6711e101d723db1e1654d98254b1deb82edacfcaa6f0b393
-  topics: []
+  topics: [NET-040, NET-041, NET-042]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH004.md
@@ -91,7 +92,7 @@
   file: sources/zhihu/TCP_IP 到 Torus 街坊的重构 - 知乎.pdf
   page_count: 6
   sha256: d403af2fae83300def2abc8753ac7440efc9d6f4d6d7f01492fc916b092479a2
-  topics: []
+  topics: [NET-047]
   extraction_status: completed
   review_status: pending
   url_evidence: ZH010 PDF 第 3 页的同名链接
@@ -105,7 +106,7 @@
   file: sources/zhihu/为什么 Google 最后放弃了 TCP？ - 知乎.pdf
   page_count: 6
   sha256: 66c973a3594ff0ccf24a28c70de6f074c9bf507fe5ed56f708fd22319caf735d
-  topics: []
+  topics: [NET-051]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH006.md
@@ -118,7 +119,7 @@
   file: sources/zhihu/为什么 TCP_IP 端到端极致优化毫无意义 - 知乎.pdf
   page_count: 6
   sha256: 6346c6709a93371fff4d3d822e63bfddff5b7d40d6a2ec37cd4e8c0e517a03f7
-  topics: []
+  topics: [NET-030, NET-050]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH007.md
@@ -131,7 +132,7 @@
   file: sources/zhihu/为什么新增网络路径反而引入额外时延 - 知乎.pdf
   page_count: 3
   sha256: 456c7fb83df826983b795cd8c1d9acbe34ea68d183a93de1ca4d26f779825ce9
-  topics: []
+  topics: [NET-007]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH008.md
@@ -144,7 +145,7 @@
   file: sources/zhihu/为什么高速网络更怕抖动 - 知乎.pdf
   page_count: 3
   sha256: 509cd4edd6fea4bbeb835845e9453185f33cc126dc1582dd4ae12ddce31696e7
-  topics: []
+  topics: [NET-011, NET-029]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH009.md
@@ -156,7 +157,7 @@
   file: sources/zhihu/也谈谈字节的 veRoCE - 知乎.pdf
   page_count: 5
   sha256: 1446b473ea93ca8145ce76f47c8cc97720c6724f380a7f83382f5f5127020afe
-  topics: []
+  topics: [NET-040, NET-042, NET-043, NET-047]
   extraction_status: completed
   review_status: pending
   author_url: https://www.zhihu.com/people/Cornelius-Scipio
@@ -170,7 +171,7 @@
   file: sources/zhihu/互联网“拥堵税”：拥塞暴露机制和审计 - 知乎.pdf
   page_count: 4
   sha256: 9f26fa0574fc8a63c764c09841dff037ead6e2d362164158a05d68984f429172
-  topics: []
+  topics: [NET-052]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH011.md
@@ -183,7 +184,7 @@
   file: sources/zhihu/互联网理论模型与现实之间的错配 - 知乎.pdf
   page_count: 2
   sha256: 6e55decbc3dcaf67f303699c748e77c61bc7540100a21df02f1bef30e85f5571
-  topics: []
+  topics: [NET-030, NET-050]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH012.md
@@ -196,7 +197,7 @@
   file: sources/zhihu/从 _BBR 已死_ 看维持互联网可用性和稳定性的负反馈 - 知乎.pdf
   page_count: 5
   sha256: 920173ec75bf1d8c4b41570663183c256b861900a92eca51889f63339357088e
-  topics: []
+  topics: [NET-026, NET-028]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH013.md
@@ -208,7 +209,7 @@
   file: sources/zhihu/从扩张性看 AWS RNG 为何优于传统胖树 - 知乎.pdf
   page_count: 4
   sha256: 57e4a2a820231a465f4e26a7ae0feff2d8743151d6f9708f66c302fb8a287bbe
-  topics: []
+  topics: [NET-045, NET-046]
   extraction_status: completed
   review_status: pending
   url_evidence: ZH028 PDF 第 1 页的同名链接
@@ -223,7 +224,7 @@
   file: sources/zhihu/从重尾到截断流量模型的演进 - 知乎.pdf
   page_count: 2
   sha256: 5b111b183415d379f8f20d352d94a37083fe04f084ef5559f7de7106bc7437bd
-  topics: []
+  topics: [NET-030]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH015.md
@@ -236,7 +237,7 @@
   file: sources/zhihu/低时延 AIMD 拥塞控制 - 知乎.pdf
   page_count: 2
   sha256: 9293335a4f1fd069eac164afd1479fbc43bb3ee52929ca2c444cbfd80ab3c077
-  topics: []
+  topics: [NET-023]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH016.md
@@ -249,7 +250,7 @@
   file: sources/zhihu/信号权重和流分类的对数规律 - 知乎.pdf
   page_count: 2
   sha256: 52b48f1684f3418eb5c2d22d2dae55a8c4f1730e1cfe9d3d0a956c14ddf10bfc
-  topics: []
+  topics: [NET-031]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH017.md
@@ -262,7 +263,7 @@
   file: sources/zhihu/堵车时，最前面的车在干什么 - 知乎.pdf
   page_count: 3
   sha256: 77ce4a7d392b350964de4f6d03ce52605cfc6086a86732d0e362d4f749cebdfa
-  topics: []
+  topics: [NET-032]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH018.md
@@ -275,7 +276,7 @@
   file: sources/zhihu/多数人并不懂带宽 - 知乎.pdf
   page_count: 3
   sha256: 1c5e130ca840a40cc5e4239e2cc3294acc6d007d89f04cebdab59bb6a7d59770
-  topics: []
+  topics: [NET-009]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH019.md
@@ -288,7 +289,7 @@
   file: sources/zhihu/多路径聚合效率的统计理论 - 知乎.pdf
   page_count: 5
   sha256: 84b4ae0d0bd3cd12f7dcee073b27b11af1410ea5eecd8be3667fc348e626a30b
-  topics: []
+  topics: [NET-006]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH020.md
@@ -301,7 +302,7 @@
   file: sources/zhihu/实现一个松弛的传输层对抗不确定 - 知乎.pdf
   page_count: 5
   sha256: 984afedae209a48c6106df268e20d124451d98af1031c94eae48db5e0a06737d
-  topics: []
+  topics: [NET-056]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH021.md
@@ -314,7 +315,7 @@
   file: sources/zhihu/带宽和延迟间的转换 - 知乎.pdf
   page_count: 1
   sha256: 8551accab6b2fe61b29e20d285bb767d67f38ca115c0316e3c42693a0d277b80
-  topics: []
+  topics: [NET-010]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH022.md
@@ -327,7 +328,7 @@
   file: sources/zhihu/带宽，时延，抖动的不可能三角 - 知乎.pdf
   page_count: 3
   sha256: 2386970a20de4b2d1bbb67b0d45b1c0f8f5545b5dcaecc472f3846d1253bf5b1
-  topics: []
+  topics: [NET-009, NET-011]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH023.md
@@ -339,7 +340,7 @@
   file: sources/zhihu/把确定性交给统计-浅析 AWS RNG - 知乎.pdf
   page_count: 5
   sha256: 3fe8bee05d52142079650da037ded4c1d6a826d79ba97149c824436f159daed0
-  topics: []
+  topics: [NET-046]
   extraction_status: completed
   review_status: pending
   url_evidence: ZH028 PDF 第 1 页的同名链接
@@ -353,7 +354,7 @@
   file: sources/zhihu/最大流最小割视角下的平坦随机网络 - 知乎.pdf
   page_count: 4
   sha256: e9ae8c91f964420c066c18325687e9593349cc5bb06fa15f7819376ab3115987
-  topics: []
+  topics: [NET-045, NET-046]
   extraction_status: completed
   review_status: pending
   url_evidence: ZH028 PDF 第 1 页的同名链接
@@ -368,7 +369,7 @@
   file: sources/zhihu/正确适配互联网理论模型 - 知乎.pdf
   page_count: 2
   sha256: 62f12a99f122d78f647e6e887a8a77f9d46ef144593623b1a6eb77c37fac78db
-  topics: []
+  topics: [NET-007, NET-031]
   extraction_status: completed
   review_status: pending
   url_evidence: ZH015 PDF 第 2 页的同名链接
@@ -382,7 +383,7 @@
   file: sources/zhihu/真实网络流量的自相似本质 - 知乎.pdf
   page_count: 3
   sha256: 7e53705c0f2986e61c35e9488af7aee8d2445fcb08edf460ea44a9f25df98f5e
-  topics: []
+  topics: [NET-030]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH027.md
@@ -394,7 +395,7 @@
   file: sources/zhihu/科斯定理与平坦随机网络的自然秩序 - 知乎.pdf
   page_count: 3
   sha256: b4b3aca0bc7bf57824758aabfe5e3e824772a8f7e337c6efe3ad9e30d200cf9f
-  topics: []
+  topics: [NET-046]
   extraction_status: completed
   review_status: pending
   author_url: https://www.zhihu.com/people/Cornelius-Scipio
@@ -408,7 +409,7 @@
   file: sources/zhihu/统一 loss-based 和 delay-based 的拥塞控制 - 知乎.pdf
   page_count: 2
   sha256: 645d2f0624532d41eff4feddfd31aafec1541891dbd16647230f61c826b21b9f
-  topics: []
+  topics: [NET-013, NET-034]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH029.md
@@ -421,7 +422,7 @@
   file: sources/zhihu/网络优化的对偶理论和公平性 - 知乎.pdf
   page_count: 5
   sha256: 3aeee50e1b2dfe002ebb56d6a5c3385991aac618619ed7e19b21fabf36936bca
-  topics: []
+  topics: [NET-019, NET-021]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH030.md
@@ -434,7 +435,7 @@
   file: sources/zhihu/网络优化的第一性原理：降低各阶矩 - 知乎.pdf
   page_count: 4
   sha256: da9dc4b61e255343ba3e532a2b8ada2d0c39198593d4965547374e3b4dfe5070
-  topics: []
+  topics: [NET-011, NET-030, NET-042]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH031.md
@@ -447,7 +448,7 @@
   file: sources/zhihu/网络优化，还是降低各阶矩 - 知乎.pdf
   page_count: 2
   sha256: 3e3fc3b98718c2c5c8051d3ace0d637a7f5d7a7be1bbc8ab4f3573018a6b6ca9
-  topics: []
+  topics: [NET-011, NET-053]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH032.md
@@ -460,7 +461,7 @@
   file: sources/zhihu/网络传输的自限稳定性 - 知乎.pdf
   page_count: 2
   sha256: 5c762e1c5aa8771ae80bcceff62d39c39b5eea5d50b81635aa4e22786be1fcc5
-  topics: []
+  topics: [NET-031]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH033.md
@@ -473,7 +474,7 @@
   file: sources/zhihu/网络可用性，扩展性，性能的统计本质 - 知乎.pdf
   page_count: 5
   sha256: ed3b1573a0447851d0f9afec29b0eb2272f53d3fea674b9b0120c399623aa6d6
-  topics: []
+  topics: [NET-011, NET-029, NET-030]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH034.md
@@ -486,7 +487,7 @@
   file: sources/zhihu/网络带宽霸权的终结 - 知乎.pdf
   page_count: 3
   sha256: 522c5d8b4e5bc0bcba02ef71a29b0e04ae045d1234988754ac7ade33235ef5a3
-  topics: []
+  topics: [NET-001, NET-055, NET-056]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH035.md
@@ -499,7 +500,7 @@
   file: sources/zhihu/网络的时延抖动 - 知乎.pdf
   page_count: 1
   sha256: 8faf95e091a60abf9ee52d0f48a62556c724005473dfe6f868df557c758536ea
-  topics: []
+  topics: [NET-009, NET-014]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH036.md
@@ -512,7 +513,7 @@
   file: sources/zhihu/网络的稳定收敛先于性能 - 知乎.pdf
   page_count: 10
   sha256: 153f3b8e75b77c9ac40c06409917a8f6769d9896cb6a02d2fbbd3d4f94e4345a
-  topics: []
+  topics: [NET-019, NET-020, NET-024]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH037.md
@@ -525,7 +526,7 @@
   file: sources/zhihu/网络终成屎山 - 知乎.pdf
   page_count: 4
   sha256: 8f7d291df44f5d2868fcca376fe8e1ff77a33bffef9f35b44ae8173c434e76a7
-  topics: []
+  topics: [NET-051]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH038.md
@@ -538,7 +539,7 @@
   file: sources/zhihu/网络长尾延时的重尾本质 - 知乎.pdf
   page_count: 3
   sha256: 7457be27a03b9a3a914a97fb21a0d78aff2606d92c16ddc3dad89d422f17c41b
-  topics: []
+  topics: [NET-030]
   extraction_status: completed
   review_status: pending
   url_evidence: ZH027 PDF 第 1 页的同名链接
@@ -552,7 +553,7 @@
   file: sources/zhihu/重新发现 TCP CUBIC 和谐之美 - 知乎.pdf
   page_count: 4
   sha256: e8c3548caee903c04acf5a613ab042bd880d353055c4eee0c1ec76833f8ae199
-  topics: []
+  topics: [NET-021, NET-022]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH040.md
@@ -565,7 +566,7 @@
   file: sources/zhihu/降低时延与抖动：软件硬化与不确定性管理 - 知乎.pdf
   page_count: 5
   sha256: 71fce97738ec34cf41b9ca8e731cdf7c4dc1bc6de3c82e5decc1fed166fb381a
-  topics: []
+  topics: [NET-043, NET-053]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH041.md
@@ -577,7 +578,7 @@
   file: sources/zhihu/BBR 的 buffer 动力学观感 - 知乎.pdf
   page_count: 7
   sha256: ac8555580ec86b09b78d8bd07923ffd3af2cdf6fbbe75329adf73599fb87786b
-  topics: []
+  topics: [NET-027]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH042.md
@@ -589,7 +590,7 @@
   file: sources/zhihu/Linux Kernel TCP 终于移除了 RFC6675 - 知乎.pdf
   page_count: 4
   sha256: f6350aee3fe0876134db15ee7b01d58bb51aac5d5566465126714c4849c1dba2
-  topics: []
+  topics: [NET-035]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH043.md
@@ -602,7 +603,7 @@
   file: sources/zhihu/Linux 内核 TCP 性能真的很差吗？ - 知乎.pdf
   page_count: 8
   sha256: 07fb614d79aea2f40eb770c2a42429cdf7db22ac208411681c03523648524186
-  topics: []
+  topics: [NET-001, NET-053]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH044.md
@@ -615,7 +616,7 @@
   file: sources/zhihu/MPTCP DSS-Checksum 对吞吐的影响 - 知乎.pdf
   page_count: 2
   sha256: 1831183d1369d36afbeaa052da5378b8792770c15753ecb0799d72786bc0d44b
-  topics: []
+  topics: [NET-004, NET-051]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH045.md
@@ -627,7 +628,7 @@
   file: sources/zhihu/MPTCP 吞吐聚合的神奇方法 - 知乎.pdf
   page_count: 3
   sha256: 1d8b3abadcf115fbfbaf18e3c019a4bdf6848cba3c2d15e44eeb895f4dcb7b0c
-  topics: []
+  topics: [NET-001, NET-002]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH046.md
@@ -639,7 +640,7 @@
   file: sources/zhihu/MPTCP 聚合吞吐 - 知乎.pdf
   page_count: 2
   sha256: 9c21bb6c334e03758ea9db331435b092852f7a74ea9e9d5e7278d85ed94b1a91
-  topics: []
+  topics: [NET-001, NET-002]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH047.md
@@ -651,7 +652,7 @@
   file: sources/zhihu/TCP RTO 与丢包检测 - 知乎.pdf
   page_count: 5
   sha256: 84150828af032667c2eb4f36cae004470b5771744677a73daadc62536571f976
-  topics: []
+  topics: [NET-034, NET-035]
   extraction_status: completed
   review_status: pending
   url_evidence: ZH043 PDF 第 1 页的同名链接
@@ -665,7 +666,7 @@
   file: sources/zhihu/TCP 重传的简化与 Reno 兼容性之辩 - 知乎.pdf
   page_count: 2
   sha256: 08436a6ac8f2f90dc9393711e37cdb826abe02bce20b5bf22336d42394e54434
-  topics: []
+  topics: [NET-035]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH049.md
@@ -677,7 +678,7 @@
   file: sources/zhihu/TCP_IP 与高速网络 - 知乎.pdf
   page_count: 3
   sha256: 937c4f9569f8d68ebccb58e41ff15cfbc629725dad7bc75266378352a98c6186
-  topics: []
+  topics: [NET-048]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH050.md
@@ -689,7 +690,7 @@
   file: sources/zhihu/scale up 不能优化 TCP 聚合性能 - 知乎.pdf
   page_count: 7
   sha256: 3bdffefd83aab0a6a1c4cb162cc5bee6e217c6893a90c1e8329c0c8b4498209f
-  topics: []
+  topics: [NET-001]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH051.md
@@ -702,7 +703,7 @@
   file: sources/zhihu/tun_tap 转发性能优化 - 知乎.pdf
   page_count: 10
   sha256: 3160f66a811f9d084c55886a7422e7cc9fe7dccb384ac2efdcc3119a0d2e24a4
-  topics: []
+  topics: [NET-054]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH052.md
@@ -715,7 +716,7 @@
   file: sources/zhihu/主宰 TCP AIMD 的中心极限定理 - 知乎.pdf
   page_count: 4
   sha256: 0ba04d2c3970000a00f54561b0b99cae660562ca9ed28fdfce2cf2b28a8e5b25
-  topics: []
+  topics: [NET-020, NET-029]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH053.md
@@ -727,7 +728,7 @@
   file: sources/zhihu/乐观并发_ TCP 与编程实践 - 知乎.pdf
   page_count: 4
   sha256: d02493caf6eb035c1f8a3ef4abbbf72c07e14a51c27f9dc0689e5036118e6304
-  topics: []
+  topics: [NET-038]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH054.md
@@ -739,7 +740,7 @@
   file: sources/zhihu/仅做传输层拥塞控制就够了吗_ - 知乎.pdf
   page_count: 2
   sha256: 5ee85fff8bbe3ea94bd95aa399a63257a628534c677f5eee12d7a360d9645bb6
-  topics: []
+  topics: [NET-015]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH055.md
@@ -752,7 +753,7 @@
   file: sources/zhihu/从 IP over 鸽子到 TCP 的适应性 - 知乎.pdf
   page_count: 4
   sha256: ff777085d30df41107436759bc4a9adb557539f6d0baa8dd66ca9268d8c1c591
-  topics: []
+  topics: [NET-034, NET-038]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH056.md
@@ -765,7 +766,7 @@
   file: sources/zhihu/从单核到多核系统的网络传输 - 知乎.pdf
   page_count: 3
   sha256: 010de32fbe8d6f0cc5636821c4e4f95d9be841bf5f134035e6474f83f30905c7
-  topics: []
+  topics: [NET-005, NET-053, NET-055]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH057.md
@@ -777,7 +778,7 @@
   file: sources/zhihu/从电路交换，分组交换到带宽交换 - 知乎.pdf
   page_count: 3
   sha256: 56700c24b2e6681cbf69eac28b6b2d33002b36c30dcfebcfe17283a37ab80ce5
-  topics: []
+  topics: [NET-048]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH058.md
@@ -790,7 +791,7 @@
   file: sources/zhihu/多路径传输(比如 MPTCP)对性能的意义 - 知乎.pdf
   page_count: 4
   sha256: 054633989234ece6b5badb74f6d389671f325dc27cbd97ab6e2dfc14eea42405
-  topics: []
+  topics: [NET-001, NET-002, NET-004, NET-005]
   extraction_status: completed
   review_status: pending
   url_evidence: ZH061 PDF 第 1 页的同名链接
@@ -803,7 +804,7 @@
   file: sources/zhihu/多路径传输(比如 MPTCP)控制实时突发 - 知乎.pdf
   page_count: 2
   sha256: c901f5c7f85b88d2b3a0be7b3216e2a5fb4dccdf7d9e889c7aa750d727303ae4
-  topics: []
+  topics: [NET-002, NET-026]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH060.md
@@ -815,7 +816,7 @@
   file: sources/zhihu/多路径可靠传输协议(比如 MPTCP)为什么低效 - 知乎.pdf
   page_count: 7
   sha256: 934d852482c637c9f4dd15c18ccdd03d33e471c1f5bedfbf4085614be988a634
-  topics: []
+  topics: [NET-001, NET-003]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH061.md
@@ -828,7 +829,7 @@
   file: sources/zhihu/少即是多：从 MPTCP 看优化干预的边界 - 知乎.pdf
   page_count: 2
   sha256: 383bcb840ec61e2e8f97f3d754b174e1fd57a922620d51c9ec8385fb26b71d5b
-  topics: []
+  topics: [NET-001, NET-002]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH062.md
@@ -840,7 +841,7 @@
   file: sources/zhihu/广域网多路径传输 - 知乎.pdf
   page_count: 1
   sha256: 201357ffaa868201ceedd7cf2d74b482bad091db6a884548275e8542d506cb15
-  topics: []
+  topics: [NET-001, NET-029]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH063.md
@@ -852,7 +853,7 @@
   file: sources/zhihu/摩尔定律与并行多路径传输 - 知乎.pdf
   page_count: 4
   sha256: 1d60ca8e6bf7c37ad0cf4fc6b1c0882b8a15cb2029632c2077548a88d29903fc
-  topics: []
+  topics: [NET-008, NET-010, NET-029]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH064.md
@@ -865,7 +866,7 @@
   file: sources/zhihu/无懈可击的 TCP AIMD - 知乎.pdf
   page_count: 4
   sha256: fc13ccb93def0152c80f4f3557b4f5c45db46d5e01ec261156f468cfdd031afc
-  topics: []
+  topics: [NET-021, NET-029]
   extraction_status: completed
   review_status: pending
   url_evidence: ZH054 PDF 第 1 页的同名链接
@@ -878,7 +879,7 @@
   file: sources/zhihu/避不开的数据拷贝(2) - 知乎.pdf
   page_count: 5
   sha256: 5bd7c71d53dc0b0ffc32af4d22b3119ef347dd1c44af33ec8f25883cbd2bdd1a
-  topics: []
+  topics: [NET-053, NET-054]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH066.md
@@ -890,7 +891,7 @@
   file: sources/zhihu/难以超越的 TCP AIMD - 知乎.pdf
   page_count: 2
   sha256: 8459d6ad7922960e5910bf89ccb89e0a04e629c8583d8c3dd95a4dbab98b7486
-  topics: []
+  topics: [NET-020, NET-021, NET-033]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH067.md
@@ -903,7 +904,7 @@
   file: sources/zhihu/高速多路径传输之始末 - 知乎.pdf
   page_count: 6
   sha256: 4504deda6e950fa3885d706aedf72af2745421aaa76b2888f856b57879d63d63
-  topics: []
+  topics: [NET-008]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH068.md
@@ -915,7 +916,7 @@
   file: sources/papers/Flow_Control_Power_is_Nondecentralizable.pdf
   page_count: 6
   sha256: 7b720411fc681baad7d9ae8f2b4737ef97b9f5b39f6f816f56951e00be337d2c
-  topics: []
+  topics: [NET-016, NET-018, NET-033]
   extraction_status: completed
   review_status: pending
   author_evidence: 本 PDF 第 1 页署名
@@ -929,7 +930,7 @@
   file: sources/papers/Internet Congestion Control Using the Power Metric-Keep the Pipe Just Full, But No Fuller July 2018.pdf
   page_count: 32
   sha256: 9e1fbd9485d3772b045c2d0311283dd73707420e482d184028b96827b5686a22
-  topics: []
+  topics: [NET-016, NET-017, NET-018, NET-026, NET-027]
   extraction_status: completed
   review_status: pending
   author_evidence: 本 PDF 第 1 页署名
@@ -943,7 +944,7 @@
   file: sources/zhihu/BBR 与 AIMD 共存公平性探究 - 知乎.pdf
   page_count: 6
   sha256: fac6493fc93a5fd4abb0411d285371bd9928519f9203c6c12fed6059f1f80229
-  topics: []
+  topics: [NET-027]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH069.md
@@ -956,7 +957,7 @@
   file: sources/zhihu/BBR 为什么没有替代 CUBIC 成为 Linux 内核缺省算法 - 知乎.pdf
   page_count: 4
   sha256: 0ae97eed7ba2c63a500f063ef5f9a86a6821db14ebdc9a2a6bcc72c5381a9856
-  topics: []
+  topics: [NET-026]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH070.md
@@ -969,7 +970,7 @@
   file: sources/zhihu/BBR 和 CUBIC 对长肥管道的不同反应 - 知乎.pdf
   page_count: 8
   sha256: 55982819b56ab2f7536233b4cc68516fae70d988afbfa9f03550380e86c7e71e
-  topics: []
+  topics: [NET-021, NET-027]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH071.md
@@ -982,7 +983,7 @@
   file: sources/zhihu/BBR 对 buffer 的侵占 - 知乎.pdf
   page_count: 5
   sha256: 6643558f66b96b4a7468a4382930141521a6eef01c3bb074e648aa2e69b7854a
-  topics: []
+  topics: [NET-026, NET-027]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH072.md
@@ -994,7 +995,7 @@
   file: sources/zhihu/BBRv2，v3 吞吐为什么不如 BBRv1 - 知乎.pdf
   page_count: 4
   sha256: 737af368fd04a4f09f07b15e013d365344824fe73b114d050d611aa9ebe49c99
-  topics: []
+  topics: [NET-026]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH073.md
@@ -1007,7 +1008,7 @@
   file: sources/zhihu/Delay-Based 拥塞控制算法 - 知乎.pdf
   page_count: 4
   sha256: 85313147f381338b18c0fbef911130314271d554e09417a9af400f6d7505f4ed
-  topics: []
+  topics: [NET-018]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH074.md
@@ -1019,7 +1020,7 @@
   file: sources/zhihu/Linux kernel 协议栈与高速网络 - 知乎.pdf
   page_count: 4
   sha256: 00003d50a6f42556ad9688bc29c437f0ffc9c35817a91d5cccb1dc4da86360b7
-  topics: []
+  topics: [NET-053]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH075.md
@@ -1032,7 +1033,7 @@
   file: sources/zhihu/MPTCP 的吞吐困局 - 知乎.pdf
   page_count: 5
   sha256: 8e6a54e269c0fb47f5033e0284b91832b1f5efa620f7490fae4072d4bcbbbfb9
-  topics: []
+  topics: [NET-002, NET-003, NET-004, NET-005]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH076.md
@@ -1044,7 +1045,7 @@
   file: sources/zhihu/PFC(Priority-based Flow Control) 的 100 种优化方法 - 知乎.pdf
   page_count: 3
   sha256: a1bbfcecea2a16389db4387501a1fe8f7b4de86bcb5a972a03fe938f01f76dcd
-  topics: []
+  topics: [NET-042]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH077.md
@@ -1057,7 +1058,7 @@
   file: sources/zhihu/RFC6937 PRR 的兑换细节 - 知乎.pdf
   page_count: 3
   sha256: 8b63fedfac8d12ea1c4260e56535bdad6b2cc9497477643322025fe29d54ecb7
-  topics: []
+  topics: [NET-036]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH078.md
@@ -1069,7 +1070,7 @@
   file: sources/zhihu/Scalable TCP 如何优化长肥管道 - 知乎.pdf
   page_count: 5
   sha256: 0b3ce6c796683140f2b1fcd7a880f65508147ae1eef2c884b65de590f9b9e07e
-  topics: []
+  topics: [NET-021]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH079.md
@@ -1081,7 +1082,7 @@
   file: sources/zhihu/TCP TIME-WAIT 状态为什么要坚持 2MSL - 知乎.pdf
   page_count: 2
   sha256: 25e511e68c98294b728a5da14659be16f35f045d7c78bceacd8f6329e839db3f
-  topics: []
+  topics: [NET-037]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH080.md
@@ -1093,7 +1094,7 @@
   file: sources/zhihu/TCP 与 UDP 如何互通 - 知乎.pdf
   page_count: 4
   sha256: 6bde127172764fed07b94fdb3a9b7248524c444dc32dba2e8b25fcf864f51c3b
-  topics: []
+  topics: [NET-038]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH081.md
@@ -1105,7 +1106,7 @@
   file: sources/zhihu/TCP 演进之路：软硬件跷跷板与新征程 - 知乎.pdf
   page_count: 3
   sha256: 074626bcdfa103d47365b60aaaf66e42fedadaafb8426fcdb955f3ef55c15320
-  topics: []
+  topics: [NET-051, NET-053, NET-055]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH082.md
@@ -1118,7 +1119,7 @@
   file: sources/zhihu/TCP 疑难杂症解析(2023年更新) - 知乎.pdf
   page_count: 9
   sha256: d9b9b14e6a40838da02e4bd5ccd81dd91db869b37e23979cdf649ddb877653ac
-  topics: []
+  topics: [NET-034, NET-035, NET-037, NET-038, NET-055]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH083.md
@@ -1131,7 +1132,7 @@
   file: sources/zhihu/TCP 的自然律 - 知乎.pdf
   page_count: 5
   sha256: 39726d8712dd612c1dabfc31039a4c99850283a4ad165825c977a3f81d6811ab
-  topics: []
+  topics: [NET-021, NET-027]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH084.md
@@ -1143,7 +1144,7 @@
   file: sources/zhihu/TCP 真的不合时宜了吗 - 知乎.pdf
   page_count: 4
   sha256: 3febd92dac55d2775b021b874006913ad0c311837775d554dc747fa508cfd5b6
-  topics: []
+  topics: [NET-051, NET-055]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH085.md
@@ -1155,7 +1156,7 @@
   file: sources/zhihu/TCP 端口号为何位于首部前四个字节？协议设计的智慧与启示 - 知乎.pdf
   page_count: 2
   sha256: 1930d0b78ed6b7fa7ddeea94ffb51c411971397ef78bcb9b380f3b9776d5b180
-  topics: []
+  topics: [NET-038]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH086.md
@@ -1167,7 +1168,7 @@
   file: sources/zhihu/TSN 时隙调度思辨：从广域网症结到网络中立权衡 - 知乎.pdf
   page_count: 2
   sha256: 665125c68acd82769e153ebf7b5a2c8ff70e8f1e6dce88b1d7c6ffc69b2b334e
-  topics: []
+  topics: [NET-049]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH087.md
@@ -1180,7 +1181,7 @@
   file: sources/zhihu/UDP 比 TCP 更快吗？ - 知乎.pdf
   page_count: 2
   sha256: a98d1f4c5c602c3ed3e16da5a23f4a35ebb958c8dfe08d850fc3bd0bf67f2401
-  topics: []
+  topics: [NET-055]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH088.md
@@ -1192,7 +1193,7 @@
   file: sources/zhihu/VJ 对 SRTT_RTO 公式参数的推导 - 知乎.pdf
   page_count: 3
   sha256: df1a8d2c7df88415e5b82b4958ca9b587266a0b35c0e777591a0021d9eb36d7a
-  topics: []
+  topics: [NET-034]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH089.md
@@ -1204,7 +1205,7 @@
   file: sources/zhihu/Yet another PFC(新样式 PFC) - 知乎.pdf
   page_count: 3
   sha256: 4028720541caa54fc4370de2cc7aeb9509920ea3d22c79e062d667989e003ad2
-  topics: []
+  topics: [NET-042]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH090.md
@@ -1216,7 +1217,7 @@
   file: sources/zhihu/aimd，bbr，inflt 守恒的收敛相图总结 - 知乎.pdf
   page_count: 1
   sha256: 6ce18a0afe6ed4e94a03c6aa8b7aea72656b0befcf27ef10f850ebac98dfcd6d
-  topics: []
+  topics: [NET-020, NET-023, NET-027]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH091.md
@@ -1228,7 +1229,7 @@
   file: sources/zhihu/dctcp 比 reno，cubic 好在哪 - 知乎.pdf
   page_count: 3
   sha256: ef6be011d18a09c5a436181c6f0e04f924afa1c190d0add1bec0411912b7a9ed
-  topics: []
+  topics: [NET-028]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH092.md
@@ -1240,7 +1241,7 @@
   file: sources/zhihu/keep the pipe Just full But no fuller - BBR 与尘封 40 年的求索 - 知乎.pdf
   page_count: 14
   sha256: 59d50eb265c0b81860282416b85a38831765ca9b59595749e034f0bddd46e342
-  topics: []
+  topics: [NET-016, NET-017, NET-018]
   extraction_status: completed
   review_status: pending
   author_evidence: 本 PDF 第 14 页评论中的作者标记
@@ -1253,7 +1254,7 @@
   file: sources/zhihu/kleinrock's optimal point 辩证考 - 知乎.pdf
   page_count: 5
   sha256: 5f04ae259c7564b73da685726bab4a38b86171d3a2bfc3e4f7cd7dbc77322051
-  topics: []
+  topics: [NET-016, NET-018]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH094.md
@@ -1266,7 +1267,7 @@
   file: sources/zhihu/mimd 公平收敛在相图中的细节 - 知乎.pdf
   page_count: 2
   sha256: c8d386ea34db1f1185d76c309fbe3a6be69ccc0502e8347d8bc6f97fcea86cdd
-  topics: []
+  topics: [NET-020, NET-027]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH095.md
@@ -1278,7 +1279,7 @@
   file: sources/zhihu/tcp inflight 守恒拥塞控制(tcp_ccr)的正确性 - 知乎.pdf
   page_count: 3
   sha256: 3030452206adb4a05172fe1c9a469496b241520994415d1a7eb0c370e1624717
-  topics: []
+  topics: [NET-023]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH096.md
@@ -1290,7 +1291,7 @@
   file: sources/zhihu/“小坝” 策略：始发站 buffer 控制与优化 - 知乎.pdf
   page_count: 4
   sha256: 1f08c76b1368103b16dd0a3d256c97ed8b9173a0a78f0210955ac101dd6a9059
-  topics: []
+  topics: [NET-010, NET-014]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH097.md
@@ -1302,7 +1303,7 @@
   file: sources/zhihu/为什么 buffer 越大传输效率越低 - 知乎.pdf
   page_count: 3
   sha256: 94f3089b91bcd7dc5499296ce38d76193ccdeca26d05d8bb7a00e658c50991e5
-  topics: []
+  topics: [NET-012]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH098.md
@@ -1314,7 +1315,7 @@
   file: sources/zhihu/云数据中心传输的出路 - 知乎.pdf
   page_count: 3
   sha256: 18fa72f30db5b6d82f1115445346640cb2110e892f7156092758e8ded7477212
-  topics: []
+  topics: [NET-043]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH099.md
@@ -1326,7 +1327,7 @@
   file: sources/zhihu/从边际效益递减看 buffer 中挤占带宽 - 知乎.pdf
   page_count: 3
   sha256: 62f6f5ee45582cad03726ab378e653b1df54d04d1403a97722dc032d29fb08a4
-  topics: []
+  topics: [NET-012]
   extraction_status: completed
   review_status: pending
   url_evidence: ZH098 PDF 第 1 页的同名链接
@@ -1339,7 +1340,7 @@
   file: sources/zhihu/从阻抗匹配看拥塞控制 - 知乎.pdf
   page_count: 4
   sha256: 7d083525ed5c6d47c8f087e0ee91c56dff545c15fb413e803bbc9e38e19259ab
-  topics: []
+  topics: [NET-016]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH101.md
@@ -1351,7 +1352,7 @@
   file: sources/zhihu/传输质量评价体系简介 - 知乎.pdf
   page_count: 6
   sha256: f779bf5ecb230b1f43b5f1648be3c86a6a7da0f4b843cc04d1d78ea1606ce7b4
-  topics: []
+  topics: [NET-013]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH102.md
@@ -1363,7 +1364,7 @@
   file: sources/zhihu/再看 MPTCP 时的思考 - 知乎.pdf
   page_count: 6
   sha256: 481940e653f74c39fc3a7f4a6815254d84b45e8af7912b77f1022fb3b04cb1dd
-  topics: []
+  topics: [NET-002, NET-004, NET-005]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH103.md
@@ -1375,7 +1376,7 @@
   file: sources/zhihu/再谈数据中心网络传输 - 知乎.pdf
   page_count: 4
   sha256: 501f8804aad991c2612bf12b2dd63559d28cc0e688d265e5993d2f898d121161
-  topics: []
+  topics: [NET-043]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH104.md
@@ -1387,7 +1388,7 @@
   file: sources/zhihu/在数据中心网络中隔离大象流 - 知乎.pdf
   page_count: 3
   sha256: 271c91f6fdae9f1f15c9c058fbc9621eff7a46fc9e5ac51019233729996b33f8
-  topics: []
+  topics: [NET-043]
   extraction_status: completed
   review_status: pending
   url_evidence: ZH039 PDF 第 3 页的同名链接
@@ -1400,7 +1401,7 @@
   file: sources/zhihu/多路径 TCP 调度的另一面 - 知乎.pdf
   page_count: 5
   sha256: 33fa2670686aa876e0e160f18b1a8452d04b2144d7a542a24deeff8b81e97488
-  topics: []
+  topics: [NET-001, NET-002, NET-003, NET-004, NET-005]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH106.md
@@ -1413,7 +1414,7 @@
   file: sources/zhihu/大历史下的 tcp：忘了 3 次重复确认的快速重传吧 - 知乎.pdf
   page_count: 3
   sha256: 604d134ea664527f095fd2c9964ddeebc4e735cf0088dd56122abadc96a0f577
-  topics: []
+  topics: [NET-035]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH107.md
@@ -1425,7 +1426,7 @@
   file: sources/zhihu/引入一个链路指数指导拥塞控制 - 知乎.pdf
   page_count: 4
   sha256: d4769be9fc9ce39a46e2391dd964d6e1a3c89f2fa6013ec38a77627b621ced78
-  topics: []
+  topics: [NET-013]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH108.md
@@ -1437,7 +1438,7 @@
   file: sources/zhihu/弱网(不限于 Wi-Fi)环境的传输优化分析 - 知乎.pdf
   page_count: 6
   sha256: e4cc8750197b22c67da6d72004bac5e691676b11c1c271536ed8d1aef52101e0
-  topics: []
+  topics: [NET-044]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH109.md
@@ -1450,7 +1451,7 @@
   file: sources/zhihu/当 HTTP 抛弃 TCP 和 QUIC - 知乎.pdf
   page_count: 5
   sha256: 02ee8a595d247dc6ec8dc62fe830afbc365122c66d94a9d55a731f9ce35766ae
-  topics: []
+  topics: [NET-055]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH110.md
@@ -1463,7 +1464,7 @@
   file: sources/zhihu/拥塞控制的微观行为与力学解释 - 知乎.pdf
   page_count: 5
   sha256: 2ddd4fc43897ebb053ae935e9febb9d5ca1dca9f7d0568a630ba9105d75554b3
-  topics: []
+  topics: [NET-023, NET-026]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH111.md
@@ -1475,7 +1476,7 @@
   file: sources/zhihu/拥塞控制的自适应 AQM 探索 - 知乎.pdf
   page_count: 3
   sha256: a1da7e328b084e75affec010cf761c239c2d9613b3d796ebe3436bb69c310f2c
-  topics: []
+  topics: [NET-028]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH112.md
@@ -1487,7 +1488,7 @@
   file: sources/zhihu/拥塞控制算法为何失效，网络为何难以测量？ - 知乎.pdf
   page_count: 6
   sha256: ce3efca0af4e73d0110fcab1875823b42037daec455c4fe937f11d0f0a3a0ae8
-  topics: []
+  topics: [NET-033]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH113.md
@@ -1500,7 +1501,7 @@
   file: sources/zhihu/拥塞控制算法的 Utility-Function - 知乎.pdf
   page_count: 4
   sha256: f3572989642e515db297c7ea4b10309e97479eb2d0a16c67ec0b0b0dab461806
-  topics: []
+  topics: [NET-019, NET-021]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH114.md
@@ -1513,7 +1514,7 @@
   file: sources/zhihu/提升网络传输性能的误区 - 知乎.pdf
   page_count: 3
   sha256: 92275199670e4686cdc1ed709eb85be39f978b8fefa6f9853b0a04d2b84bfbf4
-  topics: []
+  topics: [NET-043]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH115.md
@@ -1526,7 +1527,7 @@
   file: sources/zhihu/数据中心传输：消除流抽象，重塑多路径 - 知乎.pdf
   page_count: 4
   sha256: 736cfe0a6c372560bc986d106ae3d28681d27627bf422caa4b0623f1aaa02986
-  topics: []
+  topics: [NET-031, NET-043]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH116.md
@@ -1538,7 +1539,7 @@
   file: sources/zhihu/数据中心网络不是互联网 - 知乎.pdf
   page_count: 7
   sha256: b482107bd4b603e62badff9055e1c9c415ed455d4bfc369b0034e5e9dcdb2088
-  topics: []
+  topics: [NET-042, NET-043, NET-049]
   extraction_status: completed
   review_status: pending
   author_evidence: 本 PDF 第 6 页评论中的作者标记
@@ -1551,7 +1552,7 @@
   file: sources/zhihu/时延抖动和通信的本质 - 知乎.pdf
   page_count: 4
   sha256: 39ba414f320beb53bc231ac8a07bb3c5cee26a299b121812fb405219ab5a7634
-  topics: []
+  topics: [NET-009, NET-010, NET-015, NET-039, NET-042]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH118.md
@@ -1563,7 +1564,7 @@
   file: sources/zhihu/流媒体拥塞控制与流控 - 知乎.pdf
   page_count: 3
   sha256: b6c3cadcb3b4a432ddd38121f5dd92ad1120ac29bd7a7f50d97e39a000bd4dce
-  topics: []
+  topics: [NET-009, NET-015, NET-039]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH119.md
@@ -1575,7 +1576,7 @@
   file: sources/zhihu/深入 TCP VJ-Style - 知乎.pdf
   page_count: 3
   sha256: 36b4058c5b8b9388aa18de1ebcabeb0241c3626447ed3e8eecd9a6e62715e63b
-  topics: []
+  topics: [NET-034]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH120.md
@@ -1587,7 +1588,7 @@
   file: sources/zhihu/用 PID 优化拥塞控制 - 知乎.pdf
   page_count: 3
   sha256: 75c3d8df2b4d2cde53a1c9eb8b5e6f47512057d0d13202955c4acea82f658871
-  topics: []
+  topics: [NET-023]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH121.md
@@ -1600,7 +1601,7 @@
   file: sources/zhihu/用 python 求拥塞控制模型欧拉数值解 - 知乎.pdf
   page_count: 3
   sha256: 024da6c9a5b0792597138ac95e565de9fcf7118215cc6c653f010893b197a7e4
-  topics: []
+  topics: [NET-025]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH122.md
@@ -1612,7 +1613,7 @@
   file: sources/zhihu/用脑补而不是重传对有损传输进行纠错 - 知乎.pdf
   page_count: 4
   sha256: 45c279efc705f38612129cc63e51dc6ba3ef19aeb6036d43549114921e7740fd
-  topics: []
+  topics: [NET-039]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH123.md
@@ -1625,7 +1626,7 @@
   file: sources/zhihu/程序员做网络 - buffer 越大越好吗_ - 知乎.pdf
   page_count: 6
   sha256: 867eff821e61f1e8b4d071c66e7755b2ecee57b0a07e8293fc7497b8c19e2fca
-  topics: []
+  topics: [NET-009, NET-010, NET-015]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH124.md
@@ -1638,7 +1639,7 @@
   file: sources/zhihu/端到端拥塞控制的本质 - 知乎.pdf
   page_count: 3
   sha256: 579f6360e3965d78191d63193bf907114bf9c4c91b8135211ed690956a8920c0
-  topics: []
+  topics: [NET-021, NET-024, NET-025]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH125.md
@@ -1650,7 +1651,7 @@
   file: sources/zhihu/网络传输 pacing 与 burst 趣谈 - 知乎.pdf
   page_count: 3
   sha256: 70e17600ecda192313654b6bd19b2ba3376ca8abccb2570de46f7ecdbede8256
-  topics: []
+  topics: [NET-014]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH126.md
@@ -1662,7 +1663,7 @@
   file: sources/zhihu/网络基础设施 & 拥塞控制 - 知乎.pdf
   page_count: 3
   sha256: 061dcddf977ea2b2f7d81d4a13d364d465367500e53497639524900cb5701359
-  topics: []
+  topics: [NET-045]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH127.md
@@ -1674,7 +1675,7 @@
   file: sources/zhihu/谈谈网络拥塞的根源 - 知乎.pdf
   page_count: 3
   sha256: 9b16ba75f0c7ec003409e4fb195720ed23fc458842449f61e343c7a7108626ee
-  topics: []
+  topics: [NET-007]
   extraction_status: completed
   review_status: pending
   extraction_file: extracted/ZH128.md
@@ -1686,7 +1687,7 @@
   file: sources/zhihu/谈谈网络流量控制 - 知乎.pdf
   page_count: 4
   sha256: dd4898168a4c305c5415d69cde4567f2610defbef5f7c7bfa0e1c53358d0dae2
-  topics: []
+  topics: [NET-009, NET-015]
   extraction_status: completed
   review_status: pending
   url_evidence: ZH085 PDF 第 1 页的同名链接
@@ -1700,7 +1701,7 @@
   file: sources/zhihu/谈谈越来越无效的拥塞控制 - 知乎.pdf
   page_count: 5
   sha256: 41c1784aecd67df6f484a5f9a19642176b188aaa15fc19ef38efb8168ba1a973
-  topics: []
+  topics: [NET-050]
   extraction_status: completed
   review_status: pending
   author_evidence: 本 PDF 第 4 页评论中的作者标记
